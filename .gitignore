@@ -1,0 +1,15 @@
+node_modules/
+.next/
+.DS_Store
+*.log
+.system_generated/
+ref.html
+ref.css
+inspect_*.py
+check_*.py
+parse_*.py
+fetch_*.py
+build_projects_json.py
+generate_html.py
+raman_profile_*.png
+raman_profile_*.jpg

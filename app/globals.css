@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .bg-architectural-grid {
+    background-color: #ffffff;
+    background-image: 
+      linear-gradient(90deg, rgba(226, 232, 240, 0.65) 1px, transparent 1px),
+      linear-gradient(rgba(226, 232, 240, 0.65) 1px, transparent 1px);
+    background-size: 36px 36px;
+  }
+
+  .portfolio-container {
+    box-sizing: border-box;
+    width: min(100%, 1440px);
+    margin-inline: auto;
+    padding-inline: clamp(16px, 4vw, 64px);
+  }
+}
+
+@media print {
+  @page {
+    margin: 12mm 15mm;
+    size: A4 portrait;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+    font-size: 10pt !important;
+    line-height: 1.4 !important;
+  }
+  #ats-resume {
+    background: #ffffff !important;
+    border: 0 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+  #resume-document {
+    display: block !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    font-size: 10pt !important;
+  }
+  #resume-document .grid {
+    display: block !important;
+  }
+  #resume-document .grid > div {
+    break-inside: avoid;
+    page-break-inside: avoid;
+    margin-bottom: 8px;
+  }
+  #resume-document .line-clamp-1 {
+    -webkit-line-clamp: unset;
+    display: block;
+  }
+  #resume-document h3,
+  #resume-document h4,
+  #resume-document h5 {
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+  #resume-document section {
+    break-inside: auto;
+  }
+  #resume-document li,
+  #resume-document .grid > div {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  a {
+    color: inherit !important;
+    text-decoration: none !important;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}

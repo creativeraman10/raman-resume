@@ -1,0 +1,38 @@
+{
+  "name": "raman-kumar-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal Portfolio & ATS Resume website for Raman Kumar - WordPress & Shopify Developer",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "keywords": [
+    "raman-kumar",
+    "wordpress-developer",
+    "shopify-developer",
+    "portfolio",
+    "ats-resume",
+    "udaipur"
+  ],
+  "author": "Raman Kumar <developerraman10@gmail.com>",
+  "license": "MIT",
+  "dependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "autoprefixer": "^10.7.0",
+    "lucide-react": "^1.81.0",
+    "next": "^16.4.6",
+    "postcss": "^8.5.33",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^4.3.5"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.0.2"
+  }
+}

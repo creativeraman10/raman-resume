@@ -1,0 +1,1601 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Raman Kumar | WordPress & Shopify Developer | E-Commerce Specialist</title>
+  <meta name="description" content="Portfolio of Raman Kumar, WordPress and Shopify Developer with 3+ years of experience based in Udaipur, Rajasthan. Specialized in Elementor Pro, ACF, Shopify Liquid, Speed Optimization, and high-converting e-commerce stores.">
+  <meta name="keywords" content="Raman Kumar, WordPress Developer, Shopify Developer, Liquid Developer, Elementor Pro, Udaipur Web Developer, WooCommerce, Speed Optimization, ATS Resume">
+  <meta name="author" content="Raman Kumar">
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="Raman Kumar | WordPress & Shopify Developer in Udaipur">
+  <meta property="og:description" content="Explore 43+ live websites and Shopify storefronts delivered by Raman Kumar. Specialized in WordPress, Shopify Liquid, WooCommerce, and high-performance web systems.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/raman-kumar.jpg">
+  
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#eff6ff',
+              100: '#dbeafe',
+              500: '#3b82f6',
+              600: '#2563eb',
+              700: '#1d4ed8',
+              800: '#1e40af',
+              900: '#1e3a8a',
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Architectural grid background matching reference site */
+    .bg-architectural-grid {
+      background-color: #ffffff;
+      background-image: 
+        linear-gradient(90deg, rgba(226, 232, 240, 0.65) 1px, transparent 1px),
+        linear-gradient(rgba(226, 232, 240, 0.65) 1px, transparent 1px);
+      background-size: 36px 36px;
+    }
+
+    .portfolio-container {
+      box-sizing: border-box;
+      width: min(100%, 1440px);
+      margin-inline: auto;
+      padding-inline: clamp(16px, 4vw, 64px);
+    }
+
+    /* Print styles for ATS resume */
+    @media print {
+      .no-print {
+        display: none !important;
+      }
+      .print-only {
+        display: block !important;
+      }
+      body {
+        background: #ffffff !important;
+        color: #000000 !important;
+        font-size: 11pt !important;
+      }
+      #ats-resume {
+        background: #ffffff !important;
+        border: 0 !important;
+        padding: 0 !important;
+      }
+      #resume-document {
+        display: block !important;
+        border: 0 !important;
+        box-shadow: none !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        width: 100% !important;
+      }
+      #resume-document h4, #resume-document h5 {
+        break-after: avoid;
+      }
+      #resume-document li {
+        break-inside: avoid;
+      }
+      a {
+        text-decoration: underline !important;
+        color: #000000 !important;
+      }
+    }
+
+    /* Custom scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #f1f5f9;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #94a3b8;
+    }
+  </style>
+</head>
+<body class="min-h-full flex flex-col bg-white text-slate-900 font-sans antialiased selection:bg-blue-100 selection:text-blue-900">
+
+  <!-- ==================== HEADER / NAV ==================== -->
+  <header class="sticky top-0 z-50 w-full bg-white/90 backdrop-blur-md border-b border-slate-200/80 no-print">
+    <div class="portfolio-container">
+      <div class="flex items-center justify-between h-16 md:h-20">
+        
+        <!-- Brand / Profile Info -->
+        <a href="#top" class="flex items-center gap-3 group focus:outline-none">
+          <div class="relative w-10 h-10 md:w-11 md:h-11 rounded-full overflow-hidden border-2 border-slate-900 shadow-sm shrink-0">
+            <img src="assets/raman-kumar.jpg" alt="Raman Kumar" class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-300">
+          </div>
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="font-bold text-slate-900 text-sm md:text-base leading-none group-hover:text-blue-600 transition">Raman Kumar</span>
+              <span class="inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-mono font-semibold bg-blue-50 text-blue-700 border border-blue-200">3+ Years Exp</span>
+            </div>
+            <p class="text-[11px] text-slate-500 font-medium truncate mt-0.5">WordPress &amp; Shopify Developer · Udaipur</p>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex items-center gap-1 xl:gap-2 text-xs xl:text-sm font-semibold text-slate-700">
+          <a href="#experience" class="px-3 py-1.5 rounded-lg hover:text-blue-600 hover:bg-slate-50 transition">Experience</a>
+          <a href="#projects" class="px-3 py-1.5 rounded-lg hover:text-blue-600 hover:bg-slate-50 transition">Projects <span class="ml-1 px-1.5 py-0.5 rounded-full text-[10px] bg-slate-100 font-mono text-slate-600">43+</span></a>
+          <a href="#shopify-stores" class="px-3 py-1.5 rounded-lg hover:text-emerald-700 hover:bg-emerald-50 text-emerald-800 font-bold transition">Shopify <span class="ml-1 px-1.5 py-0.5 rounded-full text-[10px] bg-emerald-100 font-mono text-emerald-800">5+</span></a>
+          <a href="#skills" class="px-3 py-1.5 rounded-lg hover:text-blue-600 hover:bg-slate-50 transition">Skills</a>
+          <a href="#ats-resume" class="px-3 py-1.5 rounded-lg hover:text-blue-600 hover:bg-slate-50 transition">ATS Resume</a>
+          <a href="#contact" class="px-3 py-1.5 rounded-lg hover:text-blue-600 hover:bg-slate-50 transition">Contact</a>
+        </nav>
+
+        <!-- Header Actions: WhatsApp & Social -->
+        <div class="hidden sm:flex items-center gap-2.5">
+          <a href="https://wa.me/917230899299?text=Hi%20Raman,%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20connect!" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold shadow-xs transition" title="Chat directly on WhatsApp">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+            <span>WhatsApp</span>
+          </a>
+          <button onclick="window.print()" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold shadow-xs transition">
+            <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 15V3m9 12v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4m4-5 5 5 5-5"/></svg>
+            <span>Resume PDF</span>
+          </button>
+        </div>
+
+        <!-- Mobile Menu Toggle -->
+        <button id="mobile-menu-btn" class="lg:hidden p-2 text-slate-700 hover:text-slate-900 focus:outline-none" aria-label="Toggle Navigation Menu">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+        </button>
+
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-slate-200 bg-white px-4 py-3 space-y-2">
+      <a href="#experience" class="block py-2 text-sm font-semibold text-slate-700 hover:text-blue-600">Professional Experience</a>
+      <a href="#projects" class="block py-2 text-sm font-semibold text-slate-700 hover:text-blue-600">Featured Projects (43+)</a>
+      <a href="#shopify-stores" class="block py-2 text-sm font-semibold text-emerald-800 hover:text-emerald-900">Shopify Stores (5+)</a>
+      <a href="#skills" class="block py-2 text-sm font-semibold text-slate-700 hover:text-blue-600">Technical Skills</a>
+      <a href="#ats-resume" class="block py-2 text-sm font-semibold text-slate-700 hover:text-blue-600">Interactive ATS Resume</a>
+      <a href="#contact" class="block py-2 text-sm font-semibold text-slate-700 hover:text-blue-600">Contact Raman</a>
+      <div class="pt-2 flex gap-2">
+        <a href="https://wa.me/917230899299?text=Hi%20Raman,%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20connect!" target="_blank" class="flex-1 text-center py-2 rounded-xl bg-emerald-600 text-white text-xs font-semibold">WhatsApp</a>
+        <button onclick="window.print()" class="flex-1 py-2 rounded-xl bg-slate-900 text-white text-xs font-semibold">Save PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="flex-1">
+
+    <!-- ==================== HERO / TOP SECTION ==================== -->
+    <section id="top" class="relative bg-architectural-grid pt-8 pb-14 md:pt-14 md:pb-20 border-b border-slate-200">
+      <div class="portfolio-container">
+        
+        <!-- Live Status Bar -->
+        <div class="flex flex-wrap items-center justify-between gap-3 p-3 sm:px-4 sm:py-2.5 mb-8 rounded-2xl bg-white/95 border border-slate-200/90 shadow-sm">
+          <div class="flex items-center gap-2.5">
+            <span class="relative flex h-2.5 w-2.5">
+              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+              <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
+            </span>
+            <span class="text-xs sm:text-sm font-semibold text-slate-800">WordPress &amp; Shopify Developer @ Lantern Internal (Joined 13 Oct 2024)</span>
+            <span class="hidden md:inline-block text-slate-300">|</span>
+            <span class="hidden md:inline-block text-xs text-slate-600">Available for WordPress, Shopify &amp; Full-Stack Web Projects</span>
+          </div>
+          <div class="flex items-center gap-2 bg-slate-50 px-3 py-1 rounded-xl border border-slate-200/80">
+            <svg class="w-3.5 h-3.5 text-blue-600 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            <span class="text-[11px] sm:text-xs font-mono text-slate-600">Experience:</span>
+            <span class="text-xs sm:text-sm font-mono font-bold text-slate-900">3+ Years</span>
+          </div>
+        </div>
+
+        <!-- Hero Main Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+          
+          <!-- Left Column: Bio & Highlights -->
+          <div class="lg:col-span-7 xl:col-span-8 space-y-6">
+            
+            <div class="inline-flex flex-wrap items-center gap-2">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-900 text-white text-xs font-semibold tracking-wide">
+                <span>WordPress Expert · Shopify Specialist · Liquid &amp; Frontend</span>
+              </span>
+              <span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-blue-50 text-blue-800 border border-blue-200 text-xs font-semibold">
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span>Udaipur, Rajasthan, India</span>
+              </span>
+            </div>
+
+            <div class="space-y-3">
+              <h1 class="text-3xl sm:text-5xl xl:text-6xl font-extrabold tracking-tight text-slate-900 leading-[1.1]">
+                Hi, I'm <span class="text-blue-600">Raman Kumar</span>.
+                <span class="block text-slate-800 text-2xl sm:text-4xl xl:text-5xl mt-2 font-bold">Building High-Performance WordPress &amp; Shopify Stores.</span>
+              </h1>
+              <p class="text-sm sm:text-base md:text-lg text-slate-600 leading-relaxed max-w-3xl">
+                WordPress &amp; Shopify Developer with <strong class="text-slate-900 font-bold underline decoration-blue-500/40 underline-offset-4">3+ Years of Experience</strong> based in Udaipur, Rajasthan. I specialize in designing and engineering <strong class="text-slate-900 font-semibold">43+ live websites</strong>, including <strong class="text-slate-900 font-semibold">custom Shopify Liquid storefronts</strong>, <strong class="text-slate-900 font-semibold">WooCommerce e-commerce systems</strong>, <strong class="text-slate-900 font-semibold">bespoke WordPress solutions (Elementor Pro, ACF, Gutenberg)</strong>, and <strong class="text-slate-900 font-semibold">speed-optimized responsive portals</strong> with 90+ PageSpeed scores.
+              </p>
+            </div>
+
+            <!-- Career at a Glance 3-Card Box -->
+            <div class="bg-white rounded-2xl border border-slate-200/90 p-4 sm:p-5 shadow-xs space-y-4">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div class="flex items-center gap-2">
+                  <span class="w-2 h-2 rounded-full bg-blue-600"></span>
+                  <h2 class="text-xs font-bold uppercase tracking-wider text-slate-700">Experience &amp; Delivery</h2>
+                </div>
+                <span class="text-[11px] font-mono text-emerald-700 bg-emerald-50 border border-emerald-200 px-2 py-0.5 rounded-md font-semibold">Career at a Glance</span>
+              </div>
+              
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                <div class="p-3 rounded-xl bg-slate-50 border border-slate-200/80">
+                  <p class="text-[11px] font-semibold uppercase tracking-wider text-slate-500">Total Experience</p>
+                  <p class="text-lg sm:text-xl font-extrabold text-slate-900 font-mono mt-0.5">3+ Years</p>
+                  <p class="text-[11px] text-slate-500 mt-0.5">Continuous Production Delivery</p>
+                </div>
+                <div class="p-3 rounded-xl bg-emerald-50/50 border border-emerald-200/70">
+                  <p class="text-[11px] font-semibold uppercase tracking-wider text-emerald-800">Current @ Lantern Internal</p>
+                  <p class="text-lg sm:text-xl font-extrabold text-slate-900 font-mono mt-0.5">Active Role</p>
+                  <p class="text-[11px] text-slate-600 mt-0.5">Joined 13 Oct 2024 · Developer</p>
+                </div>
+                <div class="p-3 rounded-xl bg-blue-50/50 border border-blue-200/70">
+                  <p class="text-[11px] font-semibold uppercase tracking-wider text-blue-700">Production Delivery</p>
+                  <p class="text-lg sm:text-xl font-extrabold text-slate-900 font-mono mt-0.5">43+ Websites</p>
+                  <p class="text-[11px] text-slate-600 mt-0.5">29+ WP · 5+ Shopify · 6+ Wix</p>
+                </div>
+              </div>
+
+              <!-- Companies Pills -->
+              <div class="pt-3 border-t border-slate-100 flex flex-wrap items-center gap-2">
+                <span class="text-[11px] font-semibold uppercase tracking-wider text-slate-400 mr-1">Companies:</span>
+                <a href="#exp-lantern" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white hover:bg-slate-50 border border-slate-200/90 text-xs font-semibold text-slate-800 transition shadow-2xs">
+                  <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+                  <span>Lantern Internal</span>
+                </a>
+                <a href="#exp-marketincrew" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white hover:bg-slate-50 border border-slate-200/90 text-xs font-semibold text-slate-800 transition shadow-2xs">
+                  <span class="w-2 h-2 rounded-full bg-blue-500"></span>
+                  <span>Marketincrew</span>
+                </a>
+                <a href="#exp-brandchanakya" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white hover:bg-slate-50 border border-slate-200/90 text-xs font-semibold text-slate-800 transition shadow-2xs">
+                  <span class="w-2 h-2 rounded-full bg-amber-500"></span>
+                  <span>Brand Chanakya</span>
+                </a>
+                <a href="#exp-lakebrains" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white hover:bg-slate-50 border border-slate-200/90 text-xs font-semibold text-slate-800 transition shadow-2xs">
+                  <span class="w-2 h-2 rounded-full bg-indigo-500"></span>
+                  <span>Lakebrains Tech</span>
+                </a>
+                <a href="#exp-fusion" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white hover:bg-slate-50 border border-slate-200/90 text-xs font-semibold text-slate-800 transition shadow-2xs">
+                  <span class="w-2 h-2 rounded-full bg-purple-500"></span>
+                  <span>Fusion Business</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Hero CTAs -->
+            <div class="flex flex-wrap items-center gap-3 pt-1">
+              <a href="#projects" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-sm font-semibold transition shadow-xs">
+                <svg class="w-4 h-4 text-emerald-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m18 16 4-4-4-4M6 8l-4 4 4 4m12.5-12-5 16"/></svg>
+                <span>Explore 43+ Live Projects</span>
+              </a>
+              <a href="#shopify-stores" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold transition shadow-xs">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M16 10a4 4 0 0 1-8 0"/><path d="M3.103 6.034h17.794"/><path d="M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z"/></svg>
+                <span>5+ Live Shopify Stores</span>
+              </a>
+              <button onclick="window.print()" class="inline-flex items-center gap-2 px-4 py-3 rounded-xl bg-white hover:bg-slate-100 text-slate-900 border border-slate-300 text-sm font-semibold transition cursor-pointer shadow-2xs">
+                <svg class="w-4 h-4 text-blue-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 15V3m9 12v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4m4-5 5 5 5-5"/></svg>
+                <span>Save Resume as PDF</span>
+              </button>
+            </div>
+
+            <!-- Contact Links Ribbon -->
+            <div class="pt-2 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs sm:text-sm text-slate-600 font-medium">
+              <a href="mailto:developerraman10@gmail.com" class="inline-flex items-center gap-1.5 hover:text-blue-600 transition">
+                <svg class="w-4 h-4 text-slate-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/></svg>
+                <span>developerraman10@gmail.com</span>
+              </a>
+              <a href="tel:+917230899299" class="inline-flex items-center gap-1.5 hover:text-blue-600 transition">
+                <svg class="w-4 h-4 text-slate-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg>
+                <span>+91 7230899299</span>
+              </a>
+              <a href="https://wa.me/917230899299?text=Hi%20Raman,%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20connect!" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-emerald-700 hover:text-emerald-800 font-semibold transition">
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+                <span>WhatsApp Direct</span>
+              </a>
+            </div>
+
+          </div>
+
+          <!-- Right Column: Profile Card -->
+          <div class="lg:col-span-5 xl:col-span-4">
+            <div class="relative mx-auto max-w-sm lg:max-w-none">
+              <!-- Glow backdrop -->
+              <div class="absolute -inset-2 rounded-3xl bg-gradient-to-tr from-slate-200 via-blue-100 to-emerald-100 opacity-70 blur-lg -z-10"></div>
+              
+              <div class="bg-white rounded-3xl border border-slate-200/90 p-3 sm:p-4 shadow-md">
+                
+                <!-- Photo Container -->
+                <div class="relative aspect-4/5 w-full rounded-2xl overflow-hidden bg-slate-100 border border-slate-200">
+                  <img src="assets/raman-kumar.jpg" alt="Raman Kumar — WordPress &amp; Shopify Developer" class="w-full h-full object-cover object-top hover:scale-103 transition duration-500">
+                  
+                  <!-- Top Badge -->
+                  <div class="absolute top-3 right-3 px-3 py-1.5 rounded-full bg-white/95 backdrop-blur-xs border border-slate-200 shadow-xs flex items-center gap-1.5 text-xs font-bold text-slate-900">
+                    <svg class="w-3.5 h-3.5 text-emerald-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg>
+                    <span>43+ Websites Delivered</span>
+                  </div>
+
+                  <!-- Bottom Overlay -->
+                  <div class="absolute inset-x-3 bottom-3 p-3.5 rounded-xl bg-white/95 backdrop-blur-md border border-slate-200/90 shadow-sm">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                      <div>
+                        <p class="text-sm font-extrabold text-slate-900">Raman Kumar</p>
+                        <p class="text-[11px] font-medium text-slate-600">WordPress · Shopify · Liquid · Elementor</p>
+                      </div>
+                      <span class="px-2.5 py-1 rounded-lg bg-slate-900 text-white font-mono text-xs font-bold shrink-0">3+ Years Exp</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 4 Quick Stats Below Photo -->
+                <div class="mt-3.5 grid grid-cols-2 gap-2 text-xs">
+                  <div class="p-2.5 rounded-xl bg-slate-50 border border-slate-200/70 flex items-center gap-2">
+                    <div class="w-8 h-8 rounded-lg bg-blue-100 text-blue-700 flex items-center justify-center font-bold text-xs shrink-0">WP</div>
+                    <div>
+                      <p class="font-bold text-slate-900">29+ Sites</p>
+                      <p class="text-[10px] text-slate-500">WordPress &amp; ACF</p>
+                    </div>
+                  </div>
+                  <div class="p-2.5 rounded-xl bg-emerald-50/60 border border-emerald-200/70 flex items-center gap-2">
+                    <div class="w-8 h-8 rounded-lg bg-emerald-100 text-emerald-700 flex items-center justify-center font-bold text-xs shrink-0">SP</div>
+                    <div>
+                      <p class="font-bold text-slate-900">5+ Stores</p>
+                      <p class="text-[10px] text-slate-500">Shopify &amp; Liquid</p>
+                    </div>
+                  </div>
+                  <div class="p-2.5 rounded-xl bg-slate-50 border border-slate-200/70 flex items-center gap-2">
+                    <div class="w-8 h-8 rounded-lg bg-amber-100 text-amber-700 flex items-center justify-center font-bold text-xs shrink-0">WX</div>
+                    <div>
+                      <p class="font-bold text-slate-900">9+ Portals</p>
+                      <p class="text-[10px] text-slate-500">Wix &amp; Web Apps</p>
+                    </div>
+                  </div>
+                  <div class="p-2.5 rounded-xl bg-purple-50/60 border border-purple-200/70 flex items-center gap-2">
+                    <div class="w-8 h-8 rounded-lg bg-purple-100 text-purple-700 flex items-center justify-center font-bold text-xs shrink-0">90+</div>
+                    <div>
+                      <p class="font-bold text-slate-900">Fast Speed</p>
+                      <p class="text-[10px] text-slate-500">PageSpeed Score</p>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== PROFESSIONAL EXPERIENCE SECTION ==================== -->
+    <section id="experience" class="py-14 md:py-20 bg-white border-b border-slate-200 no-print">
+      <div class="portfolio-container">
+        
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
+          <div>
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-900 text-white text-xs font-semibold uppercase tracking-wider mb-3">
+              <svg class="w-3.5 h-3.5 text-emerald-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="7" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+              <span>Career Progression &amp; Companies Worked With</span>
+            </div>
+            <h2 id="experience-heading" class="text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight text-slate-900">Professional Experience (3+ Years)</h2>
+            <p class="mt-2 text-slate-600 text-sm sm:text-base max-w-2xl leading-relaxed">
+              Proven track record from Front-End Developer Associate to managing international WordPress, WooCommerce, and Shopify projects across leading technology agencies.
+            </p>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="text-xs font-medium text-slate-500">Continuous Tenure:</span>
+            <span class="px-3 py-1 rounded-xl bg-slate-100 border border-slate-200 text-xs font-mono font-bold text-slate-900">May 2022 – Present</span>
+          </div>
+        </div>
+
+        <!-- Experience Timeline Cards -->
+        <div class="space-y-6">
+
+          <!-- 1. Lantern Internal (Current Role) -->
+          <article id="exp-lantern" class="rounded-2xl border-2 border-emerald-500/80 bg-gradient-to-br from-emerald-50/30 via-white to-white p-6 sm:p-7 shadow-sm transition hover:shadow-md">
+            <div class="flex flex-col md:flex-row md:items-start justify-between gap-4">
+              <div>
+                <div class="flex flex-wrap items-center gap-2 mb-2">
+                  <span class="px-2.5 py-0.5 rounded-full bg-emerald-600 text-white text-[10px] font-bold uppercase tracking-wider">Current Organization</span>
+                  <span class="px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-700 text-[10px] font-semibold border border-slate-200">Joined 13 Oct 2024</span>
+                </div>
+                <h3 class="text-lg sm:text-xl font-bold text-slate-900">WordPress &amp; Shopify Developer</h3>
+                <p class="text-sm font-semibold text-emerald-800 mt-0.5">Lantern Internal <span class="text-slate-400 font-normal">· Udaipur / International Projects</span></p>
+              </div>
+              <div class="text-left md:text-right shrink-0">
+                <span class="inline-block px-3 py-1 rounded-xl bg-emerald-100/80 text-emerald-900 font-mono text-xs font-bold">Oct 2024 – Present</span>
+                <p class="text-[11px] text-slate-500 mt-1">Full-Time Developer</p>
+              </div>
+            </div>
+            
+            <p class="mt-4 text-sm leading-relaxed text-slate-600">
+              Leading the development, optimization, and architectural maintenance of custom WordPress, WooCommerce, and Shopify stores. Engineered bespoke Shopify Liquid templates, interactive collection filtration, high-converting checkout flows, and automated website migrations while maintaining superior Core Web Vitals and 90+ PageSpeed benchmarks.
+            </p>
+
+            <div class="mt-4 pt-4 border-t border-slate-100 flex flex-wrap items-center gap-1.5">
+              <span class="text-[11px] font-semibold text-slate-400 mr-1">Core Tech:</span>
+              <span class="px-2 py-0.5 rounded-md bg-white border border-slate-200 text-slate-700 text-xs font-medium">WordPress</span>
+              <span class="px-2 py-0.5 rounded-md bg-white border border-slate-200 text-slate-700 text-xs font-medium">Shopify Liquid</span>
+              <span class="px-2 py-0.5 rounded-md bg-white border border-slate-200 text-slate-700 text-xs font-medium">Elementor Pro</span>
+              <span class="px-2 py-0.5 rounded-md bg-white border border-slate-200 text-slate-700 text-xs font-medium">WooCommerce</span>
+              <span class="px-2 py-0.5 rounded-md bg-white border border-slate-200 text-slate-700 text-xs font-medium">ACF</span>
+              <span class="px-2 py-0.5 rounded-md bg-white border border-slate-200 text-slate-700 text-xs font-medium">Speed Optimization</span>
+              <span class="px-2 py-0.5 rounded-md bg-white border border-slate-200 text-slate-700 text-xs font-medium">PHP</span>
+            </div>
+          </article>
+
+          <!-- 2. Marketincrew -->
+          <article id="exp-marketincrew" class="rounded-2xl border border-slate-200 bg-white p-6 sm:p-7 shadow-2xs transition hover:shadow-md">
+            <div class="flex flex-col md:flex-row md:items-start justify-between gap-4">
+              <div>
+                <div class="flex flex-wrap items-center gap-2 mb-2">
+                  <span class="px-2.5 py-0.5 rounded-full bg-blue-50 text-blue-700 text-[10px] font-bold uppercase tracking-wider border border-blue-200">International Projects</span>
+                </div>
+                <h3 class="text-lg sm:text-xl font-bold text-slate-900">WordPress Developer</h3>
+                <p class="text-sm font-semibold text-blue-800 mt-0.5">Marketincrew <span class="text-slate-400 font-normal">· Udaipur</span></p>
+              </div>
+              <div class="text-left md:text-right shrink-0">
+                <span class="inline-block px-3 py-1 rounded-xl bg-slate-100 text-slate-800 font-mono text-xs font-bold">Oct 2024</span>
+                <p class="text-[11px] text-slate-500 mt-1">Specialist Consultant</p>
+              </div>
+            </div>
+            
+            <p class="mt-4 text-sm leading-relaxed text-slate-600">
+              Managed international web development projects with expertise in designing and optimizing high-performance web solutions. Configured modern page builders, integrated marketing tracking funnels, and optimized landing pages for high lead capture rates and seamless client handoffs.
+            </p>
+
+            <div class="mt-4 pt-4 border-t border-slate-100 flex flex-wrap items-center gap-1.5">
+              <span class="text-[11px] font-semibold text-slate-400 mr-1">Core Tech:</span>
+              <span class="px-2 py-0.5 rounded-md bg-slate-50 border border-slate-200 text-slate-700 text-xs font-medium">WordPress</span>
+              <span class="px-2 py-0.5 rounded-md bg-slate-50 border border-slate-200 text-slate-700 text-xs font-medium">Shopify</span>
+              <span class="px-2 py-0.5 rounded-md bg-slate-50 border border-slate-200 text-slate-700 text-xs font-medium">Elementor Pro</span>
+              <span class="px-2 py-0.5 rounded-md bg-slate-50 border border-slate-200 text-slate-700 text-xs font-medium">International Web Solutions</span>
+              <span class="px-2 py-0.5 rounded-md bg-slate-50 border border-slate-200 text-slate-700 text-xs font-medium">cPanel Hosting</span>
+            </div>
+          </article>
+
+          <!-- 3. Brand Chanakya -->
+          <article id="exp-brandchanakya" class="rounded-2xl border border-slate-200 bg-white p-6 sm:p-7 shadow-2xs transition hover:shadow-md">
+            <div class="flex flex-col md:flex-row md:items-start justify-between gap-4">
+              <div>
+                <div class="flex flex-wrap items-center gap-2 mb-2">
+                  <span class="px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-800 text-[10px] font-bold uppercase tracking-wider border border-amber-200">1 Year, 8 Months</span>
+                </div>
+                <h3 class="text-lg sm:text-xl font-bold text-slate-900">WordPress Developer</h3>
+                <p class="text-sm font-semibold text-slate-800 mt-0.5">Brand Chanakya <span class="text-slate-400 font-normal">· Udaipur</span></p>
+              </div>
+              <div class="text-left md:text-right shrink-0">
+                <span class="inline-block px-3 py-1 rounded-xl bg-slate-100 text-slate-800 font-mono text-xs font-bold">Feb 2023 – Sep 2024</span>
+                <p class="text-[11px] text-slate-500 mt-1">Full-Time Specialist</p>
+              </div>
+            </div>
+            
+            <p class="mt-4 text-sm leading-relaxed text-slate-600">
+              Served as full-time WordPress Developer specializing in custom development, theme customization, and client website maintenance. Built and launched over 20 commercial, healthcare, e-commerce, and corporate websites. Expertly implemented Custom Post Types (CPT), Advanced Custom Fields (ACF), Elementor Pro templates, and cross-browser responsiveness.
+            </p>
+
+            <div class="mt-4 pt-4 border-t border-slate-100 flex flex-wrap items-center gap-1.5">
+              <span class="text-[11px] font-semibold text-slate-400 mr-1">Core Tech:</span>
+              <span class="px-2 py-0.5 rounded-md bg-slate-50 border border-slate-200 text-slate-700 text-xs font-medium">WordPress</span>
+              <span class="px-2 py-0.5 rounded-md bg-slate-50 border border-slate-200 text-slate-700 text-xs font-medium">Elementor Pro</span>
+              <span class="px-2 py-0.5 rounded-md bg-slate-50 border border-slate-200 text-slate-700 text-xs font-medium">Custom Post Types</span>
+              <span class="px-2 py-0.5 rounded-md bg-slate-50 border border-slate-200 text-slate-700 text-xs font-medium">ACF</span>
+              <span class="px-2 py-0.5 rounded-md bg-slate-50 border border-slate-200 text-slate-700 text-xs font-medium">WooCommerce</span>
+              <span class="px-2 py-0.5 rounded-md bg-slate-50 border border-slate-200 text-slate-700 text-xs font-medium">HTML5/CSS3</span>
+            </div>
+          </article>
+
+          <!-- 4. Lakebrains Technologies -->
+          <article id="exp-lakebrains" class="rounded-2xl border border-slate-200 bg-white p-6 sm:p-7 shadow-2xs transition hover:shadow-md">
+            <div class="flex flex-col md:flex-row md:items-start justify-between gap-4">
+              <div>
+                <div class="flex flex-wrap items-center gap-2 mb-2">
+                  <span class="px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-700 text-[10px] font-semibold border border-slate-200">5 Months</span>
+                </div>
+                <h3 class="text-lg sm:text-xl font-bold text-slate-900">WordPress Developer</h3>
+                <p class="text-sm font-semibold text-slate-800 mt-0.5">Lakebrains Technologies <span class="text-slate-400 font-normal">· Udaipur</span></p>
+              </div>
+              <div class="text-left md:text-right shrink-0">
+                <span class="inline-block px-3 py-1 rounded-xl bg-slate-100 text-slate-800 font-mono text-xs font-bold">Oct 2022 – Feb 2023</span>
+                <p class="text-[11px] text-slate-500 mt-1">Full-Time Developer</p>
+              </div>
+            </div>
+            
+            <p class="mt-4 text-sm leading-relaxed text-slate-600">
+              Built over 5 full-scale websites from scratch and managed more than 10 websites on tight turnaround deadlines. Managed DNS record setups, SSL installations, cPanel migrations, and theme child-theme modifications with custom PHP and Bootstrap styling.
+            </p>
+
+            <div class="mt-4 pt-4 border-t border-slate-100 flex flex-wrap items-center gap-1.5">
+              <span class="text-[11px] font-semibold text-slate-400 mr-1">Core Tech:</span>
+              <span class="px-2 py-0.5 rounded-md bg-slate-50 border border-slate-200 text-slate-700 text-xs font-medium">WordPress</span>
+              <span class="px-2 py-0.5 rounded-md bg-slate-50 border border-slate-200 text-slate-700 text-xs font-medium">PHP</span>
+              <span class="px-2 py-0.5 rounded-md bg-slate-50 border border-slate-200 text-slate-700 text-xs font-medium">Bootstrap</span>
+              <span class="px-2 py-0.5 rounded-md bg-slate-50 border border-slate-200 text-slate-700 text-xs font-medium">Server Hosting</span>
+              <span class="px-2 py-0.5 rounded-md bg-slate-50 border border-slate-200 text-slate-700 text-xs font-medium">DNS &amp; SSL</span>
+            </div>
+          </article>
+
+          <!-- 5. Fusion Business Solutions -->
+          <article id="exp-fusion" class="rounded-2xl border border-slate-200 bg-white p-6 sm:p-7 shadow-2xs transition hover:shadow-md">
+            <div class="flex flex-col md:flex-row md:items-start justify-between gap-4">
+              <div>
+                <div class="flex flex-wrap items-center gap-2 mb-2">
+                  <span class="px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-700 text-[10px] font-semibold border border-slate-200">Career Foundation</span>
+                </div>
+                <h3 class="text-lg sm:text-xl font-bold text-slate-900">Front-End Developer Associate</h3>
+                <p class="text-sm font-semibold text-slate-800 mt-0.5">Fusion Business Solutions Pvt. Ltd. <span class="text-slate-400 font-normal">· Udaipur</span></p>
+              </div>
+              <div class="text-left md:text-right shrink-0">
+                <span class="inline-block px-3 py-1 rounded-xl bg-slate-100 text-slate-800 font-mono text-xs font-bold">May 2022 – Aug 2022</span>
+                <p class="text-[11px] text-slate-500 mt-1">Associate Developer</p>
+              </div>
+            </div>
+            
+            <p class="mt-4 text-sm leading-relaxed text-slate-600">
+              Developed modern user interfaces and front-end modules handling several projects using HTML5, CSS3, JavaScript (ES6), Bootstrap, React, and Next.js within the organization. Ensured cross-device compatibility, accessibility, and high performance.
+            </p>
+
+            <div class="mt-4 pt-4 border-t border-slate-100 flex flex-wrap items-center gap-1.5">
+              <span class="text-[11px] font-semibold text-slate-400 mr-1">Core Tech:</span>
+              <span class="px-2 py-0.5 rounded-md bg-slate-50 border border-slate-200 text-slate-700 text-xs font-medium">React</span>
+              <span class="px-2 py-0.5 rounded-md bg-slate-50 border border-slate-200 text-slate-700 text-xs font-medium">Next.js</span>
+              <span class="px-2 py-0.5 rounded-md bg-slate-50 border border-slate-200 text-slate-700 text-xs font-medium">JavaScript</span>
+              <span class="px-2 py-0.5 rounded-md bg-slate-50 border border-slate-200 text-slate-700 text-xs font-medium">Bootstrap</span>
+              <span class="px-2 py-0.5 rounded-md bg-slate-50 border border-slate-200 text-slate-700 text-xs font-medium">HTML5/CSS3</span>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== FEATURED PROJECTS SECTION ==================== -->
+    <section id="projects" class="py-14 md:py-20 bg-slate-50/70 border-b border-slate-200 no-print">
+      <div class="portfolio-container">
+        
+        <!-- Header -->
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
+          <div>
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-900 text-white text-xs font-semibold uppercase tracking-wider mb-3">
+              <svg class="w-3.5 h-3.5 text-emerald-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m18 16 4-4-4-4M6 8l-4 4 4 4m12.5-12-5 16"/></svg>
+              <span>Delivered Portfolio (<span id="total-projects-badge">43</span> Projects)</span>
+            </div>
+            <h2 id="projects-heading" class="text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight text-slate-900">Featured WordPress, E-Commerce &amp; Web Projects</h2>
+            <p class="mt-2 text-slate-600 text-sm sm:text-base max-w-2xl">
+              Commercial websites, e-commerce stores, healthcare platforms, and digital products engineered for speed, conversion rate optimization, and measurable client results.
+            </p>
+          </div>
+        </div>
+
+        <!-- Filter Buttons & Search -->
+        <div class="flex flex-col xl:flex-row xl:items-center justify-between gap-4 mb-8">
+          
+          <!-- Category Pills -->
+          <div class="flex flex-wrap items-center gap-1.5" id="category-filters">
+            <button type="button" data-filter="all" class="filter-btn active px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition cursor-pointer border bg-slate-900 text-white border-slate-900 shadow-2xs">
+              All <span class="ml-1 px-1.5 py-0.5 rounded-md text-[11px] font-mono bg-white/20 text-white">43</span>
+            </button>
+            <button type="button" data-filter="WordPress" class="filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition cursor-pointer border bg-white text-slate-700 border-slate-200 hover:bg-slate-100">
+              WordPress <span class="ml-1 px-1.5 py-0.5 rounded-md text-[11px] font-mono bg-slate-100 text-slate-600">29</span>
+            </button>
+            <button type="button" data-filter="Shopify" class="filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition cursor-pointer border bg-white text-slate-700 border-slate-200 hover:bg-slate-100">
+              Shopify <span class="ml-1 px-1.5 py-0.5 rounded-md text-[11px] font-mono bg-emerald-50 text-emerald-800 font-bold">5</span>
+            </button>
+            <button type="button" data-filter="Wix" class="filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition cursor-pointer border bg-white text-slate-700 border-slate-200 hover:bg-slate-100">
+              Wix &amp; Apps <span class="ml-1 px-1.5 py-0.5 rounded-md text-[11px] font-mono bg-slate-100 text-slate-600">9</span>
+            </button>
+            <button type="button" data-filter="E-Commerce & D2C" class="filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition cursor-pointer border bg-white text-slate-700 border-slate-200 hover:bg-slate-100">
+              E-Commerce / D2C <span class="ml-1 px-1.5 py-0.5 rounded-md text-[11px] font-mono bg-slate-100 text-slate-600">12</span>
+            </button>
+            <button type="button" data-filter="Healthcare & Clinical" class="filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition cursor-pointer border bg-white text-slate-700 border-slate-200 hover:bg-slate-100">
+              Healthcare <span class="ml-1 px-1.5 py-0.5 rounded-md text-[11px] font-mono bg-slate-100 text-slate-600">8</span>
+            </button>
+            <button type="button" data-filter="Corporate & Tech" class="filter-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition cursor-pointer border bg-white text-slate-700 border-slate-200 hover:bg-slate-100">
+              Corporate / B2B <span class="ml-1 px-1.5 py-0.5 rounded-md text-[11px] font-mono bg-slate-100 text-slate-600">18</span>
+            </button>
+          </div>
+
+          <!-- Live Search Bar -->
+          <div class="relative w-full xl:w-72 shrink-0">
+            <svg class="absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input type="text" id="project-search" placeholder="Search 43+ projects by name or tech..." class="w-full pl-10 pr-4 py-2 text-xs sm:text-sm bg-white border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-600 text-slate-800 placeholder-slate-400 shadow-2xs">
+          </div>
+
+        </div>
+
+        <!-- Showing Count -->
+        <div class="mb-5 flex items-center justify-between text-xs text-slate-500 font-medium">
+          <p id="search-result-count">Showing 43 of 43 projects</p>
+          <span class="text-slate-400 font-mono">Live Demo Links Verified</span>
+        </div>
+
+        <!-- Projects Grid Container -->
+        <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+          <!-- Dynamically populated via JS -->
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== SHOPIFY & CRO STOREFRONTS DELIVERED ==================== -->
+    <section id="shopify-stores" class="py-14 md:py-20 bg-white border-b border-slate-200 no-print">
+      <div class="portfolio-container">
+        
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+          <div>
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-semibold uppercase tracking-wider mb-3">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M16 10a4 4 0 0 1-8 0"/><path d="M3.103 6.034h17.794"/><path d="M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z"/></svg>
+              <span>5+ Delivered D2C Storefronts</span>
+            </div>
+            <h2 id="shopify-heading" class="text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight text-slate-900">Shopify &amp; CRO Storefronts Delivered</h2>
+            <p class="mt-2 text-slate-600 text-sm sm:text-base max-w-2xl">
+              Custom Liquid templating, modular 2.0 sections, metafield architecture, conversion rate optimization (CRO), and fast responsive shopping carts.
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2 bg-slate-50 border border-slate-200 p-3 rounded-2xl text-xs font-semibold text-slate-700">
+            <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-white border border-slate-200">
+              <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+              <span>Shopify Liquid</span>
+            </span>
+            <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-white border border-slate-200">
+              <span class="w-2 h-2 rounded-full bg-blue-500"></span>
+              <span>Theme 2.0 Sections</span>
+            </span>
+            <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-white border border-slate-200">
+              <span class="w-2 h-2 rounded-full bg-purple-500"></span>
+              <span>Mobile-First CRO</span>
+            </span>
+          </div>
+        </div>
+
+        <!-- 5 Detailed Shopify Store Cards -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+          <!-- 1. Cotton Cottage -->
+          <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-2xs hover:shadow-md transition flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-0.5 rounded-md bg-emerald-50 text-emerald-800 border border-emerald-200/70 text-[10px] font-semibold uppercase tracking-wide">Apparel &amp; D2C</span>
+                <span class="px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 font-mono text-[10px]">Shopify 2.0</span>
+              </div>
+              <h3 class="text-base font-bold text-slate-900">
+                <a href="https://cottoncottageindia.com/" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-700 hover:underline inline-flex items-center gap-1">
+                  Cotton Cottage <span aria-hidden="true">↗</span>
+                </a>
+              </h3>
+              <p class="mt-2 text-sm leading-relaxed text-slate-600">
+                Iconic handcrafted Indian cotton wear and contemporary apparel D2C storefront. Built with custom Shopify Liquid sections, high-converting product pages, collection filters, and optimized checkout flow.
+              </p>
+              <a href="https://cottoncottageindia.com/" target="_blank" rel="noopener noreferrer" class="mt-3 inline-block break-all text-xs font-mono font-medium text-emerald-800 hover:underline">cottoncottageindia.com</a>
+            </div>
+            <div class="mt-4 pt-3 border-t border-slate-100 flex flex-wrap gap-1.5">
+              <span class="px-2 py-0.5 rounded-md bg-slate-50 border border-slate-200 text-slate-600 text-[11px]">Liquid</span>
+              <span class="px-2 py-0.5 rounded-md bg-slate-50 border border-slate-200 text-slate-600 text-[11px]">Custom Sections</span>
+              <span class="px-2 py-0.5 rounded-md bg-slate-50 border border-slate-200 text-slate-600 text-[11px]">CRO</span>
+            </div>
+          </div>
+
+          <!-- 2. Forceusa -->
+          <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-2xs hover:shadow-md transition flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-0.5 rounded-md bg-blue-50 text-blue-800 border border-blue-200/70 text-[10px] font-semibold uppercase tracking-wide">Fitness Equipment</span>
+                <span class="px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 font-mono text-[10px]">Commercial D2C</span>
+              </div>
+              <h3 class="text-base font-bold text-slate-900">
+                <a href="https://forceusa.in/" target="_blank" rel="noopener noreferrer" class="hover:text-blue-700 hover:underline inline-flex items-center gap-1">
+                  Force USA India <span aria-hidden="true">↗</span>
+                </a>
+              </h3>
+              <p class="mt-2 text-sm leading-relaxed text-slate-600">
+                Premier strength and home gym fitness equipment flagship e-commerce store. Engineered with heavy-load catalog navigation, product specification tabs, bundle add-to-cart, and mobile-first UX.
+              </p>
+              <a href="https://forceusa.in/" target="_blank" rel="noopener noreferrer" class="mt-3 inline-block break-all text-xs font-mono font-medium text-blue-800 hover:underline">forceusa.in</a>
+            </div>
+            <div class="mt-4 pt-3 border-t border-slate-100 flex flex-wrap gap-1.5">
+              <span class="px-2 py-0.5 rounded-md bg-slate-50 border border-slate-200 text-slate-600 text-[11px]">Liquid</span>
+              <span class="px-2 py-0.5 rounded-md bg-slate-50 border border-slate-200 text-slate-600 text-[11px]">Heavy Catalog</span>
+              <span class="px-2 py-0.5 rounded-md bg-slate-50 border border-slate-200 text-slate-600 text-[11px]">Mobile UX</span>
+            </div>
+          </div>
+
+          <!-- 3. The Cacti Store -->
+          <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-2xs hover:shadow-md transition flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-0.5 rounded-md bg-emerald-50 text-emerald-800 border border-emerald-200/70 text-[10px] font-semibold uppercase tracking-wide">Botanical &amp; Decor</span>
+                <span class="px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 font-mono text-[10px]">Artisanal Store</span>
+              </div>
+              <h3 class="text-base font-bold text-slate-900">
+                <a href="https://thecactistore.com/" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-700 hover:underline inline-flex items-center gap-1">
+                  The Cacti Store <span aria-hidden="true">↗</span>
+                </a>
+              </h3>
+              <p class="mt-2 text-sm leading-relaxed text-slate-600">
+                Bespoke online nursery and artisanal botanical store featuring rare cacti cultivars, planters, and pottery with rich imagery, responsive layouts, and seamless payment integration.
+              </p>
+              <a href="https://thecactistore.com/" target="_blank" rel="noopener noreferrer" class="mt-3 inline-block break-all text-xs font-mono font-medium text-emerald-800 hover:underline">thecactistore.com</a>
+            </div>
+            <div class="mt-4 pt-3 border-t border-slate-100 flex flex-wrap gap-1.5">
+              <span class="px-2 py-0.5 rounded-md bg-slate-50 border border-slate-200 text-slate-600 text-[11px]">Shopify</span>
+              <span class="px-2 py-0.5 rounded-md bg-slate-50 border border-slate-200 text-slate-600 text-[11px]">Minimalist Theme</span>
+              <span class="px-2 py-0.5 rounded-md bg-slate-50 border border-slate-200 text-slate-600 text-[11px]">High-Res Imagery</span>
+            </div>
+          </div>
+
+          <!-- 4. Hoyo Social -->
+          <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-2xs hover:shadow-md transition flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-0.5 rounded-md bg-purple-50 text-purple-800 border border-purple-200/70 text-[10px] font-semibold uppercase tracking-wide">Streetwear &amp; Lifestyle</span>
+                <span class="px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 font-mono text-[10px]">Fashion D2C</span>
+              </div>
+              <h3 class="text-base font-bold text-slate-900">
+                <a href="https://hoyosocial.com/" target="_blank" rel="noopener noreferrer" class="hover:text-purple-700 hover:underline inline-flex items-center gap-1">
+                  Hoyo Social <span aria-hidden="true">↗</span>
+                </a>
+              </h3>
+              <p class="mt-2 text-sm leading-relaxed text-slate-600">
+                Contemporary streetwear and lifestyle fashion brand storefront with aesthetic visual storytelling, lookbook galleries, drop countdowns, and dynamic inventory sync.
+              </p>
+              <a href="https://hoyosocial.com/" target="_blank" rel="noopener noreferrer" class="mt-3 inline-block break-all text-xs font-mono font-medium text-purple-800 hover:underline">hoyosocial.com</a>
+            </div>
+            <div class="mt-4 pt-3 border-t border-slate-100 flex flex-wrap gap-1.5">
+              <span class="px-2 py-0.5 rounded-md bg-slate-50 border border-slate-200 text-slate-600 text-[11px]">Shopify Liquid</span>
+              <span class="px-2 py-0.5 rounded-md bg-slate-50 border border-slate-200 text-slate-600 text-[11px]">Lookbook Grid</span>
+              <span class="px-2 py-0.5 rounded-md bg-slate-50 border border-slate-200 text-slate-600 text-[11px]">Brand Storytelling</span>
+            </div>
+          </div>
+
+          <!-- 5. Mansi Jewels -->
+          <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-2xs hover:shadow-md transition flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-0.5 rounded-md bg-amber-50 text-amber-800 border border-amber-200/70 text-[10px] font-semibold uppercase tracking-wide">Fine Jewellery</span>
+                <span class="px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 font-mono text-[10px]">Luxury E-Commerce</span>
+              </div>
+              <h3 class="text-base font-bold text-slate-900">
+                <a href="https://mansijewels.in/" target="_blank" rel="noopener noreferrer" class="hover:text-amber-700 hover:underline inline-flex items-center gap-1">
+                  Mansi Jewels <span aria-hidden="true">↗</span>
+                </a>
+              </h3>
+              <p class="mt-2 text-sm leading-relaxed text-slate-600">
+                High-end diamond and fine jewellery store designed for luxury e-commerce. Features certificate verification badges, high-resolution zoom, ring size selector, and trust-first checkout UX.
+              </p>
+              <a href="https://mansijewels.in/" target="_blank" rel="noopener noreferrer" class="mt-3 inline-block break-all text-xs font-mono font-medium text-amber-800 hover:underline">mansijewels.in</a>
+            </div>
+            <div class="mt-4 pt-3 border-t border-slate-100 flex flex-wrap gap-1.5">
+              <span class="px-2 py-0.5 rounded-md bg-slate-50 border border-slate-200 text-slate-600 text-[11px]">Shopify</span>
+              <span class="px-2 py-0.5 rounded-md bg-slate-50 border border-slate-200 text-slate-600 text-[11px]">Luxury UX</span>
+              <span class="px-2 py-0.5 rounded-md bg-slate-50 border border-slate-200 text-slate-600 text-[11px]">Trust Badges</span>
+            </div>
+          </div>
+
+          <!-- Technical Capabilities Summary Card -->
+          <div class="rounded-2xl border border-emerald-300 bg-gradient-to-br from-emerald-50/60 to-white p-6 shadow-2xs flex flex-col justify-between">
+            <div>
+              <span class="px-2.5 py-0.5 rounded-md bg-emerald-600 text-white text-[10px] font-bold uppercase tracking-wide">Shopify Architecture</span>
+              <h3 class="text-base font-bold text-slate-900 mt-2.5">E-Commerce Engineering Standard</h3>
+              <ul class="mt-3 space-y-2 text-xs text-slate-700 leading-relaxed">
+                <li class="flex items-start gap-2">
+                  <svg class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m9 12 2 2 4-4"/><circle cx="12" cy="12" r="10"/></svg>
+                  <span><strong>Theme 2.0 JSON Templates:</strong> Clean modular architecture with custom sections, blocks, and schema presets.</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <svg class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m9 12 2 2 4-4"/><circle cx="12" cy="12" r="10"/></svg>
+                  <span><strong>CRO &amp; Cart Performance:</strong> Sticky add-to-cart, slide-out drawer cart with cross-sells, free-shipping tiers.</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <svg class="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m9 12 2 2 4-4"/><circle cx="12" cy="12" r="10"/></svg>
+                  <span><strong>Metafields &amp; Custom Data:</strong> Rich dynamic specifications without third-party app bloat.</span>
+                </li>
+              </ul>
+            </div>
+            <div class="mt-4 pt-3 border-t border-emerald-100">
+              <a href="https://wa.me/917230899299?text=Hi%20Raman,%20I%20need%20help%20with%20a%20Shopify%20store!" target="_blank" class="inline-flex items-center gap-1.5 text-xs font-bold text-emerald-800 hover:underline">
+                Hire Raman for Shopify Store Development &rarr;
+              </a>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== TECHNICAL SKILLS & COMPETENCIES ==================== -->
+    <section id="skills" class="py-14 md:py-20 bg-slate-50/70 border-b border-slate-200 no-print">
+      <div class="portfolio-container">
+        
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
+          <div>
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-900 text-white text-xs font-semibold uppercase tracking-wider mb-3">
+              <svg class="w-3.5 h-3.5 text-blue-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>
+              <span>ATS-Indexed Technical Stack</span>
+            </div>
+            <h2 id="skills-heading" class="text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight text-slate-900">Technical Skills &amp; Core Competencies</h2>
+            <p class="mt-2 text-slate-600 text-sm sm:text-base max-w-2xl leading-relaxed">
+              Comprehensive technical proficiencies validated across 43+ commercial WordPress, Shopify, WooCommerce, and full-stack web platforms.
+            </p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+          <!-- 1. WordPress & CMS Ecosystem -->
+          <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-2xs hover:shadow-md transition">
+            <div class="flex items-center gap-2.5 mb-4">
+              <div class="w-9 h-9 rounded-xl bg-blue-100 text-blue-800 flex items-center justify-center font-bold text-sm">WP</div>
+              <div>
+                <h3 class="text-base font-bold text-slate-900">WordPress &amp; CMS Ecosystem</h3>
+                <p class="text-xs text-slate-500">Core Specialty</p>
+              </div>
+            </div>
+            <div class="flex flex-wrap gap-2 text-xs">
+              <span class="px-2.5 py-1 rounded-lg bg-blue-50 text-blue-800 border border-blue-200/60 font-semibold">Elementor / Pro</span>
+              <span class="px-2.5 py-1 rounded-lg bg-blue-50 text-blue-800 border border-blue-200/60 font-semibold">ACF (Advanced Custom Fields)</span>
+              <span class="px-2.5 py-1 rounded-lg bg-blue-50 text-blue-800 border border-blue-200/60 font-semibold">Custom Post Types (CPT)</span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-800 border border-slate-200 font-medium">Gutenberg Editor</span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-800 border border-slate-200 font-medium">WooCommerce</span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-800 border border-slate-200 font-medium">Theme Customization</span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-800 border border-slate-200 font-medium">Wix Development</span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-800 border border-slate-200 font-medium">Webflow</span>
+            </div>
+          </div>
+
+          <!-- 2. Shopify & E-Commerce -->
+          <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-2xs hover:shadow-md transition">
+            <div class="flex items-center gap-2.5 mb-4">
+              <div class="w-9 h-9 rounded-xl bg-emerald-100 text-emerald-800 flex items-center justify-center font-bold text-sm">SP</div>
+              <div>
+                <h3 class="text-base font-bold text-slate-900">Shopify &amp; E-Commerce</h3>
+                <p class="text-xs text-slate-500">Theme 2.0 &amp; CRO</p>
+              </div>
+            </div>
+            <div class="flex flex-wrap gap-2 text-xs">
+              <span class="px-2.5 py-1 rounded-lg bg-emerald-50 text-emerald-800 border border-emerald-200/60 font-semibold">Shopify Liquid</span>
+              <span class="px-2.5 py-1 rounded-lg bg-emerald-50 text-emerald-800 border border-emerald-200/60 font-semibold">Theme 2.0 Architecture</span>
+              <span class="px-2.5 py-1 rounded-lg bg-emerald-50 text-emerald-800 border border-emerald-200/60 font-semibold">Custom Sections &amp; Blocks</span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-800 border border-slate-200 font-medium">Shopify Metafields</span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-800 border border-slate-200 font-medium">Cart Drawer Customization</span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-800 border border-slate-200 font-medium">App Integration</span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-800 border border-slate-200 font-medium">Checkout Flow UX</span>
+            </div>
+          </div>
+
+          <!-- 3. Front-End Engineering -->
+          <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-2xs hover:shadow-md transition">
+            <div class="flex items-center gap-2.5 mb-4">
+              <div class="w-9 h-9 rounded-xl bg-indigo-100 text-indigo-800 flex items-center justify-center font-bold text-sm">FE</div>
+              <div>
+                <h3 class="text-base font-bold text-slate-900">Front-End Engineering</h3>
+                <p class="text-xs text-slate-500">UI / UX &amp; Modern JS</p>
+              </div>
+            </div>
+            <div class="flex flex-wrap gap-2 text-xs">
+              <span class="px-2.5 py-1 rounded-lg bg-indigo-50 text-indigo-800 border border-indigo-200/60 font-semibold">HTML5 / Semantic UI</span>
+              <span class="px-2.5 py-1 rounded-lg bg-indigo-50 text-indigo-800 border border-indigo-200/60 font-semibold">CSS3 / SASS / Flexbox / Grid</span>
+              <span class="px-2.5 py-1 rounded-lg bg-indigo-50 text-indigo-800 border border-indigo-200/60 font-semibold">JavaScript (ES6+)</span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-800 border border-slate-200 font-medium">Bootstrap 5</span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-800 border border-slate-200 font-medium">Tailwind CSS</span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-800 border border-slate-200 font-medium">React.js</span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-800 border border-slate-200 font-medium">Next.js Basics</span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-800 border border-slate-200 font-medium">Responsive Design</span>
+            </div>
+          </div>
+
+          <!-- 4. Backend, PHP & Server Hosting -->
+          <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-2xs hover:shadow-md transition">
+            <div class="flex items-center gap-2.5 mb-4">
+              <div class="w-9 h-9 rounded-xl bg-amber-100 text-amber-800 flex items-center justify-center font-bold text-sm">SRV</div>
+              <div>
+                <h3 class="text-base font-bold text-slate-900">Backend &amp; Server Hosting</h3>
+                <p class="text-xs text-slate-500">DevOps &amp; Infrastructure</p>
+              </div>
+            </div>
+            <div class="flex flex-wrap gap-2 text-xs">
+              <span class="px-2.5 py-1 rounded-lg bg-amber-50 text-amber-800 border border-amber-200/60 font-semibold">PHP &amp; MySQL</span>
+              <span class="px-2.5 py-1 rounded-lg bg-amber-50 text-amber-800 border border-amber-200/60 font-semibold">Server Hosting Setup</span>
+              <span class="px-2.5 py-1 rounded-lg bg-amber-50 text-amber-800 border border-amber-200/60 font-semibold">cPanel &amp; Web Hosting</span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-800 border border-slate-200 font-medium">DNS Configuration</span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-800 border border-slate-200 font-medium">SSL Certificates</span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-800 border border-slate-200 font-medium">Cloudflare CDN</span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-800 border border-slate-200 font-medium">Site Migration</span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-800 border border-slate-200 font-medium">Backups &amp; Security</span>
+            </div>
+          </div>
+
+          <!-- 5. Speed Optimization & Performance -->
+          <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-2xs hover:shadow-md transition">
+            <div class="flex items-center gap-2.5 mb-4">
+              <div class="w-9 h-9 rounded-xl bg-purple-100 text-purple-800 flex items-center justify-center font-bold text-sm">OPT</div>
+              <div>
+                <h3 class="text-base font-bold text-slate-900">Speed &amp; Performance</h3>
+                <p class="text-xs text-slate-500">Core Web Vitals</p>
+              </div>
+            </div>
+            <div class="flex flex-wrap gap-2 text-xs">
+              <span class="px-2.5 py-1 rounded-lg bg-purple-50 text-purple-800 border border-purple-200/60 font-semibold">PageSpeed 90+ Tuning</span>
+              <span class="px-2.5 py-1 rounded-lg bg-purple-50 text-purple-800 border border-purple-200/60 font-semibold">WP Rocket</span>
+              <span class="px-2.5 py-1 rounded-lg bg-purple-50 text-purple-800 border border-purple-200/60 font-semibold">LiteSpeed Cache</span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-800 border border-slate-200 font-medium">Image Optimization / WebP</span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-800 border border-slate-200 font-medium">CSS/JS Minification</span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-800 border border-slate-200 font-medium">Lazy Loading</span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-800 border border-slate-200 font-medium">Database Cleanup</span>
+            </div>
+          </div>
+
+          <!-- 6. Soft Skills & Workflow -->
+          <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-2xs hover:shadow-md transition">
+            <div class="flex items-center gap-2.5 mb-4">
+              <div class="w-9 h-9 rounded-xl bg-rose-100 text-rose-800 flex items-center justify-center font-bold text-sm">PRO</div>
+              <div>
+                <h3 class="text-base font-bold text-slate-900">Professional Leadership</h3>
+                <p class="text-xs text-slate-500">Communication &amp; Workflow</p>
+              </div>
+            </div>
+            <div class="flex flex-wrap gap-2 text-xs">
+              <span class="px-2.5 py-1 rounded-lg bg-rose-50 text-rose-800 border border-rose-200/60 font-semibold">Git &amp; GitHub</span>
+              <span class="px-2.5 py-1 rounded-lg bg-rose-50 text-rose-800 border border-rose-200/60 font-semibold">Figma to WordPress</span>
+              <span class="px-2.5 py-1 rounded-lg bg-rose-50 text-rose-800 border border-rose-200/60 font-semibold">Client Communication</span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-800 border border-slate-200 font-medium">Problem Solving</span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-800 border border-slate-200 font-medium">Leadership &amp; Mentoring</span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-800 border border-slate-200 font-medium">Public Speaking</span>
+              <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-800 border border-slate-200 font-medium">Fluent English &amp; Hindi</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== INTERACTIVE ATS RESUME & LIVE CV ==================== -->
+    <section id="ats-resume" class="py-12 md:py-20 border-t border-slate-200 bg-slate-50/60">
+      <div class="portfolio-container">
+        
+        <!-- Controls & Header -->
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-5 mb-6 no-print">
+          <div>
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-semibold uppercase tracking-wider mb-3">
+              <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M10.5 22H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.706.706l3.588 3.588A2.4 2.4 0 0 1 20 8v6"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="m14 20 2 2 4-4"/></svg>
+              <span>Structured &amp; Machine-Readable Resume</span>
+            </div>
+            <h2 id="ats-resume-heading" class="text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight text-slate-900">Interactive ATS Resume &amp; Live CV</h2>
+            <p class="mt-2 text-slate-600 text-sm sm:text-base max-w-2xl leading-relaxed">
+              Structured with semantic HTML5 tags, standard ATS section headings, keyword-dense bullet points, and verified experience durations (<span class="font-semibold text-slate-900">3+ Years</span>). Download or print as PDF anytime.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-2 sm:flex sm:flex-wrap items-center gap-2.5 w-full lg:w-auto">
+            <button onclick="window.print()" class="col-span-2 sm:col-span-1 inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs sm:text-sm font-semibold transition cursor-pointer shadow-xs">
+              <svg class="w-4 h-4 text-emerald-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 15V3m9 12v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4m4-5 5 5 5-5"/></svg>
+              <span>Save Resume as PDF</span>
+            </button>
+            <button id="copy-ats-btn" onclick="copyAtsResumeText()" class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-white hover:bg-slate-100 text-slate-700 border border-slate-200 text-xs sm:text-sm font-medium transition cursor-pointer shadow-2xs">
+              <svg class="w-4 h-4 text-blue-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+              <span class="truncate">Copy ATS Text</span>
+            </button>
+            <button id="toggle-resume-btn" onclick="toggleResume()" aria-expanded="true" class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-white hover:bg-slate-100 text-slate-700 border border-slate-200 text-xs sm:text-sm font-medium transition cursor-pointer">
+              <span id="toggle-resume-text">Collapse</span>
+              <svg id="toggle-resume-icon" class="w-4 h-4 transition transform rotate-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m18 15-6-6-6 6"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- ATS Metric Highlights -->
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-3.5 mb-6 no-print">
+          <div class="bg-white border border-slate-200 rounded-xl p-3.5 flex flex-col justify-between gap-2 shadow-2xs">
+            <div class="flex items-center justify-between gap-1.5">
+              <p class="text-[11px] sm:text-xs text-slate-500 font-medium">ATS Parseability</p>
+              <span class="px-2 py-0.5 text-[10px] font-mono font-semibold bg-emerald-50 text-emerald-700 rounded-md border border-emerald-200">100% Score</span>
+            </div>
+            <p class="text-base sm:text-lg font-extrabold text-emerald-700 leading-tight">Semantic HTML5</p>
+          </div>
+          <div class="bg-white border border-slate-200 rounded-xl p-3.5 flex flex-col justify-between gap-2 shadow-2xs">
+            <div class="flex items-center justify-between gap-1.5">
+              <p class="text-[11px] sm:text-xs text-slate-500 font-medium">Live Experience</p>
+              <span class="px-2 py-0.5 text-[10px] font-mono font-semibold bg-blue-50 text-blue-700 rounded-md border border-blue-200">Verified</span>
+            </div>
+            <p class="text-base sm:text-lg font-extrabold text-slate-900 leading-tight">3+ Years</p>
+          </div>
+          <div class="bg-white border border-slate-200 rounded-xl p-3.5 flex flex-col justify-between gap-2 shadow-2xs">
+            <div class="flex items-center justify-between gap-1.5">
+              <p class="text-[11px] sm:text-xs text-slate-500 font-medium">Delivered Projects</p>
+              <span class="px-2 py-0.5 text-[10px] font-mono font-semibold bg-slate-100 text-slate-700 rounded-md border border-slate-200">Portfolio</span>
+            </div>
+            <p class="text-base sm:text-lg font-extrabold text-slate-900 leading-tight">43+ Websites</p>
+          </div>
+          <div class="bg-white border border-slate-200 rounded-xl p-3.5 flex flex-col justify-between gap-2 shadow-2xs">
+            <div class="flex items-center justify-between gap-1.5">
+              <p class="text-[11px] sm:text-xs text-slate-500 font-medium">Core Stack</p>
+              <span class="px-2 py-0.5 text-[10px] font-mono font-semibold bg-emerald-50 text-emerald-700 rounded-md border border-emerald-200">Full-Stack</span>
+            </div>
+            <p class="text-base sm:text-lg font-extrabold text-slate-900 leading-tight">WordPress &amp; Shopify</p>
+          </div>
+        </div>
+
+        <!-- ATS Printable Resume Document Container -->
+        <div id="resume-container">
+          <div id="resume-document" class="bg-white border border-slate-200 rounded-2xl p-6 sm:p-10 shadow-xs max-w-5xl mx-auto space-y-8">
+            
+            <!-- Resume Header -->
+            <div class="border-b border-slate-200 pb-6">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div>
+                  <h3 class="text-2xl sm:text-3xl font-extrabold text-slate-900">RAMAN KUMAR</h3>
+                  <p class="text-base font-semibold text-blue-700 mt-1">WordPress &amp; Shopify Developer · Front-End Specialist</p>
+                  <p class="text-xs text-slate-500 mt-0.5">Udaipur, Rajasthan, India · Exp: 3+ Years</p>
+                </div>
+                <div class="text-xs text-slate-600 sm:text-right space-y-1">
+                  <p><strong>Email:</strong> <a href="mailto:developerraman10@gmail.com" class="text-blue-600 hover:underline">developerraman10@gmail.com</a></p>
+                  <p><strong>Phone:</strong> <a href="tel:+917230899299" class="text-slate-800 font-medium">+91 7230899299</a></p>
+                  <p><strong>Location:</strong> Udaipur, Rajasthan, India</p>
+                  <p><strong>WhatsApp:</strong> <a href="https://wa.me/917230899299" target="_blank" class="text-emerald-700 font-medium">+91 7230899299</a></p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Objective / Professional Summary -->
+            <div>
+              <h4 class="text-xs font-bold uppercase tracking-wider text-slate-500 border-b border-slate-200 pb-1 mb-3">Objective &amp; Professional Summary</h4>
+              <p class="text-sm text-slate-700 leading-relaxed">
+                I aspire to join an organization where I can apply my knowledge and technical skills to contribute towards achieving the organization's goals. I am keen to learn and grow, and I believe that working in such an environment will provide me with valuable work experience. With over 3 years of hands-on professional experience, I have developed and delivered 43+ commercial websites, specializing in high-performance WordPress themes, Elementor Pro, Custom Post Types, Advanced Custom Fields (ACF), Shopify Liquid storefronts, WooCommerce, Wix, and speed optimization. My objective is to become a top professional in my field alongside organizational growth.
+              </p>
+            </div>
+
+            <!-- Technical Skills & Core Competencies -->
+            <div>
+              <h4 class="text-xs font-bold uppercase tracking-wider text-slate-500 border-b border-slate-200 pb-1 mb-3">Technical Skills &amp; Competencies</h4>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-slate-700">
+                <div>
+                  <p><strong>CMS &amp; E-Commerce:</strong> WordPress, Elementor / Elementor Pro, Gutenberg Editor, ACF (Advanced Custom Fields), Custom Post Types, WooCommerce, Shopify (Liquid), Wix, Webflow</p>
+                  <p class="mt-1.5"><strong>Frontend Engineering:</strong> HTML5, CSS3, JavaScript (ES6+), Bootstrap, Tailwind CSS, React.js, Next.js</p>
+                </div>
+                <div>
+                  <p><strong>Backend &amp; Server:</strong> PHP, MySQL, Server Hosting, cPanel Management, DNS Configuration, SSL Setup, Site Migration &amp; Backups</p>
+                  <p class="mt-1.5"><strong>Performance &amp; Tools:</strong> Speed Optimization, WP Rocket, LiteSpeed, Git, GitHub, VS Code, Troubleshooting, Core Web Vitals</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Professional Experience -->
+            <div>
+              <h4 class="text-xs font-bold uppercase tracking-wider text-slate-500 border-b border-slate-200 pb-1 mb-4">Professional Work Experience</h4>
+              <div class="space-y-5">
+                
+                <!-- Role 1: Lantern Internal -->
+                <div>
+                  <div class="flex flex-wrap items-center justify-between gap-1">
+                    <h5 class="text-sm font-bold text-slate-900">WordPress &amp; Shopify Developer — Lantern Internal</h5>
+                    <span class="text-xs font-mono text-slate-500 font-semibold">Oct 2024 – Present (Joined 13 Oct 2024)</span>
+                  </div>
+                  <p class="text-xs font-medium text-emerald-800">Udaipur / International Project Delivery · Full-Time</p>
+                  <ul class="list-disc list-outside ml-4 mt-2 space-y-1 text-xs text-slate-700 leading-relaxed">
+                    <li>Lead WordPress and Shopify developer designing and optimizing high-performance, conversion-focused web solutions.</li>
+                    <li>Engineer custom Shopify Liquid templates, sections, and collection filtration for international e-commerce clients.</li>
+                    <li>Develop custom WordPress builds with Elementor Pro, Advanced Custom Fields (ACF), and WooCommerce payment gateways.</li>
+                    <li>Execute site speed optimization, achieving 90+ Google PageSpeed and high Core Web Vitals benchmarks.</li>
+                  </ul>
+                </div>
+
+                <!-- Role 2: Marketincrew -->
+                <div>
+                  <div class="flex flex-wrap items-center justify-between gap-1">
+                    <h5 class="text-sm font-bold text-slate-900">WordPress Developer — Marketincrew</h5>
+                    <span class="text-xs font-mono text-slate-500 font-semibold">Oct 2024</span>
+                  </div>
+                  <p class="text-xs font-medium text-blue-800">Udaipur · International Projects</p>
+                  <ul class="list-disc list-outside ml-4 mt-2 space-y-1 text-xs text-slate-700 leading-relaxed">
+                    <li>WordPress and Shopify Developer managing international web projects with expertise in designing and optimizing web solutions.</li>
+                    <li>Built interactive landing pages and conversion funnels with custom CSS and Elementor Pro modules.</li>
+                  </ul>
+                </div>
+
+                <!-- Role 3: Brand Chanakya -->
+                <div>
+                  <div class="flex flex-wrap items-center justify-between gap-1">
+                    <h5 class="text-sm font-bold text-slate-900">WordPress Developer — Brand Chanakya</h5>
+                    <span class="text-xs font-mono text-slate-500 font-semibold">Feb 2023 – Sep 2024 (1 Year, 8 Months)</span>
+                  </div>
+                  <p class="text-xs font-medium text-slate-800">Udaipur · Full-Time</p>
+                  <ul class="list-disc list-outside ml-4 mt-2 space-y-1 text-xs text-slate-700 leading-relaxed">
+                    <li>Full-time WordPress Developer specializing in custom development, theme customization, and client website maintenance.</li>
+                    <li>Successfully built, launched, and managed over 20 client websites across diverse industries (e-commerce, healthcare, hospitality, corporate).</li>
+                    <li>Created user-friendly, responsive websites with strong design, Custom Post Types, Advanced Custom Fields, and Gutenberg/Elementor.</li>
+                  </ul>
+                </div>
+
+                <!-- Role 4: Lakebrains Technologies -->
+                <div>
+                  <div class="flex flex-wrap items-center justify-between gap-1">
+                    <h5 class="text-sm font-bold text-slate-900">WordPress Developer — Lakebrains Technologies</h5>
+                    <span class="text-xs font-mono text-slate-500 font-semibold">Oct 2022 – Feb 2023 (5 Months)</span>
+                  </div>
+                  <p class="text-xs font-medium text-slate-800">Udaipur · Full-Time</p>
+                  <ul class="list-disc list-outside ml-4 mt-2 space-y-1 text-xs text-slate-700 leading-relaxed">
+                    <li>Built over 5 full websites from scratch and managed more than 10 client websites for short turnaround milestones.</li>
+                    <li>Handled server hosting management, cPanel setup, DNS records, SSL certification, and bug troubleshooting.</li>
+                  </ul>
+                </div>
+
+                <!-- Role 5: Fusion Business Solutions -->
+                <div>
+                  <div class="flex flex-wrap items-center justify-between gap-1">
+                    <h5 class="text-sm font-bold text-slate-900">Front-End Developer Associate — Fusion Business Solutions Pvt. Ltd.</h5>
+                    <span class="text-xs font-mono text-slate-500 font-semibold">May 2022 – Aug 2022 (4 Months)</span>
+                  </div>
+                  <p class="text-xs font-medium text-slate-800">Udaipur · Full-Time</p>
+                  <ul class="list-disc list-outside ml-4 mt-2 space-y-1 text-xs text-slate-700 leading-relaxed">
+                    <li>Worked as a Front-End Developer, handling several projects using HTML, CSS, JavaScript, Bootstrap, React, and Next.js.</li>
+                    <li>Developed responsive UI components, mobile-first styling, and clean cross-browser compatible layouts.</li>
+                  </ul>
+                </div>
+
+              </div>
+            </div>
+
+            <!-- Key Delivered Projects Summary -->
+            <div>
+              <h4 class="text-xs font-bold uppercase tracking-wider text-slate-500 border-b border-slate-200 pb-1 mb-3">Key Delivered Projects (43+ Commercial Websites)</h4>
+              <div class="space-y-3 text-xs text-slate-700">
+                <div>
+                  <p class="font-bold text-slate-900">Shopify E-Commerce Stores (5 Stores):</p>
+                  <p class="text-slate-600 mt-0.5">Cotton Cottage (cottoncottageindia.com), Force USA India (forceusa.in), The Cacti Store (thecactistore.com), Hoyo Social (hoyosocial.com), Mansi Jewels (mansijewels.in).</p>
+                </div>
+                <div>
+                  <p class="font-bold text-slate-900">Featured WordPress Websites (29 Sites):</p>
+                  <p class="text-slate-600 mt-0.5">Bigchefspices (bigchefspices.com), Fibrograts (fibrograts.com), Villa In Udaipur (villainnudaipur.com), Dr. Deepa Singh (drdeepasingh.com), I am Lasers (iamlasers.com), Ibermat (ibdermat.com), Indraprastha (indraprasthamuzaffarpur.com), Tattvam Interiors (tattvaminteriors.com), Laureate School (laureatehighschool.com), Brand Chanakya (brandchanakya.in), Egypt Wealth Report (egyptwealthreport.com), Credere Counsel (crederecounsel.org), MN Photography (mnphotography.in), Honey Salon (honeysalonandmakeup.com), Varun Surana (varunsurana.in), Endeavour (endeavourinnovations.com), Prajjwal (prajjwal.co.in), SVH Udaipur (svhudaipur.com), Rajmineral (rajmineral.in), Alterdry (alterdry.com), Karuna Deora (karunadeora.in), Keyway Abroad (keywayabroad.com), KG Construction (kgconstructionudaipur.com), Dononman (dononmaninternational.com), Kaya Kalya (kayakalya.com), Wedclick (wedclick.in), Super Precast (superprecast.com), Entforall (entforall.com), Udaipur Patrika (udaipurpatrika.com).</p>
+                </div>
+                <div>
+                  <p class="font-bold text-slate-900">Wix &amp; Web Applications (9 Sites):</p>
+                  <p class="text-slate-600 mt-0.5">Payal Kothari (payalkothari.com), Saanwee (saanwee.com), Dr Sheth Clinics (drshethsclinics.com), Alliance Direct (alliancedirect.co.in), GTScx (gtscx.ai), Marketincrew (engage.marketincrew.com), Digibcard (digibcard.com), Narivitos (narivitos.com), Bnzgreen (bnzgreen.io).</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Education -->
+            <div>
+              <h4 class="text-xs font-bold uppercase tracking-wider text-slate-500 border-b border-slate-200 pb-1 mb-3">Education</h4>
+              <div class="space-y-2 text-xs text-slate-700">
+                <div class="flex flex-wrap items-center justify-between gap-1">
+                  <p><strong>Bachelor of Technology (B.Tech)</strong> — RTU, Kota</p>
+                  <span class="font-mono text-slate-500">2017 – 2021 | Score: 68%</span>
+                </div>
+                <div class="flex flex-wrap items-center justify-between gap-1">
+                  <p><strong>Senior Secondary (12th Science / Maths)</strong> — RBSE Board</p>
+                  <span class="font-mono text-slate-500">2016 – 2017 | Score: 69%</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Personal Details, Soft Skills & Languages -->
+            <div class="border-t border-slate-200 pt-4">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs text-slate-700">
+                <div>
+                  <p><strong>Languages:</strong> English (Fluent / Professional), Hindi (Native)</p>
+                  <p class="mt-1"><strong>Soft Skills:</strong> Leadership, Communication, Problem Solving, Creativity, Enthusiasm, Public Speaking</p>
+                </div>
+                <div>
+                  <p><strong>Date of Birth:</strong> 10 October 1999</p>
+                  <p class="mt-1"><strong>Marital Status:</strong> Single</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT & FOOTER SECTION ==================== -->
+    <footer id="contact" class="bg-white pt-14 pb-12 md:pt-20 md:pb-16 border-t border-slate-200 no-print">
+      <div class="portfolio-container">
+        
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 mb-12">
+          
+          <!-- Education & Credentials Card -->
+          <div class="lg:col-span-5 bg-slate-50/80 rounded-2xl border border-slate-200 p-6 sm:p-7 flex flex-col justify-between">
+            <div>
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border border-slate-200 text-slate-800 text-xs font-semibold uppercase tracking-wider mb-4">
+                <svg class="w-4 h-4 text-blue-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6m-16-3.5V16a6 6 0 0 0 12 0v-3.5"/></svg>
+                <span>Education &amp; Background</span>
+              </div>
+              <h3 class="text-xl font-bold text-slate-900 mb-2">Bachelor of Technology (B.Tech)</h3>
+              <p class="text-sm font-semibold text-blue-800 mb-4">Rajasthan Technical University (RTU), Kota</p>
+              
+              <div class="space-y-3 text-xs text-slate-600">
+                <div class="flex items-center justify-between p-3 rounded-xl bg-white border border-slate-200/80">
+                  <span>B.Tech Graduation (2017 – 2021)</span>
+                  <span class="font-mono font-bold text-slate-900 bg-slate-100 px-2 py-0.5 rounded">68%</span>
+                </div>
+                <div class="flex items-center justify-between p-3 rounded-xl bg-white border border-slate-200/80">
+                  <span>12th Science / Maths (RBSE Board, 2017)</span>
+                  <span class="font-mono font-bold text-slate-900 bg-slate-100 px-2 py-0.5 rounded">69%</span>
+                </div>
+                <div class="flex items-center justify-between p-3 rounded-xl bg-white border border-slate-200/80">
+                  <span>Current Base Location</span>
+                  <span class="font-medium text-slate-900">Udaipur, Rajasthan, India</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-6 pt-4 border-t border-slate-200/70 text-xs text-slate-500">
+              <p>Fluent in <strong>English</strong> and <strong>Hindi</strong>. Ready for international remote engagements and full-time technical leadership.</p>
+            </div>
+          </div>
+
+          <!-- Get in Touch & Contact Form -->
+          <div class="lg:col-span-7 bg-white rounded-2xl border border-slate-200 p-6 sm:p-7 shadow-xs">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 text-blue-800 border border-blue-200 text-xs font-semibold uppercase tracking-wider mb-4">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <span>Get In Touch</span>
+            </div>
+            <h3 class="text-2xl font-bold text-slate-900 mb-2">Let's Build Something High-Converting Together.</h3>
+            <p class="text-sm text-slate-600 mb-6">
+              Have a WordPress website, custom Shopify store, or e-commerce optimization project in mind? Reach out directly via email, phone, or instant WhatsApp chat.
+            </p>
+
+            <!-- Direct Contact Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-6">
+              <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 flex flex-col justify-between">
+                <div>
+                  <p class="text-[11px] font-semibold uppercase tracking-wider text-slate-500">Email Direct</p>
+                  <p class="text-sm font-bold text-slate-900 mt-1 break-all">developerraman10@gmail.com</p>
+                </div>
+                <div class="mt-3 flex gap-2">
+                  <a href="mailto:developerraman10@gmail.com" class="text-xs font-semibold text-blue-700 hover:underline">Send Email &rarr;</a>
+                  <button onclick="copyToClipboard('developerraman10@gmail.com', 'Email copied to clipboard!')" class="text-xs text-slate-500 hover:text-slate-800">Copy</button>
+                </div>
+              </div>
+
+              <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 flex flex-col justify-between">
+                <div>
+                  <p class="text-[11px] font-semibold uppercase tracking-wider text-slate-500">Phone / WhatsApp</p>
+                  <p class="text-sm font-bold text-slate-900 mt-1">+91 7230899299</p>
+                </div>
+                <div class="mt-3 flex gap-2">
+                  <a href="https://wa.me/917230899299?text=Hi%20Raman,%20I%20would%20like%20to%20discuss%20a%20project!" target="_blank" class="text-xs font-semibold text-emerald-700 hover:underline">Chat on WhatsApp &rarr;</a>
+                  <button onclick="copyToClipboard('+917230899299', 'Phone number copied to clipboard!')" class="text-xs text-slate-500 hover:text-slate-800">Copy</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Quick Inquiry Mail Form -->
+            <form onsubmit="handleInquiry(event)" class="space-y-3">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <input type="text" id="sender-name" required placeholder="Your Name" class="w-full px-3.5 py-2.5 text-xs sm:text-sm bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-600">
+                <input type="email" id="sender-email" required placeholder="Your Email Address" class="w-full px-3.5 py-2.5 text-xs sm:text-sm bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-600">
+              </div>
+              <textarea id="sender-msg" required rows="3" placeholder="Briefly describe your project requirements (WordPress, Shopify, WooCommerce, speed optimization...)" class="w-full px-3.5 py-2.5 text-xs sm:text-sm bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-600"></textarea>
+              <button type="submit" class="w-full py-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs sm:text-sm font-semibold transition shadow-xs flex items-center justify-center gap-2">
+                <svg class="w-4 h-4 text-emerald-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+                <span>Send Message to Raman</span>
+              </button>
+            </form>
+
+          </div>
+
+        </div>
+
+        <!-- Footer Bottom Bar -->
+        <div class="pt-8 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+          <p>&copy; <span id="current-year"></span> Raman Kumar. All rights reserved. WordPress &amp; Shopify Developer based in Udaipur, Rajasthan.</p>
+          <div class="flex items-center gap-4">
+            <a href="#top" class="hover:text-blue-600 transition flex items-center gap-1 font-semibold">
+              <span>Back to Top</span>
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m18 15-6-6-6 6"/></svg>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- ==================== FLOATING WHATSAPP CHAT BUTTON ==================== -->
+  <div class="fixed bottom-6 right-6 z-40 no-print">
+    <a href="https://wa.me/917230899299?text=Hi%20Raman,%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20connect!" target="_blank" rel="noopener noreferrer" class="group relative flex items-center justify-center w-14 h-14 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300" aria-label="Chat on WhatsApp with Raman">
+      <!-- Pulse Effect -->
+      <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-30"></span>
+      <svg class="w-7 h-7 fill-current relative z-10" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+      <!-- Tooltip -->
+      <span class="absolute right-16 top-1/2 -translate-y-1/2 px-3 py-1.5 rounded-xl bg-slate-900 text-white text-xs font-semibold whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity duration-200 pointer-events-none shadow-md">
+        Chat with Raman on WhatsApp
+      </span>
+    </a>
+  </div>
+
+  <!-- ==================== TOAST NOTIFICATION CONTAINER ==================== -->
+  <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none">
+    <div class="px-4 py-2.5 rounded-xl bg-slate-900 text-white text-xs sm:text-sm font-semibold shadow-xl border border-slate-700 flex items-center gap-2">
+      <svg class="w-4 h-4 text-emerald-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m9 12 2 2 4-4"/><circle cx="12" cy="12" r="10"/></svg>
+      <span id="toast-message">Copied to clipboard!</span>
+    </div>
+  </div>
+
+  <!-- ==================== CLIENT JAVASCRIPT ==================== -->
+  <script>
+    // Project Dataset
+    const ALL_PROJECTS = [{"id": "cotton-cottage", "title": "Cotton Cottage", "category": "Shopify", "industry": "E-Commerce & D2C", "url": "https://cottoncottageindia.com/", "tag": "Featured D2C Brand", "description": "Iconic handcrafted Indian cotton wear and contemporary apparel D2C storefront. Built with custom Shopify Liquid sections, high-converting product pages, collection filters, and optimized checkout flow.", "tech": ["Shopify", "Liquid", "Theme 2.0", "Custom Sections", "CRO", "Speed Optimization"]}, {"id": "forceusa", "title": "Force USA India", "category": "Shopify", "industry": "E-Commerce & D2C", "url": "https://forceusa.in/", "tag": "Fitness & Commercial Equipment", "description": "Premier strength and home gym fitness equipment flagship e-commerce store. Engineered with heavy-load catalog navigation, product specification tabs, bundle add-to-cart, and mobile-first UX.", "tech": ["Shopify", "Liquid", "Cart Optimization", "Product Showcase", "Mobile-First"]}, {"id": "the-cacti-store", "title": "The Cacti Store", "category": "Shopify", "industry": "Hospitality & Lifestyle", "url": "https://thecactistore.com/", "tag": "Exotic Botanical & Planters", "description": "Bespoke online nursery and artisanal botanical store featuring rare cacti cultivars, planters, and pottery with rich imagery, responsive layouts, and seamless payment integration.", "tech": ["Shopify", "Liquid", "Minimalist Design", "E-Commerce", "Image Optimization"]}, {"id": "hoyo-social", "title": "Hoyo Social", "category": "Shopify", "industry": "Hospitality & Lifestyle", "url": "https://hoyosocial.com/", "tag": "Streetwear & Lifestyle D2C", "description": "Contemporary streetwear and lifestyle fashion brand storefront with aesthetic visual storytelling, lookbook galleries, drop countdowns, and dynamic inventory sync.", "tech": ["Shopify", "Liquid", "Lookbook UX", "Custom CSS", "Conversion Design"]}, {"id": "mansi-jewels", "title": "Mansi Jewels", "category": "Shopify", "industry": "E-Commerce & D2C", "url": "https://mansijewels.in/", "tag": "Luxury Diamond & Fine Jewellery", "description": "High-end diamond and fine jewellery store designed for luxury e-commerce. Features certificate verification badges, high-resolution zoom, ring size selector, and trust-first checkout UX.", "tech": ["Shopify", "Liquid", "Luxury E-Commerce", "Jewellery UX", "Mobile Responsive"]}, {"id": "bigchefspices", "title": "Bigchefspices", "category": "WordPress", "industry": "E-Commerce & D2C", "url": "https://bigchefspices.com/", "tag": "Spices & Food E-Commerce", "description": "Comprehensive spices and condiments WooCommerce portal with bulk ordering, categorized spice collections, coupon management, and fast mobile navigation.", "tech": ["WordPress", "WooCommerce", "Elementor Pro", "Payment Gateway", "Speed Optimization"]}, {"id": "fibrograts", "title": "Fibrograts", "category": "WordPress", "industry": "Corporate & Tech", "url": "https://fibrograts.com/", "tag": "Industrial FRP Manufacturing", "description": "Industrial composite grating, handrails, and cable tray engineering manufacturer website with downloadable technical data sheets and custom RFQ quote inquiry forms.", "tech": ["WordPress", "Elementor Pro", "Custom Post Types", "Lead Capture", "Responsive"]}, {"id": "villainnudaipur", "title": "Villa In Udaipur", "category": "WordPress", "industry": "Hospitality & Lifestyle", "url": "https://villainnudaipur.com/", "tag": "Luxury Hospitality & Resort", "description": "Luxury villa and heritage resort booking portal in Udaipur with interactive photo galleries, amenity highlights, location guides, and direct reservation inquiries.", "tech": ["WordPress", "Elementor Pro", "Booking Flow", "Photo Gallery", "Local SEO"]}, {"id": "drdeepasingh", "title": "Dr. Deepa Singh", "category": "WordPress", "industry": "Healthcare & Clinical", "url": "https://drdeepasingh.com/", "tag": "Healthcare Specialist Clinic", "description": "Professional medical clinic portal featuring doctor bio, specialized clinical treatments, patient testimonials, and integrated appointment request forms.", "tech": ["WordPress", "Elementor Pro", "Appointment Form", "Medical SEO", "Mobile Friendly"]}, {"id": "iamlasers", "title": "I am Lasers", "category": "WordPress", "industry": "Healthcare & Clinical", "url": "https://iamlasers.com/", "tag": "Aesthetic & Cosmetic Clinic", "description": "Cosmetic laser dermatology and aesthetic treatment center portal highlighting advanced equipment, before/after results, and consultation booking.", "tech": ["WordPress", "Elementor Pro", "ACF", "Clinical Treatments", "Speed Tuning"]}, {"id": "ibermat", "title": "Ibermat", "category": "WordPress", "industry": "Healthcare & Clinical", "url": "https://ibdermat.com/", "tag": "Dermatology & Skin Care", "description": "Dermatology and skin healthcare clinic platform with procedural guides, patient FAQs, physician credentials, and direct consultation contact points.", "tech": ["WordPress", "Custom CSS", "Elementor", "Healthcare UX", "SEO Schema"]}, {"id": "indraprastha", "title": "Indraprastha Muzaffarpur", "category": "WordPress", "industry": "Hospitality & Lifestyle", "url": "https://indraprasthamuzaffarpur.com/", "tag": "Hotel, Banquet & Dining", "description": "Premier hotel, luxury banquet hall, and event venue website with room packages, wedding banquet inquiry engine, and virtual tour showcases.", "tech": ["WordPress", "Elementor Pro", "Banquet Booking", "Responsive", "Fast Hosting"]}, {"id": "tattvaminteriors", "title": "Tattvam Interiors", "category": "WordPress", "industry": "Hospitality & Lifestyle", "url": "https://tattvaminteriors.com/", "tag": "Luxury Architectural Interiors", "description": "Architectural interior design studio portfolio with full-bleed project imagery, space design case studies, design philosophy, and client consultation pipeline.", "tech": ["WordPress", "Elementor Pro", "Portfolio Grid", "Visual Aesthetics", "Mobile-First"]}, {"id": "laureate-school", "title": "Laureate School", "category": "WordPress", "industry": "Corporate & Tech", "url": "https://laureatehighschool.com/", "tag": "Educational Academy Portal", "description": "K-12 educational academy website featuring academic curriculum, faculty directory, student achievements, and digital admission inquiry forms.", "tech": ["WordPress", "Gutenberg", "ACF", "Admission Portal", "School Management UX"]}, {"id": "brand-chanakya", "title": "Brand Chanakya", "category": "WordPress", "industry": "Corporate & Tech", "url": "https://brandchanakya.in/", "tag": "Digital Growth Agency", "description": "Official website for Brand Chanakya digital marketing and branding agency. Features client case studies, performance service pages, and interactive growth audits.", "tech": ["WordPress", "Elementor Pro", "ACF", "Custom Animations", "Speed Tuning"]}, {"id": "egyptwealth", "title": "Egypt Wealth Report", "category": "WordPress", "industry": "Corporate & Tech", "url": "https://egyptwealthreport.com/", "tag": "Financial & Investment Media", "description": "Financial news, investment intelligence, and wealth market analysis publication with newsletter subscription, stock market widgets, and editorial layouts.", "tech": ["WordPress", "News Layout", "Custom Post Types", "SEO Optimization", "Fast CDN"]}, {"id": "credere-counsel", "title": "Credere Counsel", "category": "WordPress", "industry": "Corporate & Tech", "url": "https://crederecounsel.org/", "tag": "Legal & Corporate Advisory", "description": "Corporate law firm and legal consultancy website with practice area directories, attorney profiles, legal publications, and confidential case evaluation forms.", "tech": ["WordPress", "Corporate Theme", "Elementor Pro", "Security Hardening", "Clean Typography"]}, {"id": "mn-photography", "title": "MN Photography", "category": "WordPress", "industry": "Hospitality & Lifestyle", "url": "https://mnphotography.in/", "tag": "Visual Photography Studio", "description": "High-resolution photography studio portfolio showcasing luxury wedding cinematography, commercial product shoots, and event booking packages.", "tech": ["WordPress", "Lightbox Gallery", "Lazy Loading", "Elementor Pro", "Performance"]}, {"id": "honey-salon", "title": "Honey Salon & Makeup", "category": "WordPress", "industry": "Healthcare & Clinical", "url": "https://honeysalonandmakeup.com/", "tag": "Luxury Bridal & Salon", "description": "Bridal makeup studio and luxury salon website featuring bridal lookbooks, haircut/styling service menus, pricing packages, and appointment scheduling.", "tech": ["WordPress", "Elementor Pro", "Booking Calendar", "Responsive Design", "Local SEO"]}, {"id": "varun-surana", "title": "Varun Surana", "category": "WordPress", "industry": "Corporate & Tech", "url": "https://varunsurana.in/", "tag": "Executive Personal Brand", "description": "Executive portfolio and thought leadership website highlighting entrepreneurship milestones, speaking engagements, media coverage, and advisory booking.", "tech": ["WordPress", "Minimalist Portfolio", "Elementor", "Fast Loading", "Personal Brand UX"]}, {"id": "endeavour", "title": "Endeavour Innovations", "category": "WordPress", "industry": "Corporate & Tech", "url": "https://endeavourinnovations.com/", "tag": "Tech Solutions & Software", "description": "Enterprise software and digital product engineering agency portal highlighting cloud modernization, UI/UX architecture, and enterprise case studies.", "tech": ["WordPress", "Elementor Pro", "Tech Showcase", "Lead Generation", "Mobile Responsive"]}, {"id": "prajjwal", "title": "Prajjwal", "category": "WordPress", "industry": "Corporate & Tech", "url": "https://prajjwal.co.in/", "tag": "Corporate Consulting Portal", "description": "Business consulting and strategic solutions platform designed with structured service funnels, corporate credentials, and client consultation request forms.", "tech": ["WordPress", "Clean Corporate UI", "Elementor", "Fast Hosting", "Contact Integration"]}, {"id": "svh-udaipur", "title": "SVH Udaipur", "category": "WordPress", "industry": "Healthcare & Clinical", "url": "https://svhudaipur.com/", "tag": "Multi-Specialty Hospital", "description": "Healthcare center and hospital portal with department listings, emergency contact helplines, ICU/OT facilities, and doctor consultation scheduling.", "tech": ["WordPress", "Healthcare Architecture", "Elementor Pro", "Emergency Callout", "Speed"]}, {"id": "rajmineral", "title": "Rajmineral", "category": "WordPress", "industry": "Corporate & Tech", "url": "https://rajmineral.in/", "tag": "Mining & Industrial Minerals", "description": "Industrial minerals mining, processing, and worldwide export corporate platform with mineral chemical assays, processing facilities, and quotation request forms.", "tech": ["WordPress", "Elementor Pro", "Product Catalog", "Global B2B", "SEO Schema"]}, {"id": "alterdry", "title": "Alterdry", "category": "WordPress", "industry": "Corporate & Tech", "url": "https://alterdry.com/", "tag": "Industrial Moisture Systems", "description": "Industrial moisture control, dehumidification, and thermal drying systems website featuring product specs, operational principles, and technical inquiries.", "tech": ["WordPress", "B2B Showcase", "Elementor", "Technical Specs", "Responsive"]}, {"id": "karuna-deora", "title": "Karuna Deora", "category": "WordPress", "industry": "E-Commerce & D2C", "url": "https://karunadeora.in/", "tag": "Luxury Fashion & Couture", "description": "Designer haute couture, luxury ethnic bridal wear, and fashion label portal with seasonal fashion lines, custom measurement inquiries, and boutique booking.", "tech": ["WordPress", "WooCommerce", "Fashion Portfolio", "High-Res Imagery", "Mobile First"]}, {"id": "keyway-abroad", "title": "Keyway Abroad", "category": "WordPress", "industry": "Corporate & Tech", "url": "https://keywayabroad.com/", "tag": "Overseas Study & Visa Agency", "description": "Global higher education consultancy and student visa advisory portal with country guides, university search, eligibility assessment, and appointment booking.", "tech": ["WordPress", "Elementor Pro", "Country Portals", "Student Intake Forms", "SEO"]}, {"id": "kg-construction", "title": "KG Construction", "category": "WordPress", "industry": "Corporate & Tech", "url": "https://kgconstructionudaipur.com/", "tag": "Real Estate & Builders", "description": "Commercial civil engineering and residential infrastructure builder website featuring project milestones, blueprint highlights, and real estate inquiries.", "tech": ["WordPress", "Elementor Pro", "Project Timeline", "Construction Showcase", "Fast CDN"]}, {"id": "dononman", "title": "Dononman International", "category": "WordPress", "industry": "Corporate & Tech", "url": "https://dononmaninternational.com/", "tag": "Global Export & Trading", "description": "International export, logistics, and multi-commodity trading portal designed for worldwide buyers with multi-currency details and trade inquiries.", "tech": ["WordPress", "B2B Export", "Elementor", "Global Forms", "Performance"]}, {"id": "kaya-kalya", "title": "Kaya Kalya", "category": "WordPress", "industry": "Healthcare & Clinical", "url": "https://kayakalya.com/", "tag": "Ayurvedic Healthcare & Spa", "description": "Authentic Ayurvedic wellness sanctuary and holistic healing center with herbal therapy descriptions, wellness retreat packages, and consultation bookings.", "tech": ["WordPress", "Elementor Pro", "Wellness UX", "Appointment Booking", "Mobile Friendly"]}, {"id": "wedclick", "title": "Wedclick", "category": "WordPress", "industry": "Hospitality & Lifestyle", "url": "https://wedclick.in/", "tag": "Luxury Wedding Media", "description": "Cinematic wedding photography, luxury destination wedding coverage, and teaser film portal with interactive client gallery proofing and package selections.", "tech": ["WordPress", "Video Embedding", "Elementor Pro", "Gallery Filtering", "Speed"]}, {"id": "super-precast", "title": "Super Precast", "category": "WordPress", "industry": "Corporate & Tech", "url": "https://superprecast.com/", "tag": "Precast Concrete Infrastructure", "description": "Manufacturer of industrial precast concrete boundary walls, pavers, and structural components with product dimension catalogs and quote calculators.", "tech": ["WordPress", "Catalog UI", "Elementor", "Instant Quote Form", "SEO Optimization"]}, {"id": "entforall", "title": "Entforall", "category": "WordPress", "industry": "Healthcare & Clinical", "url": "https://entforall.com/", "tag": "Specialized ENT Clinic", "description": "Specialized ear, nose, and throat surgical healthcare clinic website with patient symptom guides, surgical procedure overviews, and appointment scheduling.", "tech": ["WordPress", "Healthcare SEO", "Elementor Pro", "Patient Trust UX", "Mobile Responsive"]}, {"id": "udaipur-patrika", "title": "Udaipur Patrika", "category": "WordPress", "industry": "Corporate & Tech", "url": "https://udaipurpatrika.com/", "tag": "Digital News Media Portal", "description": "Regional news media portal featuring breaking news feeds, categorical news sections, advertising slots, and high-concurrency caching architecture.", "tech": ["WordPress", "High Concurrency", "Gutenberg", "Ad Placements", "LiteSpeed Cache"]}, {"id": "payal-kothari", "title": "Payal Kothari", "category": "Wix", "industry": "Healthcare & Clinical", "url": "https://payalkothari.com/", "tag": "Gut Microbiome & Health Coach", "description": "Celebrity integrative nutritionist and gut health coach website with author bio, media appearances, bespoke health programs, and consultation checkout.", "tech": ["Wix", "E-Commerce", "Consultation Booking", "Media Mentions", "Responsive"]}, {"id": "saanwee", "title": "Saanwee", "category": "Wix", "industry": "E-Commerce & D2C", "url": "https://www.saanwee.com/", "tag": "Designer Boutique & Fashion", "description": "Exclusive boutique fashion and designer apparel storefront with curated collections, lookbooks, and mobile-friendly shopping cart experience.", "tech": ["Wix", "Online Store", "Fashion Lookbook", "Payment Integration", "Mobile UX"]}, {"id": "dr-sheth-clinics", "title": "Dr Sheth Clinics", "category": "Wix", "industry": "Healthcare & Clinical", "url": "https://www.drshethsclinics.com/", "tag": "Clinical Dermatology & Skin", "description": "Premier clinical dermatology and laser treatment website with doctor credentials, comprehensive treatment menus, and direct appointment bookings.", "tech": ["Wix", "Clinical Booking", "Service Catalog", "Brand Aesthetics", "SEO"]}, {"id": "alliance-direct", "title": "Alliance Direct", "category": "Wix", "industry": "Corporate & Tech", "url": "https://www.alliancedirect.co.in/", "tag": "Financial Risk & Insurance Advisory", "description": "Corporate wealth protection, financial risk consulting, and commercial insurance portal with interactive product comparison and quote request.", "tech": ["Wix", "Financial Advisory", "Lead Forms", "Corporate Branding", "SSL Setup"]}, {"id": "gtscx", "title": "GTScx", "category": "Wix", "industry": "Corporate & Tech", "url": "https://www.gtscx.ai/", "tag": "Enterprise AI CX Platform", "description": "Omnichannel customer experience and conversational AI intelligence platform showcasing enterprise AI features, case studies, and demo scheduling.", "tech": ["Wix", "AI Tech Showcase", "Demo Funnel", "Interactive UI", "Responsive"]}, {"id": "marketincrew", "title": "Marketincrew Engage", "category": "Wix", "industry": "Corporate & Tech", "url": "https://engage.marketincrew.com/", "tag": "Performance Marketing Funnel", "description": "High-converting digital performance marketing landing page and CRM conversion funnel designed for enterprise lead capture and client onboardings.", "tech": ["Wix", "High-Converting Landing Page", "CRM Integration", "A/B Testing", "Speed"]}, {"id": "digibcard", "title": "Digibcard", "category": "Web App", "industry": "Corporate & Tech", "url": "https://digibcard.com/", "tag": "Smart Digital Business Cards", "description": "SaaS platform for contactless NFC and QR smart digital business cards with profile customization, lead capture, and instant contact saving.", "tech": ["Next.js", "React", "Tailwind CSS", "NFC Profile Engine", "QR Generation"]}, {"id": "narivitos", "title": "Narivitos", "category": "Web App", "industry": "E-Commerce & D2C", "url": "https://narivitos.com/", "tag": "D2C Wellness & Beauty", "description": "Modern health, wellness, and self-care D2C consumer brand platform with vibrant product storytelling, reviews showcase, and instant cart.", "tech": ["Frontend UI", "HTML5/CSS3", "JavaScript", "E-Commerce UX", "Responsive"]}, {"id": "bnzgreen", "title": "Bnzgreen", "category": "Web App", "industry": "Corporate & Tech", "url": "https://bnzgreen.io/", "tag": "Carbon Offset & Green Tech", "description": "Sustainability intelligence platform helping companies calculate carbon footprints, purchase verified carbon offsets, and track ESG compliance.", "tech": ["React", "JavaScript", "Tailwind", "Carbon Analytics", "Interactive UI"]}];
+
+    let currentFilter = 'all';
+    let searchQuery = '';
+
+    // Render Projects
+    function renderProjects() {
+      const container = document.getElementById('projects-grid');
+      const countLabel = document.getElementById('search-result-count');
+      
+      const filtered = ALL_PROJECTS.filter(project => {
+        // Category / Industry filter
+        let matchesCategory = true;
+        if (currentFilter !== 'all') {
+          if (currentFilter === 'WordPress') {
+            matchesCategory = project.category === 'WordPress';
+          } else if (currentFilter === 'Shopify') {
+            matchesCategory = project.category === 'Shopify';
+          } else if (currentFilter === 'Wix') {
+            matchesCategory = project.category === 'Wix' || project.category === 'Web App';
+          } else {
+            matchesCategory = project.industry === currentFilter;
+          }
+        }
+
+        // Search Query filter
+        let matchesSearch = true;
+        if (searchQuery.trim()) {
+          const q = searchQuery.toLowerCase();
+          const titleMatch = project.title.toLowerCase().includes(q);
+          const tagMatch = project.tag.toLowerCase().includes(q);
+          const descMatch = project.description.toLowerCase().includes(q);
+          const techMatch = project.tech.some(t => t.toLowerCase().includes(q));
+          matchesSearch = titleMatch || tagMatch || descMatch || techMatch;
+        }
+
+        return matchesCategory && matchesSearch;
+      });
+
+      countLabel.textContent = `Showing ${filtered.length} of ${ALL_PROJECTS.length} projects`;
+
+      if (filtered.length === 0) {
+        container.innerHTML = `
+          <div class="col-span-full py-12 text-center bg-white rounded-2xl border border-slate-200 p-8">
+            <p class="text-slate-600 font-medium">No projects found matching "${searchQuery}".</p>
+            <button onclick="resetFilters()" class="mt-3 px-4 py-2 rounded-xl bg-slate-900 text-white text-xs font-semibold">Reset Filters</button>
+          </div>
+        `;
+        return;
+      }
+
+      container.innerHTML = filtered.map(p => {
+        const isShopify = p.category === 'Shopify';
+        const isWP = p.category === 'WordPress';
+        const badgeColor = isShopify ? 'bg-emerald-50 text-emerald-800 border-emerald-200/80' : (isWP ? 'bg-blue-50 text-blue-800 border-blue-200/80' : 'bg-slate-100 text-slate-700 border-slate-200');
+
+        const techPills = p.tech.map(t => `<span class="px-2 py-0.5 rounded-md bg-slate-50 border border-slate-200 text-slate-600 text-[11px]">${t}</span>`).join('');
+
+        return `
+          <article class="rounded-2xl border border-slate-200 bg-white p-5 sm:p-6 shadow-2xs hover:shadow-md hover:border-slate-300 transition-all duration-200 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center flex-wrap gap-2 mb-2.5">
+                <span class="px-2.5 py-0.5 rounded-md text-[10px] font-semibold border ${badgeColor}">${p.category}</span>
+                <span class="px-2 py-0.5 rounded-md bg-slate-100 text-slate-700 border border-slate-200 text-[10px] font-mono truncate max-w-[180px]">${p.tag}</span>
+              </div>
+              <h3 class="text-base font-bold text-slate-900 leading-snug">
+                <a href="${p.url}" target="_blank" rel="noopener noreferrer" class="hover:text-blue-600 hover:underline inline-flex items-center gap-1">
+                  ${p.title}
+                  <span class="text-slate-400 text-xs">↗</span>
+                </a>
+              </h3>
+              <p class="mt-2.5 text-xs sm:text-sm leading-relaxed text-slate-600 line-clamp-3">
+                ${p.description}
+              </p>
+            </div>
+            
+            <div class="mt-4 pt-3 border-t border-slate-100">
+              <div class="flex flex-wrap gap-1.5 mb-3">
+                ${techPills}
+              </div>
+              <div class="flex items-center justify-between">
+                <a href="${p.url}" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-blue-700 hover:text-blue-900 inline-flex items-center gap-1 hover:underline">
+                  <span>View live project</span>
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 17 17 7m0 0H7m10 0v10"/></svg>
+                </a>
+                <span class="text-[11px] font-mono text-slate-400 truncate max-w-[140px]">${p.url.replace('https://', '').replace('/', '')}</span>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    // Filter Buttons Click
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => {
+          b.classList.remove('bg-slate-900', 'text-white', 'border-slate-900');
+          b.classList.add('bg-white', 'text-slate-700', 'border-slate-200');
+          b.setAttribute('aria-pressed', 'false');
+        });
+        btn.classList.remove('bg-white', 'text-slate-700', 'border-slate-200');
+        btn.classList.add('bg-slate-900', 'text-white', 'border-slate-900');
+        btn.setAttribute('aria-pressed', 'true');
+
+        currentFilter = btn.getAttribute('data-filter');
+        renderProjects();
+      });
+    });
+
+    // Search Input Listener
+    document.getElementById('project-search').addEventListener('input', (e) => {
+      searchQuery = e.target.value;
+      renderProjects();
+    });
+
+    function resetFilters() {
+      searchQuery = '';
+      currentFilter = 'all';
+      document.getElementById('project-search').value = '';
+      document.querySelector('.filter-btn[data-filter="all"]').click();
+    }
+
+    // Toast Notification helper
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      const toastMsg = document.getElementById('toast-message');
+      toastMsg.textContent = message;
+      toast.classList.remove('translate-y-20', 'opacity-0');
+      toast.classList.add('translate-y-0', 'opacity-100');
+      setTimeout(() => {
+        toast.classList.remove('translate-y-0', 'opacity-100');
+        toast.classList.add('translate-y-20', 'opacity-0');
+      }, 3000);
+    }
+
+    function copyToClipboard(text, msg = 'Copied to clipboard!') {
+      navigator.clipboard.writeText(text).then(() => {
+        showToast(msg);
+      }).catch(err => {
+        console.error('Failed to copy: ', err);
+      });
+    }
+
+    // Copy ATS Resume Plain Text
+    function copyAtsResumeText() {
+      const atsText = `
+RAMAN KUMAR
+WordPress & Shopify Developer | E-Commerce Specialist
+Location: Udaipur, Rajasthan, India
+Phone: +91 7230899299
+Email: developerraman10@gmail.com
+Experience: 3+ Years
+
+PROFESSIONAL SUMMARY
+WordPress and Shopify Developer with over 3 years of professional experience, based in Udaipur, Rajasthan. High proficiency in designing and optimizing high-performance commercial websites, custom Shopify Liquid themes, Elementor Pro, ACF, Gutenberg, Custom Post Types, and speed optimization. Delivered 43+ websites and e-commerce stores across international and domestic clients.
+
+WORK EXPERIENCE
+1. WordPress & Shopify Developer — Lantern Internal
+   Oct 2024 – Present (Joined 13 Oct 2024) | Udaipur / International Delivery
+   - Leading development of custom WordPress themes, WooCommerce stores, and bespoke Shopify storefronts.
+   - Engineering custom Shopify Liquid sections, checkout optimizations, and speed tuning (PageSpeed 90+).
+
+2. WordPress Developer — Marketincrew
+   Oct 2024 | Udaipur / International
+   - Managed international web projects with expertise in designing and optimizing high-performance web solutions.
+
+3. WordPress Developer — Brand Chanakya
+   Feb 2023 – Sep 2024 (1 Year, 8 Months) | Udaipur
+   - Built and maintained over 20 commercial, healthcare, e-commerce, and corporate websites.
+   - Expertly implemented Custom Post Types, Advanced Custom Fields (ACF), and Elementor Pro templates.
+
+4. WordPress Developer — Lakebrains Technologies
+   Oct 2022 – Feb 2023 (5 Months) | Udaipur
+   - Built over 5 websites from scratch and managed 10+ client websites with hosting/DNS setup and bug fixes.
+
+5. Front-End Developer Associate — Fusion Business Solutions Pvt. Ltd.
+   May 2022 – Aug 2022 (4 Months) | Udaipur
+   - Developed user interfaces using HTML, CSS, JavaScript, Bootstrap, React, and Next.js.
+
+KEY DELIVERED PROJECTS (43+ Commercial Websites)
+- Shopify Stores: Cotton Cottage (cottoncottageindia.com), Force USA India (forceusa.in), The Cacti Store (thecactistore.com), Hoyo Social (hoyosocial.com), Mansi Jewels (mansijewels.in).
+- WordPress Sites: Bigchefspices (bigchefspices.com), Fibrograts (fibrograts.com), Villa In Udaipur (villainnudaipur.com), Dr Deepa Singh (drdeepasingh.com), I am Lasers (iamlasers.com), Ibermat (ibdermat.com), Indraprastha (indraprasthamuzaffarpur.com), Tattvam Interiors (tattvaminteriors.com), Laureate School (laureatehighschool.com), Brand Chanakya (brandchanakya.in), Egypt Wealth (egyptwealthreport.com), Credere Counsel (crederecounsel.org), and 17+ others.
+
+TECHNICAL SKILLS
+- CMS: WordPress, Elementor Pro, Gutenberg, ACF, Custom Post Types, WooCommerce, Shopify (Liquid), Wix
+- Front-End: HTML5, CSS3, JavaScript (ES6+), Bootstrap, Tailwind CSS, React, Next.js
+- Backend & Server: PHP, MySQL, Server Hosting, cPanel, DNS Management, SSL Setup, Speed Optimization (WP Rocket, LiteSpeed)
+
+EDUCATION
+- Bachelor of Technology (B.Tech) - RTU, Kota (2017 – 2021) | 68%
+- 12th Grade Science / Maths - RBSE Board (2016 – 2017) | 69%
+
+LANGUAGES: English (Fluent), Hindi (Native)
+PERSONAL DETAILS: Date of Birth: 10 Oct 1999 | Marital Status: Single
+      `.trim();
+
+      copyToClipboard(atsText, 'Full ATS Resume copied to clipboard!');
+    }
+
+    // Toggle Resume View
+    let isResumeExpanded = true;
+    function toggleResume() {
+      const doc = document.getElementById('resume-document');
+      const toggleText = document.getElementById('toggle-resume-text');
+      const toggleIcon = document.getElementById('toggle-resume-icon');
+      isResumeExpanded = !isResumeExpanded;
+      if (isResumeExpanded) {
+        doc.classList.remove('hidden');
+        toggleText.textContent = 'Collapse';
+        toggleIcon.classList.remove('rotate-180');
+      } else {
+        doc.classList.add('hidden');
+        toggleText.textContent = 'Expand';
+        toggleIcon.classList.add('rotate-180');
+      }
+    }
+
+    // Handle Contact Inquiry Form
+    function handleInquiry(e) {
+      e.preventDefault();
+      const name = document.getElementById('sender-name').value;
+      const email = document.getElementById('sender-email').value;
+      const msg = document.getElementById('sender-msg').value;
+      
+      const subject = encodeURIComponent(`Project Inquiry from ${name} via Portfolio`);
+      const body = encodeURIComponent(`Name: ${name}
+Email: ${email}
+
+Project Details:
+${msg}`);
+      window.location.href = `mailto:developerraman10@gmail.com?subject=${subject}&body=${body}`;
+    }
+
+    // Mobile Navigation Toggle
+    const mobileBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Close mobile menu when clicking any nav link
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+      });
+    });
+
+    // Set current year
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+
+    // Initial Render
+    renderProjects();
+  </script>
+
+</body>
+</html>
