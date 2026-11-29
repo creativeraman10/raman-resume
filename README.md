@@ -15,14 +15,14 @@ Built using the exact same technology stack as [rohit-sahu-seven.vercel.app](htt
 ## 🌟 Key Features
 
 - **Hero & Live Status Bar**:
-  - Live availability badge: `WordPress & Shopify Developer @ Lantern Internal (Oct 2024 – Nov 2026)` | `Available for Projects`.
+  - Live availability badge: `WordPress & Shopify Developer @ Lantern Digital (Oct 2024 – Nov 2026)` | `Available for Projects`.
   - Career tenure counter: `4 Years, 7 Months` (May 2022 – Nov 2026).
   - High-impact headline & bio emphasizing measurable e-commerce conversions.
-  - "Career at a Glance" metrics (4 Years, 7 Months experience, Active role at Lantern Internal 2Y 2M, 43+ delivered websites).
+  - "Career at a Glance" metrics (4 Years, 7 Months experience, Active role at Lantern Digital 2Y 2M, 63+ delivered websites).
   - Direct quick-connect pills (Email, Phone, Location, WhatsApp).
 
 - **Professional Experience (4 Years, 7 Months)**:
-  - **Lantern Internal** (Oct 2024 – Nov 2026, 2 Years, 2 Months) — WordPress & Shopify Developer
+  - **Lantern Digital** (Oct 2024 – Nov 2026, 2 Years, 2 Months) — WordPress & Shopify Developer (Ahmedabad, Gujarat)
   - **Marketincrew** (Oct 2024, Specialist Consultant) — WordPress Developer (International Projects)
   - **Brand Chanakya** (Feb 2023 – Sep 2024, 1 Year, 8 Months) — WordPress Developer
   - **Lakebrains Technologies** (Oct 2022 – Feb 2023, 5 Months) — WordPress Developer
