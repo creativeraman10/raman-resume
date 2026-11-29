@@ -112,14 +112,14 @@ export default function HomePage() {
     const atsText = `
 RAMAN KUMAR
 WordPress & Shopify Developer | Front-End Developer
-Location: Udaipur, Rajasthan, India
+Location: Ahmedabad, Gujarat, India
 Phone: +91 7230899299
 Email: developerraman10@gmail.com
 Experience: 4 Years, 7 Months (May 2022 – Nov 2026)
 
 OBJECTIVE & PROFESSIONAL SUMMARY
 I aspire to join an organization where I can apply my knowledge and skills to contribute towards achieving the organization's goals. I am keen to learn and grow, and I believe that working in such an environment will provide me with valuable work experience. My objective is to become a professional in my field along with the organization's growth.
-WordPress and Shopify Developer with 4 Years, 7 Months of experience, based in Udaipur, Rajasthan. Proficient in WordPress (Elementor / Elementor Pro, Custom Post Types, Advance Custom Field, Gutenberg Editor, Theme Customization, Speed Optimization), Shopify (Liquid), WooCommerce, Wix, PHP, HTML/CSS, JavaScript, Bootstrap, Tailwind CSS, React, Next.js, and Hosting Server management. Delivered ${totalCount}+ websites across WordPress, Shopify, Wix, and web platforms.
+WordPress and Shopify Developer with 4 Years, 7 Months of experience, based in Ahmedabad, Gujarat. Proficient in WordPress (Elementor / Elementor Pro, Custom Post Types, Advance Custom Field, Gutenberg Editor, Theme Customization, Speed Optimization), Shopify (Liquid), WooCommerce, Wix, PHP, HTML/CSS, JavaScript, Bootstrap, Tailwind CSS, React, Next.js, and Hosting Server management. Delivered ${totalCount}+ websites across WordPress, Shopify, Wix, and web platforms.
 
 TECHNICAL SKILLS
 - WordPress & CMS: WordPress Front-end, Elementor / Elementor Pro, Gutenberg Editor, Advance Custom Field (ACF), Custom Post Type, Theme Customization using Page-Builders, WooCommerce, Wix, Troubleshooting
@@ -197,7 +197,7 @@ PERSONAL DETAILS: Date of Birth: 10 OCT 1999 | Marital Status: SINGLE
                   <span className="font-bold text-slate-900 text-sm md:text-base leading-none group-hover:text-blue-600 transition">Raman Kumar</span>
                   <span className="inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-mono font-semibold bg-blue-50 text-blue-700 border border-blue-200">4.5+ Years Exp</span>
                 </div>
-                <p className="text-[11px] text-slate-500 font-medium truncate mt-0.5">WordPress &amp; Shopify Developer · Udaipur</p>
+                <p className="text-[11px] text-slate-500 font-medium truncate mt-0.5">WordPress &amp; Shopify Developer · Ahmedabad</p>
               </div>
             </a>
 
@@ -308,7 +308,7 @@ PERSONAL DETAILS: Date of Birth: 10 OCT 1999 | Marital Status: SINGLE
                   </span>
                   <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-blue-50 text-blue-800 border border-blue-200 text-xs font-semibold">
                     <MapPin className="w-3.5 h-3.5" />
-                    <span>Udaipur, Rajasthan, India</span>
+                    <span>Ahmedabad, Gujarat, India</span>
                   </span>
                 </div>
 
@@ -318,7 +318,7 @@ PERSONAL DETAILS: Date of Birth: 10 OCT 1999 | Marital Status: SINGLE
                     <span className="block text-slate-800 text-2xl sm:text-4xl xl:text-5xl mt-2 font-bold">Building High-Performance WordPress &amp; Shopify Stores.</span>
                   </h1>
                   <p className="text-sm sm:text-base md:text-lg text-slate-600 leading-relaxed max-w-3xl">
-                    WordPress &amp; Shopify Developer with <strong className="text-slate-900 font-bold underline decoration-blue-500/40 underline-offset-4">4 Years, 7 Months of professional experience</strong> based in Udaipur, Rajasthan. I specialize in designing and engineering <strong className="text-slate-900 font-semibold">{totalCount}+ live websites</strong>, including <strong className="text-slate-900 font-semibold">custom Shopify Liquid storefronts</strong>, <strong className="text-slate-900 font-semibold">WooCommerce e-commerce systems</strong>, <strong className="text-slate-900 font-semibold">bespoke WordPress solutions (Elementor Pro, ACF, Gutenberg)</strong>, and <strong className="text-slate-900 font-semibold">modern React.js &amp; Next.js web applications</strong> with 90+ PageSpeed scores.
+                    WordPress &amp; Shopify Developer with <strong className="text-slate-900 font-bold underline decoration-blue-500/40 underline-offset-4">4 Years, 7 Months of professional experience</strong> based in Ahmedabad, Gujarat. I specialize in designing and engineering <strong className="text-slate-900 font-semibold">{totalCount}+ live websites</strong>, including <strong className="text-slate-900 font-semibold">custom Shopify Liquid storefronts</strong>, <strong className="text-slate-900 font-semibold">WooCommerce e-commerce systems</strong>, <strong className="text-slate-900 font-semibold">bespoke WordPress solutions (Elementor Pro, ACF, Gutenberg)</strong>, and <strong className="text-slate-900 font-semibold">modern React.js &amp; Next.js web applications</strong> with 90+ PageSpeed scores.
                   </p>
                 </div>
 
@@ -1146,7 +1146,7 @@ PERSONAL DETAILS: Date of Birth: 10 OCT 1999 | Marital Status: SINGLE
                 </div>
                 
                 <div className="mt-3 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-xs sm:text-sm text-slate-700 font-medium">
-                  <span>Udaipur, Rajasthan, India</span>
+                  <span>Ahmedabad, Gujarat, India</span>
                   <span className="text-slate-300">|</span>
                   <a href="tel:+917230899299" className="hover:underline text-slate-900">+91 7230899299</a>
                   <span className="text-slate-300">|</span>
@@ -1162,7 +1162,7 @@ PERSONAL DETAILS: Date of Birth: 10 OCT 1999 | Marital Status: SINGLE
                   PROFESSIONAL SUMMARY
                 </h4>
                 <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
-                  WordPress and Shopify Developer with <strong className="font-semibold text-slate-900">4 Years, 7 Months of experience</strong> (May 2022 – Nov 2026), based in Udaipur, Rajasthan. Proficient in WordPress development (Elementor / Elementor Pro, Custom Post Types, Advance Custom Field, Gutenberg Editor, Theme Customization, Speed Optimization), Shopify (Liquid), WooCommerce, Wix, PHP, HTML/CSS, JavaScript, Bootstrap, Tailwind CSS, React.js, Next.js, and Hosting Server management — with <strong className="font-semibold text-slate-900">{shopifyCount} live D2C Shopify stores</strong> and <strong className="font-semibold text-slate-900">{totalCount}+ websites &amp; projects</strong> delivered with a strong focus on performance, user-friendly design, and conversion rate optimization (CRO).
+                  WordPress and Shopify Developer with <strong className="font-semibold text-slate-900">4 Years, 7 Months of experience</strong> (May 2022 – Nov 2026), based in Ahmedabad, Gujarat. Proficient in WordPress development (Elementor / Elementor Pro, Custom Post Types, Advance Custom Field, Gutenberg Editor, Theme Customization, Speed Optimization), Shopify (Liquid), WooCommerce, Wix, PHP, HTML/CSS, JavaScript, Bootstrap, Tailwind CSS, React.js, Next.js, and Hosting Server management — with <strong className="font-semibold text-slate-900">{shopifyCount} live D2C Shopify stores</strong> and <strong className="font-semibold text-slate-900">{totalCount}+ websites &amp; projects</strong> delivered with a strong focus on performance, user-friendly design, and conversion rate optimization (CRO).
                 </p>
               </section>
 
@@ -1509,7 +1509,7 @@ PERSONAL DETAILS: Date of Birth: 10 OCT 1999 | Marital Status: SINGLE
                     </div>
                     <div className="flex items-center justify-between p-3 rounded-xl bg-white border border-slate-200/80">
                       <span>Current Base Location</span>
-                      <span className="font-medium text-slate-900">Udaipur, Rajasthan, India</span>
+                      <span className="font-medium text-slate-900">Ahmedabad, Gujarat, India</span>
                     </div>
                   </div>
                 </div>
@@ -1614,7 +1614,7 @@ PERSONAL DETAILS: Date of Birth: 10 OCT 1999 | Marital Status: SINGLE
 
             {/* Footer Bottom Bar */}
             <div className="pt-8 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
-              <p suppressHydrationWarning>&copy; 2026 Raman Kumar. All rights reserved. WordPress &amp; Shopify Developer based in Udaipur, Rajasthan.</p>
+              <p suppressHydrationWarning>&copy; 2026 Raman Kumar. All rights reserved. WordPress &amp; Shopify Developer based in Ahmedabad, Gujarat.</p>
               <div className="flex items-center gap-4">
                 <a href="#top" className="hover:text-blue-600 transition flex items-center gap-1 font-semibold">
                   <span>Back to Top</span>

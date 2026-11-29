@@ -4,8 +4,8 @@ import './globals.css';
 export const metadata: Metadata = {
   metadataBase: new URL('https://raman-resume.vercel.app'),
   title: 'Raman Kumar | WordPress & Shopify Developer | E-Commerce Specialist',
-  description: 'Portfolio of Raman Kumar, WordPress and Shopify Developer with 3+ years of experience based in Udaipur, Rajasthan. Specialized in Elementor Pro, ACF, Shopify Liquid, Speed Optimization, and high-converting e-commerce stores.',
-  keywords: ['Raman Kumar', 'WordPress Developer', 'Shopify Developer', 'Liquid Developer', 'Elementor Pro', 'Udaipur Web Developer', 'WooCommerce', 'Speed Optimization', 'ATS Resume'],
+  description: 'Portfolio of Raman Kumar, WordPress and Shopify Developer with 4+ years of experience based in Ahmedabad, Gujarat. Specialized in Elementor Pro, ACF, Shopify Liquid, React.js, Next.js, Speed Optimization, and high-converting e-commerce stores.',
+  keywords: ['Raman Kumar', 'WordPress Developer', 'Shopify Developer', 'Liquid Developer', 'Elementor Pro', 'Ahmedabad Web Developer', 'WooCommerce', 'Next.js Developer', 'ATS Resume'],
   authors: [{ name: 'Raman Kumar', url: 'mailto:developerraman10@gmail.com' }],
   icons: {
     icon: '/icon.png',
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     apple: '/icon.png',
   },
   openGraph: {
-    title: 'Raman Kumar | WordPress & Shopify Developer in Udaipur',
+    title: 'Raman Kumar | WordPress & Shopify Developer in Ahmedabad',
     description: 'Explore 43+ live websites and Shopify storefronts delivered by Raman Kumar. Specialized in WordPress, Shopify Liquid, WooCommerce, and high-performance web systems.',
     url: 'https://raman-resume.vercel.app',
     siteName: 'Raman Kumar Portfolio',

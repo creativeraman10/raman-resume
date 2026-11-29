@@ -1,6 +1,6 @@
 # Raman Kumar — Professional Portfolio & Interactive ATS Resume
 
-A modern, high-performance, responsive one-page portfolio and ATS-optimized live CV for **Raman Kumar**, WordPress & Shopify Developer based in Udaipur, Rajasthan.
+A modern, high-performance, responsive one-page portfolio and ATS-optimized live CV for **Raman Kumar**, WordPress & Shopify Developer based in Ahmedabad, Gujarat.
 
 Built using the exact same technology stack as [rohit-sahu-seven.vercel.app](https://rohit-sahu-seven.vercel.app/):
 - **Framework**: **Next.js 16** (App Router, Turbopack)
@@ -89,4 +89,4 @@ npm start
 - **Email**: developerraman10@gmail.com
 - **Phone**: +91 7230899299
 - **WhatsApp**: https://wa.me/917230899299
-- **Location**: Udaipur, Rajasthan, India
+- **Location**: Ahmedabad, Gujarat, India
