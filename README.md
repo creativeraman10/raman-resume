@@ -15,15 +15,15 @@ Built using the exact same technology stack as [rohit-sahu-seven.vercel.app](htt
 ## 🌟 Key Features
 
 - **Hero & Live Status Bar**:
-  - Live availability badge: `WordPress & Shopify Developer @ Lantern Digital (Oct 2024 – Nov 2026)` | `Available for Projects`.
+  - Live availability badge: `WordPress & Shopify Developer @ Lantern Digital (Oct 2025 – Nov 2026)` | `Available for Projects`.
   - Career tenure counter: `4 Years, 7 Months` (May 2022 – Nov 2026).
   - High-impact headline & bio emphasizing measurable e-commerce conversions.
-  - "Career at a Glance" metrics (4 Years, 7 Months experience, Active role at Lantern Digital 2Y 2M, 63+ delivered websites).
+  - "Career at a Glance" metrics (4 Years, 7 Months experience, Active role at Lantern Digital 1Y 2M, 63+ delivered websites).
   - Direct quick-connect pills (Email, Phone, Location, WhatsApp).
 
 - **Professional Experience (4 Years, 7 Months)**:
-  - **Lantern Digital** (Oct 2024 – Nov 2026, 2 Years, 2 Months) — WordPress & Shopify Developer (Ahmedabad, Gujarat)
-  - **Marketincrew** (Oct 2024, Specialist Consultant) — WordPress Developer (International Projects)
+  - **Lantern Digital** (Oct 2025 – Nov 2026, 1 Year, 2 Months, Joined 13 Oct 2025) — WordPress & Shopify Developer (Ahmedabad, Gujarat)
+  - **MarketinCrew** (Oct 2024 – Sep 2025, 1 Year) — WordPress Developer (Mumbai, Maharashtra · International Projects)
   - **Brand Chanakya** (Feb 2023 – Sep 2024, 1 Year, 8 Months) — WordPress Developer
   - **Lakebrains Technologies** (Oct 2022 – Feb 2023, 5 Months) — WordPress Developer
   - **Fusion Business Solutions Pvt. Ltd.** (May 2022 – Aug 2022, 4 Months) — Front-End Developer Associate
@@ -43,7 +43,7 @@ Built using the exact same technology stack as [rohit-sahu-seven.vercel.app](htt
 - **Interactive ATS Resume & Live CV (Exact Match with Reference PDF)**:
   - Clean semantic HTML5 structure with standard headings for 100% ATS parseability.
   - **Technical Skills Table**: Structured table matching the reference PDF layout with Shopify, WordPress, Frontend, Backend, and Speed/DevOps divisions.
-  - **Experience Breakdown**: Clear role titles, verified tenures (Lantern 2Y 2M, Brand Chanakya 1Y 8M, Lakebrains 5M, Fusion 4M), company italic lines, and bulleted achievements.
+  - **Experience Breakdown**: Clear role titles, verified tenures (Lantern Digital 1Y 2M, MarketinCrew 1Y, Brand Chanakya 1Y 8M, Lakebrains 5M, Fusion 4M), company italic lines, and bulleted achievements.
   - **Selected Projects Grid**: Card layout highlighting top WordPress and e-commerce websites.
   - **Shopify Brands Delivered**: Tag pills for Cotton Cottage, Force USA India, The Cacti Store, Hoyo Social, Mansi Jewels.
   - **Education & Details**: B.Tech RTU Kota (68%), 12th RBSE (69%), languages, and personal details.

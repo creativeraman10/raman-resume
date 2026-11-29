@@ -130,13 +130,13 @@ TECHNICAL SKILLS
 
 WORK EXPERIENCE
 1. WordPress & Shopify Developer — Lantern Digital
-   Oct 2024 – Nov 2026 (2 Years, 2 Months | Joined 13 Oct 2024) | Ahmedabad, Gujarat
+   Oct 2025 – Nov 2026 (1 Year, 2 Months | Joined 13 Oct 2025) | Ahmedabad, Gujarat
    - Designing, developing, and optimizing high-performance WordPress, WooCommerce, and Shopify websites.
    - Built internal Next.js & React.js SaaS platforms including Lockr (Secure Credential Management) and ZeroBugs (Visual Bug Reporter & Tracker).
    - Customizing themes with Elementor Pro, Liquid, ACF, Custom Post Types, and speed optimization.
 
 2. WordPress Developer — MarketinCrew
-   Oct 2024 | Mumbai, Maharashtra (Remote · International Projects)
+   Oct 2024 – Sep 2025 (1 Year) | Mumbai, Maharashtra (Remote · International Projects)
    - WordPress and Shopify Developer at Marketincrew, managing international projects with expertise in designing and optimizing high-performance web solutions.
 
 3. WordPress Developer — Brand Chanakya
@@ -285,7 +285,7 @@ PERSONAL DETAILS: Date of Birth: 10 OCT 1999 | Marital Status: SINGLE
                   <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
                   <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
                 </span>
-                <span className="text-xs sm:text-sm font-semibold text-slate-800">WordPress &amp; Shopify Developer @ Lantern Digital (Oct 2024 – Nov 2026)</span>
+                <span className="text-xs sm:text-sm font-semibold text-slate-800">WordPress &amp; Shopify Developer @ Lantern Digital (Oct 2025 – Nov 2026)</span>
                 <span className="hidden md:inline-block text-slate-300">|</span>
                 <span className="hidden md:inline-block text-xs text-slate-600">Available for WordPress, Shopify &amp; Full-Stack Web Projects</span>
               </div>
@@ -340,8 +340,8 @@ PERSONAL DETAILS: Date of Birth: 10 OCT 1999 | Marital Status: SINGLE
                     </div>
                     <div className="p-3 rounded-xl bg-emerald-50/50 border border-emerald-200/70">
                       <p className="text-[11px] font-semibold uppercase tracking-wider text-emerald-800">Lantern Digital</p>
-                      <p className="text-lg sm:text-xl font-extrabold text-slate-900 font-mono mt-0.5">2 Years, 2 Months</p>
-                      <p className="text-[11px] text-slate-600 mt-0.5">Oct 2024 – Nov 2026</p>
+                      <p className="text-lg sm:text-xl font-extrabold text-slate-900 font-mono mt-0.5">1 Year, 2 Months</p>
+                      <p className="text-[11px] text-slate-600 mt-0.5">Oct 2025 – Nov 2026</p>
                     </div>
                     <div className="p-3 rounded-xl bg-blue-50/50 border border-blue-200/70">
                       <p className="text-[11px] font-semibold uppercase tracking-wider text-blue-700">Production Delivery</p>
@@ -355,11 +355,11 @@ PERSONAL DETAILS: Date of Birth: 10 OCT 1999 | Marital Status: SINGLE
                     <span className="text-[11px] font-semibold uppercase tracking-wider text-slate-400 mr-1">Companies:</span>
                     <a href="#exp-lantern" className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white hover:bg-slate-50 border border-slate-200/90 text-xs font-semibold text-slate-800 transition shadow-2xs">
                       <span className="w-2 h-2 rounded-full bg-emerald-500"></span>
-                      <span>Lantern Digital (2Y 2M)</span>
+                      <span>Lantern Digital (1Y 2M)</span>
                     </a>
                     <a href="#exp-marketincrew" className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white hover:bg-slate-50 border border-slate-200/90 text-xs font-semibold text-slate-800 transition shadow-2xs">
                       <span className="w-2 h-2 rounded-full bg-blue-500"></span>
-                      <span>Marketincrew</span>
+                      <span>MarketinCrew (1Y)</span>
                     </a>
                     <a href="#exp-brandchanakya" className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white hover:bg-slate-50 border border-slate-200/90 text-xs font-semibold text-slate-800 transition shadow-2xs">
                       <span className="w-2 h-2 rounded-full bg-amber-500"></span>
@@ -520,14 +520,14 @@ PERSONAL DETAILS: Date of Birth: 10 OCT 1999 | Marital Status: SINGLE
                   <div>
                     <div className="flex flex-wrap items-center gap-2 mb-2">
                       <span className="px-2.5 py-0.5 rounded-full bg-emerald-600 text-white text-[10px] font-bold uppercase tracking-wider">WordPress &amp; Shopify Specialist</span>
-                      <span className="px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-700 text-[10px] font-semibold border border-slate-200">Joined 13 Oct 2024</span>
+                      <span className="px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-700 text-[10px] font-semibold border border-slate-200">Joined 13 Oct 2025</span>
                     </div>
                     <h3 className="text-lg sm:text-xl font-bold text-slate-900">WordPress &amp; Shopify Developer — Full-Stack &amp; E-Commerce Specialist</h3>
                     <p className="text-sm font-semibold text-emerald-800 mt-0.5">Lantern Digital (SEO &amp; Performance Marketing Agency) <span className="text-slate-400 font-normal">· Ahmedabad, Gujarat (Full-Time)</span></p>
                   </div>
                   <div className="text-left md:text-right shrink-0">
-                    <span className="inline-block px-3 py-1 rounded-xl bg-emerald-100/80 text-emerald-900 font-mono text-xs font-bold">Oct 2024 – Nov 2026</span>
-                    <p className="text-[11px] text-slate-500 mt-1 font-semibold">2 Years, 2 Months</p>
+                    <span className="inline-block px-3 py-1 rounded-xl bg-emerald-100/80 text-emerald-900 font-mono text-xs font-bold">Oct 2025 – Nov 2026</span>
+                    <p className="text-[11px] text-slate-500 mt-1 font-semibold">1 Year, 2 Months</p>
                   </div>
                 </div>
                 
@@ -560,8 +560,8 @@ PERSONAL DETAILS: Date of Birth: 10 OCT 1999 | Marital Status: SINGLE
                     <p className="text-sm font-semibold text-blue-800 mt-0.5">MarketinCrew (360° Digital Marketing Agency) <span className="text-slate-400 font-normal">· Mumbai, Maharashtra (Remote · International Projects)</span></p>
                   </div>
                   <div className="text-left md:text-right shrink-0">
-                    <span className="inline-block px-3 py-1 rounded-xl bg-slate-100 text-slate-800 font-mono text-xs font-bold">Oct 2024</span>
-                    <p className="text-[11px] text-slate-500 mt-1 font-semibold">Specialist Consultant</p>
+                    <span className="inline-block px-3 py-1 rounded-xl bg-slate-100 text-slate-800 font-mono text-xs font-bold">Oct 2024 – Sep 2025</span>
+                    <p className="text-[11px] text-slate-500 mt-1 font-semibold">1 Year</p>
                   </div>
                 </div>
                 
@@ -1235,12 +1235,12 @@ PERSONAL DETAILS: Date of Birth: 10 OCT 1999 | Marital Status: SINGLE
                         WordPress &amp; Shopify Developer
                       </h5>
                       <div className="text-xs font-semibold text-slate-700 shrink-0 flex flex-wrap items-center gap-1.5">
-                        <span>Oct 2024 – Nov 2026</span>
-                        <span className="px-2 py-0.5 rounded bg-slate-100 text-slate-800 font-mono text-[11px]">2 Years, 2 Months</span>
+                        <span>Oct 2025 – Nov 2026</span>
+                        <span className="px-2 py-0.5 rounded bg-slate-100 text-slate-800 font-mono text-[11px]">1 Year, 2 Months</span>
                       </div>
                     </div>
                     <p className="text-xs sm:text-sm italic text-slate-600 mt-0.5 mb-2">
-                      Lantern Digital (SEO &amp; Performance Marketing Agency · lantern-digital.com) · Ahmedabad, Gujarat (Joined 13 Oct 2024 · Full-Time)
+                      Lantern Digital (SEO &amp; Performance Marketing Agency · lantern-digital.com) · Ahmedabad, Gujarat (Joined 13 Oct 2025 · Full-Time)
                     </p>
                     <ul className="list-disc list-outside ml-4 space-y-1 text-xs sm:text-sm text-slate-700">
                       <li className="leading-relaxed">
@@ -1265,8 +1265,8 @@ PERSONAL DETAILS: Date of Birth: 10 OCT 1999 | Marital Status: SINGLE
                         Wordpress Developer
                       </h5>
                       <div className="text-xs font-semibold text-slate-700 shrink-0 flex flex-wrap items-center gap-1.5">
-                        <span>Oct 2024</span>
-                        <span className="px-2 py-0.5 rounded bg-slate-100 text-slate-800 font-mono text-[11px]">International Projects</span>
+                        <span>Oct 2024 – Sep 2025</span>
+                        <span className="px-2 py-0.5 rounded bg-slate-100 text-slate-800 font-mono text-[11px]">1 Year</span>
                       </div>
                     </div>
                     <p className="text-xs sm:text-sm italic text-slate-600 mt-0.5 mb-2">
