@@ -31,14 +31,14 @@ export default function HomePage() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [toastMessage, setToastMessage] = useState<string | null>(null);
 
-  // Print Resume with clean PDF filename
+  // Download the designed resume PDF (source: resume-pdf/resume.html)
   const handlePrintResume = () => {
-    const originalTitle = document.title;
-    document.title = 'Raman_Kumar_Resume_4_Years_7_Months';
-    window.print();
-    setTimeout(() => {
-      document.title = originalTitle;
-    }, 500);
+    const link = document.createElement('a');
+    link.href = '/Raman_Kumar_WordPress_Shopify_Developer_CV.pdf';
+    link.download = 'Raman_Kumar_WordPress_Shopify_Developer_CV.pdf';
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
   };
 
   // Inquiry form states
