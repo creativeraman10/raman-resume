@@ -1,5 +1,50 @@
 @import "tailwindcss";
 
+@layer base {
+  /* Tailwind v4 leaves buttons with the default arrow cursor: show a hand on everything clickable */
+  button,
+  [role="button"],
+  summary,
+  select,
+  label[for],
+  input[type="checkbox"],
+  input[type="radio"],
+  input[type="submit"],
+  input[type="button"] {
+    cursor: pointer;
+  }
+
+  button:disabled,
+  [aria-disabled="true"],
+  input:disabled,
+  select:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+  }
+
+  /* Visible keyboard focus ring, hidden for mouse clicks */
+  a:focus-visible,
+  button:focus-visible,
+  [role="button"]:focus-visible,
+  input:focus-visible,
+  textarea:focus-visible,
+  select:focus-visible {
+    outline: 2px solid #2563eb;
+    outline-offset: 2px;
+  }
+
+  /* Keep section headings clear of the sticky header when jumping via nav links */
+  [id] {
+    scroll-margin-top: 88px;
+  }
+
+  button,
+  a {
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+  }
+}
+
 @layer utilities {
   .bg-architectural-grid {
     background-color: #ffffff;
