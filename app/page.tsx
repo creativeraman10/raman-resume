@@ -31,14 +31,10 @@ export default function HomePage() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [toastMessage, setToastMessage] = useState<string | null>(null);
 
-  // Download the designed resume PDF (source: resume-pdf/resume.html)
+  // Open the designed resume PDF in a new tab; the browser's PDF viewer offers download
+  // (source: resume-pdf/resume.html)
   const handlePrintResume = () => {
-    const link = document.createElement('a');
-    link.href = '/Raman_Kumar_WordPress_Shopify_Developer_CV.pdf';
-    link.download = 'Raman_Kumar_WordPress_Shopify_Developer_CV.pdf';
-    document.body.appendChild(link);
-    link.click();
-    link.remove();
+    window.open('/Raman_Kumar_WordPress_Shopify_Developer_CV.pdf', '_blank', 'noopener,noreferrer');
   };
 
   // Inquiry form states
