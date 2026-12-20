@@ -122,7 +122,7 @@ I aspire to join an organization where I can apply my knowledge and skills to co
 WordPress and Shopify Developer with 4 Years, 7 Months of experience, based in Ahmedabad, Gujarat. Proficient in WordPress (Elementor / Elementor Pro, Custom Post Types, Advance Custom Field, Gutenberg Editor, Theme Customization, Speed Optimization), Shopify (Liquid), WooCommerce, Wix, PHP, HTML/CSS, JavaScript, Bootstrap, Tailwind CSS, React, Next.js, and Hosting Server management. Delivered ${totalCount}+ websites across WordPress, Shopify, Wix, and web platforms.
 
 TECHNICAL SKILLS
-- WordPress & CMS: WordPress Front-end, Elementor / Elementor Pro, Gutenberg Editor, Advance Custom Field (ACF), Custom Post Type, Theme Customization using Page-Builders, WooCommerce, Wix, Troubleshooting
+- WordPress & CMS: WordPress Front-end, Custom Plugin Development, Elementor / Elementor Pro, SiteOrigin Page Builder, Gutenberg Editor, Advance Custom Field (ACF), Custom Post Type, Theme Customization using Page-Builders, WooCommerce, Wix, Troubleshooting
 - Shopify & E-Commerce: Shopify, Liquid, WooCommerce
 - Front-End: HTML/CSS, JavaScript, Bootstrap, Tailwind CSS, React, Next.js
 - Backend & Hosting: PHP, Hosting Server, Speed Optimization, GitHub
@@ -936,6 +936,8 @@ PERSONAL DETAILS: Date of Birth: 10 OCT 1999 | Marital Status: SINGLE
                   <span className="px-2.5 py-1 rounded-lg bg-blue-50 text-blue-800 border border-blue-200/60 font-semibold">Custom Post Types (CPT)</span>
                   <span className="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-800 border border-slate-200 font-medium">Gutenberg Editor</span>
                   <span className="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-800 border border-slate-200 font-medium">WooCommerce</span>
+                  <span className="px-2.5 py-1 rounded-lg bg-blue-50 text-blue-800 border border-blue-200/60 font-semibold">Custom Plugin Development</span>
+                  <span className="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-800 border border-slate-200 font-medium">SiteOrigin Page Builder</span>
                   <span className="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-800 border border-slate-200 font-medium">Theme Customization</span>
                   <span className="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-800 border border-slate-200 font-medium">Wix Development</span>
                   <span className="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-800 border border-slate-200 font-medium">Webflow</span>
@@ -1178,7 +1180,7 @@ PERSONAL DETAILS: Date of Birth: 10 OCT 1999 | Marital Status: SINGLE
                       WordPress &amp; CMS Expertise
                     </div>
                     <div className="py-2.5 px-3.5 text-slate-700 leading-relaxed">
-                      WordPress Front-end, Custom WordPress Development, Elementor / Elementor Pro, Gutenberg Editor, Advance Custom Field (ACF), Custom Post Type (CPT), Theme Customization using Page-Builders, WooCommerce, Wix, Troubleshooting
+                      WordPress Front-end, Custom WordPress Development, Custom Plugin Development, Elementor / Elementor Pro, SiteOrigin Page Builder, Gutenberg Editor, Advance Custom Field (ACF), Custom Post Type (CPT), Theme Customization using Page-Builders, WooCommerce, Wix, Troubleshooting
                     </div>
                   </div>
 
@@ -1377,9 +1379,9 @@ PERSONAL DETAILS: Date of Birth: 10 OCT 1999 | Marital Status: SINGLE
                   </div>
 
                   <div className="p-3 rounded-xl border border-slate-200 bg-slate-50/40">
-                    <h5 className="text-xs sm:text-sm font-bold text-slate-900">Z. Reyna Law</h5>
-                    <p className="text-xs text-slate-600 mt-0.5 line-clamp-1">Custom-Built Corporate Law Firm &amp; Legal Practice Portal</p>
-                    <p className="text-[10px] font-mono text-slate-500 mt-1.5">WordPress · Custom Development · PHP · Custom Theme</p>
+                    <h5 className="text-xs sm:text-sm font-bold text-slate-900">Vibha Amitt</h5>
+                    <p className="text-xs text-slate-600 mt-0.5 line-clamp-1">Designer Fashion D2C Shopify Storefront</p>
+                    <p className="text-[10px] font-mono text-slate-500 mt-1.5">Shopify · Liquid · Tailwind CSS · Custom Sections</p>
                   </div>
 
                   <div className="p-3 rounded-xl border border-slate-200 bg-slate-50/40">
@@ -1401,8 +1403,8 @@ PERSONAL DETAILS: Date of Birth: 10 OCT 1999 | Marital Status: SINGLE
                   </div>
 
                   <div className="p-3 rounded-xl border border-slate-200 bg-slate-50/40">
-                    <h5 className="text-xs sm:text-sm font-bold text-slate-900">Bigchefspices</h5>
-                    <p className="text-xs text-slate-600 mt-0.5 line-clamp-1">Spices &amp; Food WooCommerce E-Commerce Portal</p>
+                    <h5 className="text-xs sm:text-sm font-bold text-slate-900">Jawaharat &amp; Trendy Jewel</h5>
+                    <p className="text-xs text-slate-600 mt-0.5 line-clamp-1">Jewellery WooCommerce E-Commerce Stores</p>
                     <p className="text-[10px] font-mono text-slate-500 mt-1.5">WordPress · WooCommerce · Elementor Pro · Speed Optimization</p>
                   </div>
 
@@ -1419,7 +1421,7 @@ PERSONAL DETAILS: Date of Birth: 10 OCT 1999 | Marital Status: SINGLE
                   </div>
 
                   <div className="p-3 rounded-xl border border-slate-200 bg-slate-50/40">
-                    <h5 className="text-xs sm:text-sm font-bold text-slate-900">Brand Chanakya, Fibrograts &amp; 34+ More</h5>
+                    <h5 className="text-xs sm:text-sm font-bold text-slate-900">Brand Chanakya, Fibrograts &amp; More</h5>
                     <p className="text-xs text-slate-600 mt-0.5 line-clamp-1">Healthcare, Hospitality, Education &amp; D2C E-Commerce Sites</p>
                     <p className="text-[10px] font-mono text-slate-500 mt-1.5">WordPress · Wix · React.js · Next.js · WooCommerce</p>
                   </div>

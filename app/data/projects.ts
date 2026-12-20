@@ -32,7 +32,7 @@ export const PROJECTS: Project[] = [
     tech: ["Next.js", "React.js", "Tailwind CSS", "Bug Tracking", "Web App"]
   },
 
-  // Shopify Projects (9)
+  // Shopify Projects (10)
   {
     id: "cotton-cottage",
     title: "Cotton Cottage",
@@ -123,9 +123,20 @@ export const PROJECTS: Project[] = [
     description: "Leading Indian luxury fragrance and perfume D2C brand storefront on Shopify. Built with fragrance note breakdowns, bundle upsells, and high-converting mobile product pages.",
     tech: ["Shopify", "Liquid", "D2C Perfumery", "Cart Upsells", "Speed Optimization"]
   },
+  {
+    id: "vibha-amitt",
+    title: "Vibha Amitt",
+    category: "Shopify",
+    industry: "E-Commerce & D2C",
+    url: "https://vibhamitt.com/",
+    tag: "Designer Fashion D2C",
+    description: "Designer fashion D2C storefront on Shopify with a custom Liquid theme, Tailwind CSS-styled sections, curated collections and a mobile-first shopping experience.",
+    tech: ["Shopify", "Liquid", "Tailwind CSS", "Custom Sections", "Mobile-First"]
+  },
 
-  // WordPress Projects (43 Total: 14 Latest + 29 Portfolio)
-  // WordPress Custom Development (4)
+
+  // WordPress Projects
+  // WordPress Custom Development
   {
     id: "africa-eco-expeditions",
     title: "Africa Eco Expeditions",
@@ -135,16 +146,6 @@ export const PROJECTS: Project[] = [
     tag: "WordPress Custom Development",
     description: "Custom-developed wildlife safari and eco-tourism expedition platform in Africa with bespoke itinerary post types, ACF fields, and inquiry booking flows.",
     tech: ["WordPress", "Custom Development", "PHP", "ACF", "Custom Post Types"]
-  },
-  {
-    id: "zreyna-law",
-    title: "Z. Reyna Law",
-    category: "WordPress",
-    industry: "Corporate & Tech",
-    url: "https://www.zreynalaw.com/",
-    tag: "WordPress Custom Development",
-    description: "Custom-built corporate law firm and legal practice website featuring custom PHP templates, attorney profiles, practice area directories, and client consultation forms.",
-    tech: ["WordPress", "Custom Development", "PHP", "Custom Theme", "Speed Optimization"]
   },
   {
     id: "hey-safaris",
@@ -269,14 +270,14 @@ export const PROJECTS: Project[] = [
     tech: ["WordPress", "Elementor Pro", "WooCommerce", "Jewellery E-Commerce", "Responsive"]
   },
   {
-    id: "bigchefspices",
-    title: "Bigchefspices",
+    id: "jawaharat",
+    title: "Jawaharat",
     category: "WordPress",
     industry: "E-Commerce & D2C",
-    url: "https://bigchefspices.com/",
-    tag: "Spices & Food E-Commerce",
-    description: "Comprehensive spices and condiments WooCommerce portal with bulk ordering, categorized spice collections, coupon management, and fast mobile navigation.",
-    tech: ["WordPress", "WooCommerce", "Elementor Pro", "Payment Gateway", "Speed Optimization"]
+    url: "https://jawaharat.in/",
+    tag: "Artificial Jewellery E-Commerce",
+    description: "Artificial and Kundan jewellery WooCommerce store with categorized collections, product galleries and a fast, mobile-friendly checkout.",
+    tech: ["WordPress", "WooCommerce", "Elementor Pro", "Jewellery E-Commerce", "Mobile-First"]
   },
   {
     id: "fibrograts",
@@ -287,16 +288,6 @@ export const PROJECTS: Project[] = [
     tag: "Industrial FRP Manufacturing",
     description: "Industrial composite grating, handrails, and cable tray engineering manufacturer website with downloadable technical data sheets and custom RFQ quote inquiry forms.",
     tech: ["WordPress", "Elementor Pro", "Custom Post Types", "Lead Capture", "Responsive"]
-  },
-  {
-    id: "villainnudaipur",
-    title: "Villa In Udaipur",
-    category: "WordPress",
-    industry: "Hospitality & Lifestyle",
-    url: "https://villainnudaipur.com/",
-    tag: "Luxury Hospitality & Resort",
-    description: "Luxury villa and heritage resort booking portal in Udaipur with interactive photo galleries, amenity highlights, location guides, and direct reservation inquiries.",
-    tech: ["WordPress", "Elementor Pro", "Booking Flow", "Photo Gallery", "Local SEO"]
   },
   {
     id: "drdeepasingh",
@@ -339,16 +330,6 @@ export const PROJECTS: Project[] = [
     tech: ["WordPress", "Elementor Pro", "Banquet Booking", "Responsive", "Fast Hosting"]
   },
   {
-    id: "tattvaminteriors",
-    title: "Tattvam Interiors",
-    category: "WordPress",
-    industry: "Hospitality & Lifestyle",
-    url: "https://tattvaminteriors.com/",
-    tag: "Luxury Architectural Interiors",
-    description: "Architectural interior design studio portfolio with full-bleed project imagery, space design case studies, design philosophy, and client consultation pipeline.",
-    tech: ["WordPress", "Elementor Pro", "Portfolio Grid", "Visual Aesthetics", "Mobile-First"]
-  },
-  {
     id: "laureate-school",
     title: "Laureate School",
     category: "WordPress",
@@ -367,16 +348,6 @@ export const PROJECTS: Project[] = [
     tag: "Digital Growth Agency",
     description: "Official website for Brand Chanakya digital marketing and branding agency. Features client case studies, performance service pages, and interactive growth audits.",
     tech: ["WordPress", "Elementor Pro", "ACF", "Custom Animations", "Speed Tuning"]
-  },
-  {
-    id: "egyptwealth",
-    title: "Egypt Wealth Report",
-    category: "WordPress",
-    industry: "Corporate & Tech",
-    url: "https://egyptwealthreport.com/",
-    tag: "Financial & Investment Media",
-    description: "Financial news, investment intelligence, and wealth market analysis publication with newsletter subscription, stock market widgets, and editorial layouts.",
-    tech: ["WordPress", "News Layout", "Custom Post Types", "SEO Optimization", "Fast CDN"]
   },
   {
     id: "credere-counsel",
@@ -429,16 +400,6 @@ export const PROJECTS: Project[] = [
     tech: ["WordPress", "Elementor Pro", "Tech Showcase", "Lead Generation", "Mobile Responsive"]
   },
   {
-    id: "prajjwal",
-    title: "Prajjwal",
-    category: "WordPress",
-    industry: "Corporate & Tech",
-    url: "https://prajjwal.co.in/",
-    tag: "Corporate Consulting Portal",
-    description: "Business consulting and strategic solutions platform designed with structured service funnels, corporate credentials, and client consultation request forms.",
-    tech: ["WordPress", "Clean Corporate UI", "Elementor", "Fast Hosting", "Contact Integration"]
-  },
-  {
     id: "svh-udaipur",
     title: "SVH Udaipur",
     category: "WordPress",
@@ -467,16 +428,6 @@ export const PROJECTS: Project[] = [
     tag: "Industrial Moisture Systems",
     description: "Industrial moisture control, dehumidification, and thermal drying systems website featuring product specs, operational principles, and technical inquiries.",
     tech: ["WordPress", "B2B Showcase", "Elementor", "Technical Specs", "Responsive"]
-  },
-  {
-    id: "karuna-deora",
-    title: "Karuna Deora",
-    category: "WordPress",
-    industry: "E-Commerce & D2C",
-    url: "https://karunadeora.in/",
-    tag: "Luxury Fashion & Couture",
-    description: "Designer haute couture, luxury ethnic bridal wear, and fashion label portal with seasonal fashion lines, custom measurement inquiries, and boutique booking.",
-    tech: ["WordPress", "WooCommerce", "Fashion Portfolio", "High-Res Imagery", "Mobile First"]
   },
   {
     id: "keyway-abroad",
