@@ -89,7 +89,7 @@ export default function ResumeDocument({ hidden }: { hidden: boolean }) {
         ))}
       </ul>
       <p className="italic text-[#555] mt-1">
-        Full list of 58+ live websites: <a href="#projects" className={LINK}>see Projects above</a>
+        Live project list: <a href="#projects" className={LINK}>see Projects above</a>
       </p>
 
       <Heading>Education</Heading>

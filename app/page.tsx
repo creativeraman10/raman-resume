@@ -23,7 +23,7 @@ import {
   Check
 } from 'lucide-react';
 import { PROJECTS } from './data/projects';
-import { resumeAsPlainText } from './data/resume';
+import { resumeAsPlainText, SITES_DEVELOPED } from './data/resume';
 import ResumeDocument from './components/ResumeDocument';
 
 export default function HomePage() {
@@ -92,7 +92,8 @@ export default function HomePage() {
     });
   }, [currentFilter, searchQuery]);
 
-  const totalCount = PROJECTS.length;
+  // Headline count of sites developed overall; the Projects grid lists the ones with live links
+  const totalCount = SITES_DEVELOPED;
   const wpCount = PROJECTS.filter(p => p.category === 'WordPress').length;
   const shopifyCount = PROJECTS.filter(p => p.category === 'Shopify').length;
   const wixAppCount = PROJECTS.filter(p => p.category === 'Wix' || p.category === 'Web App').length;
@@ -254,7 +255,7 @@ export default function HomePage() {
                     <span className="block text-slate-800 text-2xl sm:text-4xl xl:text-5xl mt-2 font-bold">Building High-Performance WordPress &amp; Shopify Stores.</span>
                   </h1>
                   <p className="text-sm sm:text-base md:text-lg text-slate-600 leading-relaxed max-w-3xl">
-                    WordPress &amp; Shopify Developer with <strong className="text-slate-900 font-bold underline decoration-blue-500/40 underline-offset-4">4 Years, 7 Months of professional experience</strong> based in Ahmedabad, Gujarat. I specialize in designing and engineering <strong className="text-slate-900 font-semibold">{totalCount}+ live websites</strong>, including <strong className="text-slate-900 font-semibold">custom Shopify Liquid storefronts</strong>, <strong className="text-slate-900 font-semibold">WooCommerce e-commerce systems</strong>, <strong className="text-slate-900 font-semibold">bespoke WordPress solutions (Elementor Pro, ACF, Gutenberg)</strong>, and <strong className="text-slate-900 font-semibold">modern React.js &amp; Next.js web applications</strong> with 90+ PageSpeed scores.
+                    WordPress &amp; Shopify Developer with <strong className="text-slate-900 font-bold underline decoration-blue-500/40 underline-offset-4">4 Years, 7 Months of professional experience</strong> based in Ahmedabad, Gujarat. I specialize in designing and engineering <strong className="text-slate-900 font-semibold">{totalCount}+ websites</strong>, including <strong className="text-slate-900 font-semibold">custom Shopify Liquid storefronts</strong>, <strong className="text-slate-900 font-semibold">WooCommerce e-commerce systems</strong>, <strong className="text-slate-900 font-semibold">bespoke WordPress solutions (Elementor Pro, ACF, Gutenberg)</strong>, and <strong className="text-slate-900 font-semibold">modern React.js &amp; Next.js web applications</strong> with 90+ PageSpeed scores.
                   </p>
                 </div>
 
@@ -316,7 +317,7 @@ export default function HomePage() {
                 <div className="flex flex-wrap items-center gap-3 pt-1">
                   <a href="#projects" className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-sm font-semibold transition shadow-xs">
                     <Terminal className="w-4 h-4 text-emerald-400" />
-                    <span>Explore {totalCount}+ Live Projects</span>
+                    <span>Explore {totalCount}+ Projects</span>
                   </a>
                   <a href="#shopify-stores" className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold transition shadow-xs">
                     <ShoppingBag className="w-4 h-4" />
@@ -691,7 +692,7 @@ export default function HomePage() {
                   type="text" 
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
-                  placeholder={`Search ${totalCount}+ projects by name or tech...`} 
+                  placeholder={`Search ${PROJECTS.length} projects by name or tech...`} 
                   className="w-full pl-4 pr-10 py-2 text-xs sm:text-sm bg-white border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-600 text-slate-800 placeholder-slate-400 shadow-2xs"
                 />
                 {searchQuery && (

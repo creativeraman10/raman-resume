@@ -1,6 +1,8 @@
 // Single source for the on-page resume and the "Copy ATS Text" button.
 // Keep in step with resume-pdf/resume.html, which produces the downloadable PDF.
 
+export const SITES_DEVELOPED = 70;
+
 export const RESUME = {
   name: 'RAMAN KUMAR',
   role: 'WordPress / Shopify Developer',
@@ -11,7 +13,7 @@ export const RESUME = {
   linkedin: { label: 'linkedin.com/in/ramankumarrr', url: 'https://www.linkedin.com/in/ramankumarrr/' },
 
   summary:
-    'WordPress and Shopify developer with 4.5+ years of experience (since May 2022) building custom themes, e-commerce stores and web apps. Delivered 58+ live websites, including 37 WordPress sites and 10 Shopify D2C stores, for clients in India and abroad. Strong in WordPress (Elementor Pro, ACF, Custom Post Types, Gutenberg), WooCommerce, Shopify Liquid, PHP and JavaScript, with working experience in React.js and Next.js. Focused on fast, responsive, user-friendly builds with 90+ PageSpeed scores.',
+    'WordPress and Shopify developer with 4.5+ years of experience (since May 2022) building custom themes, e-commerce stores and web apps. Developed 70+ websites, including 37 WordPress sites and 10 Shopify D2C stores, for clients in India and abroad. Strong in WordPress (Elementor Pro, ACF, Custom Post Types, Gutenberg), WooCommerce, Shopify Liquid, PHP and JavaScript, with working experience in React.js and Next.js. Focused on fast, responsive, user-friendly builds with 90+ PageSpeed scores.',
 
   skills: [
     { label: 'Platforms', value: 'WordPress, WooCommerce, Shopify (Online Store 2.0), Wix, Webflow' },

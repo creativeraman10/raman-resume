@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: 'Raman Kumar | WordPress & Shopify Developer in Ahmedabad',
-    description: 'Explore 43+ live websites and Shopify storefronts delivered by Raman Kumar. Specialized in WordPress, Shopify Liquid, WooCommerce, and high-performance web systems.',
+    description: 'Explore 70+ websites and Shopify storefronts delivered by Raman Kumar. Specialized in WordPress, Shopify Liquid, WooCommerce, and high-performance web systems.',
     url: 'https://raman-resume.vercel.app',
     siteName: 'Raman Kumar Portfolio',
     images: [
