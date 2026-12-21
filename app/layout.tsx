@@ -20,8 +20,8 @@ export const metadata: Metadata = {
     images: [
       {
         url: '/raman-kumar.jpg',
-        width: 480,
-        height: 640,
+        width: 400,
+        height: 400,
         alt: 'Raman Kumar - WordPress & Shopify Developer',
       },
     ],

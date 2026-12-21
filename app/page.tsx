@@ -124,7 +124,7 @@ export default function HomePage() {
             <a href="#top" className="flex items-center gap-3 group focus:outline-none">
               <div className="relative w-10 h-10 md:w-11 md:h-11 rounded-full overflow-hidden border-2 border-slate-900 shadow-sm shrink-0">
                 <img 
-                  src="/raman-kumar.jpg" 
+                  src="/raman-kumar-avatar.jpg" 
                   alt="Raman Kumar" 
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition duration-300"
                 />
