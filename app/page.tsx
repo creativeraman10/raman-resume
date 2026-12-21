@@ -974,6 +974,7 @@ export default function HomePage() {
                 </div>
                 <div className="flex flex-wrap gap-2 text-xs">
                   <span className="px-2.5 py-1 rounded-lg bg-rose-50 text-rose-800 border border-rose-200/60 font-semibold">Git &amp; GitHub</span>
+                  <span className="px-2.5 py-1 rounded-lg bg-rose-50 text-rose-800 border border-rose-200/60 font-semibold">AI-Assisted Dev (Claude Code)</span>
                   <span className="px-2.5 py-1 rounded-lg bg-rose-50 text-rose-800 border border-rose-200/60 font-semibold">Figma to WordPress</span>
                   <span className="px-2.5 py-1 rounded-lg bg-rose-50 text-rose-800 border border-rose-200/60 font-semibold">Client Communication</span>
                   <span className="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-800 border border-slate-200 font-medium">Problem Solving</span>

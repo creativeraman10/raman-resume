@@ -22,7 +22,7 @@ export const RESUME = {
     { label: 'Shopify', value: 'Theme customization, custom sections and blocks, Liquid templates, metafields, cart drawer and checkout UX' },
     { label: 'Front-end', value: 'React.js, Next.js, Tailwind CSS, Bootstrap 5, responsive design' },
     { label: 'Hosting and Performance', value: 'cPanel, DNS, SSL, Cloudflare, site migration, backups; WP Rocket, LiteSpeed Cache, image optimization (WebP), PageSpeed 90+' },
-    { label: 'Tools', value: 'Git / GitHub, Figma to WordPress, troubleshooting' },
+    { label: 'Tools', value: 'Git / GitHub, AI-assisted development (Claude Code), Figma to WordPress, troubleshooting' },
   ],
 
   jobs: [
