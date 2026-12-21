@@ -23,7 +23,7 @@ import {
   Check
 } from 'lucide-react';
 import { PROJECTS } from './data/projects';
-import { resumeAsPlainText, SITES_DEVELOPED } from './data/resume';
+import { resumeAsPlainText, SITES_DEVELOPED, RESUME_PDF_URL } from './data/resume';
 import ResumeDocument from './components/ResumeDocument';
 
 export default function HomePage() {
@@ -36,7 +36,7 @@ export default function HomePage() {
   // Open the designed resume PDF in a new tab; the browser's PDF viewer offers download
   // (source: resume-pdf/resume.html)
   const handlePrintResume = () => {
-    window.open('/Raman_Kumar_WordPress_Shopify_Developer_CV.pdf', '_blank', 'noopener,noreferrer');
+    window.open(RESUME_PDF_URL, '_blank', 'noopener,noreferrer');
   };
 
   // Inquiry form states
@@ -974,13 +974,13 @@ export default function HomePage() {
                 </div>
                 <div className="flex flex-wrap gap-2 text-xs">
                   <span className="px-2.5 py-1 rounded-lg bg-rose-50 text-rose-800 border border-rose-200/60 font-semibold">Git &amp; GitHub</span>
-                  <span className="px-2.5 py-1 rounded-lg bg-rose-50 text-rose-800 border border-rose-200/60 font-semibold">AI-Assisted Dev (Claude Code)</span>
                   <span className="px-2.5 py-1 rounded-lg bg-rose-50 text-rose-800 border border-rose-200/60 font-semibold">Figma to WordPress</span>
                   <span className="px-2.5 py-1 rounded-lg bg-rose-50 text-rose-800 border border-rose-200/60 font-semibold">Client Communication</span>
                   <span className="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-800 border border-slate-200 font-medium">Problem Solving</span>
                   <span className="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-800 border border-slate-200 font-medium">Leadership &amp; Mentoring</span>
                   <span className="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-800 border border-slate-200 font-medium">Public Speaking</span>
                   <span className="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-800 border border-slate-200 font-medium">Fluent English &amp; Hindi</span>
+                  <span className="px-2.5 py-1 rounded-lg bg-rose-50 text-rose-800 border border-rose-200/60 font-semibold">AI-Assisted Dev (Claude Code)</span>
                 </div>
               </div>
 
