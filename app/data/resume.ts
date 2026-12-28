@@ -5,7 +5,7 @@ export const SITES_DEVELOPED = 70;
 
 // Bump whenever public/Raman_Kumar_WordPress_Shopify_Developer_CV.pdf is regenerated,
 // so browsers fetch the new PDF instead of a cached copy.
-export const RESUME_PDF_URL = '/Raman_Kumar_WordPress_Shopify_Developer_CV.pdf?v=2026-12-21-2';
+export const RESUME_PDF_URL = '/Raman_Kumar_WordPress_Shopify_Developer_CV.pdf?v=2026-12-28-1';
 
 export const RESUME = {
   name: 'RAMAN KUMAR',
@@ -17,7 +17,7 @@ export const RESUME = {
   linkedin: { label: 'linkedin.com/in/ramankumarrr', url: 'https://www.linkedin.com/in/ramankumarrr/' },
 
   summary:
-    'WordPress and Shopify developer with 4.5+ years of experience (since May 2022) building custom themes, e-commerce stores and web apps. Developed 70+ websites, including 37 WordPress sites and 10 Shopify D2C stores, for clients in India and abroad. Strong in WordPress (Elementor Pro, ACF, Custom Post Types, Gutenberg), WooCommerce, Shopify Liquid, PHP and JavaScript, with working experience in React.js and Next.js. Focused on fast, responsive, user-friendly builds with 90+ PageSpeed scores.',
+    'WordPress and Shopify developer with 4.5+ years of experience (since May 2022) building custom themes, e-commerce stores and web apps. Developed 70+ websites, including 40 WordPress sites and 10 Shopify D2C stores, for clients in India and abroad. Strong in WordPress (Elementor Pro, ACF, Custom Post Types, Gutenberg), WooCommerce, Shopify Liquid, PHP and JavaScript, with working experience in React.js and Next.js. Focused on fast, responsive, user-friendly builds with 90+ PageSpeed scores.',
 
   skills: [
     { label: 'Platforms', value: 'WordPress, WooCommerce, Shopify (Online Store 2.0), Wix, Webflow' },
@@ -88,6 +88,9 @@ export const RESUME = {
     { name: 'Lockr', note: 'Next.js, React, Tailwind; credential vault', domain: 'lockr.lantern-digital.com', url: 'https://lockr.lantern-digital.com' },
     { name: 'ZeroBugs', note: 'Next.js, React, Tailwind; bug tracker + Chrome extension', domain: 'zerobugs.lantern-digital.com', url: 'https://zerobugs.lantern-digital.com' },
     { name: 'Africa Eco Expeditions', note: 'WordPress, custom development, ACF', domain: 'africaecoexpeditions.com', url: 'https://www.africaecoexpeditions.com' },
+    { name: 'DOLO Pain Relief', note: 'WordPress custom theme, pharma product range', domain: 'dolopainrelief.com', url: 'https://dolopainrelief.com' },
+    { name: 'Gastrium', note: 'WordPress custom theme, acidity relief brand', domain: 'gastrium.in', url: 'https://gastrium.in' },
+    { name: 'Ancient Builders (ABC)', note: 'WordPress custom theme, GSAP; UAE construction', domain: 'ancientbuilders.ae', url: 'https://ancientbuilders.ae' },
     { name: 'Hey Safaris', note: 'WordPress, travel booking', domain: 'heysafaris.com', url: 'https://heysafaris.com' },
     { name: 'RB Wovens', note: 'WordPress, B2B catalog', domain: 'rbwovens.com', url: 'https://rbwovens.com' },
     { name: 'Jawaharat', note: 'WooCommerce, jewellery e-commerce', domain: 'jawaharat.in', url: 'https://jawaharat.in' },

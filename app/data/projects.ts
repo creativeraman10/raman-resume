@@ -168,6 +168,37 @@ export const PROJECTS: Project[] = [
     tech: ["WordPress", "Custom Development", "PHP", "B2B Catalog", "Responsive"]
   },
 
+  {
+    id: "dolo-pain-relief",
+    title: "DOLO Pain Relief",
+    category: "WordPress",
+    industry: "Healthcare & Clinical",
+    url: "https://dolopainrelief.com/",
+    tag: "Pharma Product Brand",
+    description: "Product website for the DOLO pain relief range, built on a custom WordPress theme with product pages for tablets, spray, gel and ortho oil, product sliders and a blog.",
+    tech: ["WordPress", "Custom Theme", "PHP", "Swiper.js", "Responsive"]
+  },
+  {
+    id: "gastrium",
+    title: "Gastrium",
+    category: "WordPress",
+    industry: "Healthcare & Clinical",
+    url: "https://gastrium.in/",
+    tag: "Pharma Product Brand",
+    description: "Product website for Gastrium antacid suspension, built on a custom WordPress theme with bottle and sachet product showcases, campaign videos and an acidity-awareness blog.",
+    tech: ["WordPress", "Custom Theme", "PHP", "Swiper.js", "Responsive"]
+  },
+  {
+    id: "ancient-builders",
+    title: "Ancient Builders (ABC)",
+    category: "WordPress",
+    industry: "Corporate & Tech",
+    url: "https://ancientbuilders.ae/",
+    tag: "UAE Construction Company",
+    description: "Corporate website for a UAE construction company, built on a custom WordPress theme with a video hero, GSAP animations, expertise pages and an ongoing projects showcase.",
+    tech: ["WordPress", "Custom Theme", "PHP", "GSAP", "Swiper.js"]
+  },
+
   // WordPress Elementor (10)
   {
     id: "marketing-lab",
