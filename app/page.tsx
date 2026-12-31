@@ -222,7 +222,7 @@ export default function HomePage() {
                   <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
                   <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
                 </span>
-                <span className="text-xs sm:text-sm font-semibold text-slate-800">Sr. WordPress Developer @ Lantern Digital (Oct 2025 – Nov 2026)</span>
+                <span className="text-xs sm:text-sm font-semibold text-slate-800">Sr. WordPress Developer @ Lantern Digital (Oct 2025 – Present)</span>
                 <span className="hidden md:inline-block text-slate-300">|</span>
                 <span className="hidden md:inline-block text-xs text-slate-600">Available for WordPress, Shopify &amp; Full-Stack Web Projects</span>
               </div>
@@ -273,12 +273,12 @@ export default function HomePage() {
                     <div className="p-3 rounded-xl bg-slate-50 border border-slate-200/80">
                       <p className="text-[11px] font-semibold uppercase tracking-wider text-slate-500">Total Experience</p>
                       <p className="text-lg sm:text-xl font-extrabold text-slate-900 font-mono mt-0.5">4 Years, 7 Months</p>
-                      <p className="text-[11px] text-slate-500 mt-0.5">May 2022 – Nov 2026</p>
+                      <p className="text-[11px] text-slate-500 mt-0.5">May 2022 – Present</p>
                     </div>
                     <div className="p-3 rounded-xl bg-emerald-50/50 border border-emerald-200/70">
                       <p className="text-[11px] font-semibold uppercase tracking-wider text-emerald-800">Lantern Digital</p>
                       <p className="text-lg sm:text-xl font-extrabold text-slate-900 font-mono mt-0.5">1 Year, 2 Months</p>
-                      <p className="text-[11px] text-slate-600 mt-0.5">Oct 2025 – Nov 2026</p>
+                      <p className="text-[11px] text-slate-600 mt-0.5">Oct 2025 – Present</p>
                     </div>
                     <div className="p-3 rounded-xl bg-blue-50/50 border border-blue-200/70">
                       <p className="text-[11px] font-semibold uppercase tracking-wider text-blue-700">Production Delivery</p>
@@ -444,7 +444,7 @@ export default function HomePage() {
               </div>
               <div className="flex items-center gap-2">
                 <span className="text-xs font-medium text-slate-500">Continuous Tenure:</span>
-                <span className="px-3 py-1 rounded-xl bg-slate-100 border border-slate-200 text-xs font-mono font-bold text-slate-900">May 2022 – Nov 2026 (4Y 7M)</span>
+                <span className="px-3 py-1 rounded-xl bg-slate-100 border border-slate-200 text-xs font-mono font-bold text-slate-900">May 2022 – Present (4Y 7M)</span>
               </div>
             </div>
 
@@ -463,7 +463,7 @@ export default function HomePage() {
                     <p className="text-sm font-semibold text-emerald-800 mt-0.5">Lantern Digital (SEO &amp; Performance Marketing Agency) <span className="text-slate-400 font-normal">· Ahmedabad, Gujarat (Full-Time)</span></p>
                   </div>
                   <div className="text-left md:text-right shrink-0">
-                    <span className="inline-block px-3 py-1 rounded-xl bg-emerald-100/80 text-emerald-900 font-mono text-xs font-bold">Oct 2025 – Nov 2026</span>
+                    <span className="inline-block px-3 py-1 rounded-xl bg-emerald-100/80 text-emerald-900 font-mono text-xs font-bold">Oct 2025 – Present</span>
                     <p className="text-[11px] text-slate-500 mt-1 font-semibold">1 Year, 2 Months</p>
                   </div>
                 </div>
