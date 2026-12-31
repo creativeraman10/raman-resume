@@ -3,6 +3,7 @@
 A modern, high-performance, responsive one-page portfolio and ATS-optimized live CV for **Raman Kumar**, WordPress & Shopify Developer based in Ahmedabad, Gujarat.
 
 Built using the exact same technology stack as [rohit-sahu-seven.vercel.app](https://rohit-sahu-seven.vercel.app/):
+
 - **Framework**: **Next.js 16** (App Router, Turbopack)
 - **Library**: **React 19**
 - **Styling**: **Tailwind CSS v4** with architectural grid background
@@ -30,7 +31,7 @@ Built using the exact same technology stack as [rohit-sahu-seven.vercel.app](htt
 
 - **Delivered Projects Portfolio (43+ Projects)**:
   - Real-time search across all project titles, tags, and technologies.
-  - Category filters: *All (43)*, *WordPress (29)*, *Shopify (5)*, *Wix & Apps (9)*, *E-Commerce & D2C (12)*, *Healthcare (8)*, *Corporate (18)*.
+  - Category filters: _All (43)_, _WordPress (29)_, _Shopify (5)_, _Wix & Apps (9)_, _E-Commerce & D2C (12)_, _Healthcare (8)_, _Corporate (18)_.
   - Live demo external links (`↗`) directly referencing the actual deployed websites.
 
 - **Dedicated Shopify & CRO Section**:
