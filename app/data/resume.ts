@@ -43,7 +43,7 @@ export const RESUME = {
       ],
     },
     {
-      title: 'WordPress Developer',
+      title: 'Sr. WordPress Developer',
       dates: 'Oct 2024 – Sep 2025',
       company: 'MarketinCrew (360° Digital Marketing Agency)',
       location: 'Mumbai, Maharashtra (On-site & Remote)',

@@ -493,7 +493,7 @@ export default function HomePage() {
                     <div className="flex flex-wrap items-center gap-2 mb-2">
                       <span className="px-2.5 py-0.5 rounded-full bg-blue-50 text-blue-700 text-[10px] font-bold uppercase tracking-wider border border-blue-200">International Projects</span>
                     </div>
-                    <h3 className="text-lg sm:text-xl font-bold text-slate-900">WordPress Developer — International Web Solutions</h3>
+                    <h3 className="text-lg sm:text-xl font-bold text-slate-900">Sr. WordPress Developer — International Web Solutions</h3>
                     <p className="text-sm font-semibold text-blue-800 mt-0.5">MarketinCrew (360° Digital Marketing Agency) <span className="text-slate-400 font-normal">· Mumbai, Maharashtra (On-site &amp; Remote · International Projects)</span></p>
                   </div>
                   <div className="text-left md:text-right shrink-0">
