@@ -671,17 +671,7 @@ export const PROJECTS: Project[] = [
     tech: ["WordPress", "High Concurrency", "Gutenberg", "Ad Placements", "LiteSpeed Cache"]
   },
 
-  // Wix Projects (6)
-  {
-    id: "payal-kothari",
-    title: "Payal Kothari",
-    category: "Wix",
-    industry: "Healthcare & Clinical",
-    url: "https://payalkothari.com/",
-    tag: "Gut Microbiome & Health Coach",
-    description: "Celebrity integrative nutritionist and gut health coach website with author bio, media appearances, bespoke health programs, and consultation checkout.",
-    tech: ["Wix", "E-Commerce", "Consultation Booking", "Media Mentions", "Responsive"]
-  },
+  // Wix Projects (5)
   {
     id: "saanwee",
     title: "Saanwee",

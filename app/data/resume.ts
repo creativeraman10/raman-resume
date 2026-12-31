@@ -97,7 +97,6 @@ export const RESUME = {
     { name: 'Trendy Jewel', note: 'WooCommerce, Elementor Pro', domain: 'trendyjewel.in', url: 'https://trendyjewel.in' },
     { name: 'YWCA of Bombay', note: 'WordPress, Elementor Pro', domain: 'ywcabombay.co.in', url: 'https://www.ywcabombay.co.in' },
     { name: 'Udaipur Patrika', note: 'WordPress, news portal, LiteSpeed Cache', domain: 'udaipurpatrika.com', url: 'https://udaipurpatrika.com' },
-    { name: 'Payal Kothari', note: 'Wix, nutrition coach', domain: 'payalkothari.com', url: 'https://payalkothari.com' },
     { name: 'GTScx', note: 'Wix, AI CX platform', domain: 'gtscx.ai', url: 'https://www.gtscx.ai' },
     { name: 'Bnzgreen', note: 'React, Tailwind; carbon offset platform', domain: 'bnzgreen.io', url: 'https://bnzgreen.io' },
     { name: 'Narivitos', note: "women's multivitamin D2C e-commerce", domain: 'narivitos.com', url: 'https://narivitos.com' },
