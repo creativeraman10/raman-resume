@@ -222,7 +222,7 @@ export default function HomePage() {
                   <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
                   <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
                 </span>
-                <span className="text-xs sm:text-sm font-semibold text-slate-800">WordPress &amp; Shopify Developer @ Lantern Digital (Oct 2025 – Nov 2026)</span>
+                <span className="text-xs sm:text-sm font-semibold text-slate-800">Sr. WordPress Developer @ Lantern Digital (Oct 2025 – Nov 2026)</span>
                 <span className="hidden md:inline-block text-slate-300">|</span>
                 <span className="hidden md:inline-block text-xs text-slate-600">Available for WordPress, Shopify &amp; Full-Stack Web Projects</span>
               </div>
@@ -459,7 +459,7 @@ export default function HomePage() {
                       <span className="px-2.5 py-0.5 rounded-full bg-emerald-600 text-white text-[10px] font-bold uppercase tracking-wider">WordPress &amp; Shopify Specialist</span>
                       <span className="px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-700 text-[10px] font-semibold border border-slate-200">Joined 13 Oct 2025</span>
                     </div>
-                    <h3 className="text-lg sm:text-xl font-bold text-slate-900">WordPress &amp; Shopify Developer — Full-Stack &amp; E-Commerce Specialist</h3>
+                    <h3 className="text-lg sm:text-xl font-bold text-slate-900">Sr. WordPress Developer — Shopify &amp; Full-Stack Specialist</h3>
                     <p className="text-sm font-semibold text-emerald-800 mt-0.5">Lantern Digital (SEO &amp; Performance Marketing Agency) <span className="text-slate-400 font-normal">· Ahmedabad, Gujarat (Full-Time)</span></p>
                   </div>
                   <div className="text-left md:text-right shrink-0">

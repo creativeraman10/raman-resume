@@ -31,7 +31,7 @@ export const RESUME = {
 
   jobs: [
     {
-      title: 'WordPress & Shopify Developer',
+      title: 'Sr. WordPress Developer & Shopify Specialist',
       dates: 'Oct 2025 – Present',
       company: 'Lantern Digital (SEO & Performance Marketing Agency)',
       location: 'Ahmedabad, Gujarat',
