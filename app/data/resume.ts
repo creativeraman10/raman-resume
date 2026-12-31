@@ -5,11 +5,11 @@ export const SITES_DEVELOPED = 70;
 
 // Bump whenever public/Raman_Kumar_WordPress_Shopify_Developer_CV.pdf is regenerated,
 // so browsers fetch the new PDF instead of a cached copy.
-export const RESUME_PDF_URL = '/Raman_Kumar_WordPress_Shopify_Developer_CV.pdf?v=2026-12-31-3';
+export const RESUME_PDF_URL = '/Raman_Kumar_WordPress_Shopify_Developer_CV.pdf?v=2026-12-31-4';
 
 export const RESUME = {
   name: 'RAMAN KUMAR',
-  role: 'Senior WordPress & Shopify Developer',
+  role: 'Sr. WordPress & Shopify Developer',
   experience: '4.5+ Years',
   location: 'Ahmedabad, Gujarat',
   phone: '+91-7230899299',
@@ -17,7 +17,7 @@ export const RESUME = {
   linkedin: { label: 'linkedin.com/in/ramankumarrr', url: 'https://www.linkedin.com/in/ramankumarrr/' },
 
   summary:
-    'Senior WordPress and Shopify developer with 4.5+ years of experience (since May 2022) building custom themes, e-commerce stores and web apps. Developed 70+ websites, including 40 WordPress sites and 10 Shopify D2C stores, for clients in India and abroad. Strong in WordPress (Elementor Pro, ACF, Custom Post Types, Gutenberg), WooCommerce, Shopify Liquid, PHP and JavaScript, with working experience in React.js and Next.js. Focused on fast, responsive, user-friendly builds with 90+ PageSpeed scores.',
+    'Sr. WordPress & Shopify Developer with 4.5+ years of experience (since May 2022) building custom themes, e-commerce stores and web apps. Developed 70+ websites, including 40 WordPress sites and 10 Shopify D2C stores, for clients in India and abroad. Strong in WordPress (Elementor Pro, ACF, Custom Post Types, Gutenberg), WooCommerce, Shopify Liquid, PHP and JavaScript, with working experience in React.js and Next.js. Focused on fast, responsive, user-friendly builds with 90+ PageSpeed scores.',
 
   skills: [
     { label: 'Platforms', value: 'WordPress, WooCommerce, Shopify (Online Store 2.0), Wix, Webflow' },
@@ -31,7 +31,7 @@ export const RESUME = {
 
   jobs: [
     {
-      title: 'Sr. WordPress Developer & Shopify Specialist',
+      title: 'Sr. WordPress & Shopify Developer',
       dates: 'Oct 2025 – Present',
       company: 'Lantern Digital (SEO & Performance Marketing Agency)',
       location: 'Ahmedabad, Gujarat',
