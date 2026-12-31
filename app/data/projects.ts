@@ -133,6 +133,136 @@ export const PROJECTS: Project[] = [
     description: "Designer fashion D2C storefront on Shopify with a custom Liquid theme, Tailwind CSS-styled sections, curated collections and a mobile-first shopping experience.",
     tech: ["Shopify", "Liquid", "Tailwind CSS", "Custom Sections", "Mobile-First"]
   },
+  {
+    id: "rosada-baby",
+    title: "Rosada Baby",
+    category: "Shopify",
+    industry: "E-Commerce & D2C",
+    url: "https://rosadababy.com/",
+    tag: "Baby & Kids D2C (Shark Tank India)",
+    description: "Featured on Shark Tank India — personalized kids bags and accessories Shopify storefront with custom name personalization, bespoke Liquid sections, and high-converting UX.",
+    tech: ["Shopify", "Liquid", "Personalization", "CRO", "Mobile-First"]
+  },
+  {
+    id: "skininspired",
+    title: "SkinInspired",
+    category: "Shopify",
+    industry: "E-Commerce & D2C",
+    url: "https://skininspired.in/",
+    tag: "Dermatologist Skincare D2C",
+    description: "Science-backed skincare D2C storefront built on Shopify featuring ingredient breakdowns, regimen builders, high-speed product pages, and optimized cart drawer.",
+    tech: ["Shopify", "Liquid", "Skincare D2C", "Custom Sections", "Speed Optimization"]
+  },
+  {
+    id: "auli-lifestyle",
+    title: "Auli Lifestyle",
+    category: "Shopify",
+    industry: "E-Commerce & D2C",
+    url: "https://aulilifestyle.com/",
+    tag: "Clean Beauty & Wellness D2C",
+    description: "Ayurvedic and clean beauty D2C e-commerce store on Shopify with custom collection layouts, bundle offers, and conversion-focused mobile checkout.",
+    tech: ["Shopify", "Liquid", "Beauty D2C", "CRO", "Responsive"]
+  },
+  {
+    id: "mittal-teas",
+    title: "Mittal Teas",
+    category: "Shopify",
+    industry: "E-Commerce & D2C",
+    url: "https://mittalteas.com/",
+    tag: "Gourmet Tea & Exports D2C",
+    description: "Heritage specialty tea and gift hamper D2C storefront built on Shopify featuring categorized tea collections, tasting notes, and seamless international ordering.",
+    tech: ["Shopify", "Liquid", "Gourmet F&B", "Catalog UX", "Speed Optimization"]
+  },
+  {
+    id: "varco-leg-care",
+    title: "Varco Leg Care",
+    category: "Shopify",
+    industry: "Healthcare & Clinical",
+    url: "https://varcolegcare.com/",
+    tag: "Clinical Leg Care D2C",
+    description: "Specialized leg care and wellness D2C brand on Shopify engineered with clinical trust sections, before/after showcases, and high-converting product funnels.",
+    tech: ["Shopify", "Liquid", "Wellness D2C", "CRO", "Mobile-First"]
+  },
+  {
+    id: "mysig-co",
+    title: "Mysig & Co.",
+    category: "Shopify",
+    industry: "E-Commerce & D2C",
+    url: "https://mysig.in/",
+    tag: "Scandinavian Home & Lifestyle",
+    description: "Minimalist home decor and lifestyle D2C Shopify store featuring clean editorial lookbooks, high-resolution product galleries, and fast mobile navigation.",
+    tech: ["Shopify", "Liquid", "Minimalist Design", "Lookbook UX", "Responsive"]
+  },
+  {
+    id: "nitzana-bakery",
+    title: "Nitzana Artisanal Bakery",
+    category: "Shopify",
+    industry: "E-Commerce & D2C",
+    url: "https://nitzana.in/",
+    tag: "Artisanal Bakery & Gifting",
+    description: "Gourmet artisanal bakery and gifting storefront on Shopify with custom delivery date scheduling, curated gift boxes, and smooth mobile checkout.",
+    tech: ["Shopify", "Liquid", "F&B E-Commerce", "Custom Sections", "Mobile UX"]
+  },
+  {
+    id: "the-pink-foundry",
+    title: "The Pink Foundry",
+    category: "Shopify",
+    industry: "E-Commerce & D2C",
+    url: "https://thepinkfoundry.com/",
+    tag: "Clinical Skincare D2C",
+    description: "Leading clinical skincare D2C brand storefront on Shopify with skin-concern filtering, rich product detail sections, and high-speed performance optimization.",
+    tech: ["Shopify", "Liquid", "Skincare D2C", "CRO", "Speed Optimization"]
+  },
+  {
+    id: "diaidesigns",
+    title: "Diaidesigns",
+    category: "Shopify",
+    industry: "E-Commerce & D2C",
+    url: "https://diaidesigns.com/",
+    tag: "Fashion & Jewellery D2C",
+    description: "Contemporary fashion and handcrafted accessories Shopify storefront with curated collections, responsive product zoom, and seamless checkout experience.",
+    tech: ["Shopify", "Liquid", "Custom CSS", "E-Commerce", "Mobile Responsive"]
+  },
+  {
+    id: "xtep-india",
+    title: "XTEP India",
+    category: "Shopify",
+    industry: "E-Commerce & D2C",
+    url: "https://xtepindia.com/",
+    tag: "Athletic Footwear & Sportswear",
+    description: "Global sportswear and running footwear brand storefront for India built on Shopify with size-filter navigation, dynamic inventory sync, and fast mobile UX.",
+    tech: ["Shopify", "Liquid", "Footwear D2C", "Collection Filters", "Speed Optimization"]
+  },
+  {
+    id: "sacred-grove",
+    title: "Sacred Grove",
+    category: "Shopify",
+    industry: "E-Commerce & D2C",
+    url: "https://sacredgrove.in/",
+    tag: "Natural Wellness & Botanicals",
+    description: "Organic skincare and natural wellness Shopify store featuring clean product storytelling, ingredient highlights, and frictionless cart drawer UX.",
+    tech: ["Shopify", "Liquid", "Wellness D2C", "Custom Sections", "Responsive"]
+  },
+  {
+    id: "naksh-jewels",
+    title: "Naksh Jewels",
+    category: "Shopify",
+    industry: "E-Commerce & D2C",
+    url: "https://www.nakshforyou.com/",
+    tag: "Fine Jewellery & Silver D2C",
+    description: "Fine jewellery and silver ornaments D2C storefront on Shopify with high-resolution product showcases, category navigation, and trust-focused checkout.",
+    tech: ["Shopify", "Liquid", "Jewellery UX", "E-Commerce", "Mobile-First"]
+  },
+  {
+    id: "ivana-jewels",
+    title: "Ivana Jewels",
+    category: "Shopify",
+    industry: "E-Commerce & D2C",
+    url: "https://ivanajewels.com/",
+    tag: "Lab-Grown Diamond Jewellery",
+    description: "Luxury lab-grown diamond jewellery D2C storefront built on Shopify featuring solitaire showcases, certification trust badges, and conversion-optimized product pages.",
+    tech: ["Shopify", "Liquid", "Luxury E-Commerce", "CRO", "Speed Optimization"]
+  },
 
 
   // WordPress Projects
