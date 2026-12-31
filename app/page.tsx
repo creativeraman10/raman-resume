@@ -134,7 +134,7 @@ export default function HomePage() {
                   <span className="font-bold text-slate-900 text-sm md:text-base leading-none group-hover:text-blue-600 transition">Raman Kumar</span>
                   <span className="inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-mono font-semibold bg-blue-50 text-blue-700 border border-blue-200">4.5+ Years Exp</span>
                 </div>
-                <p className="text-[11px] text-slate-500 font-medium truncate mt-0.5">WordPress &amp; Shopify Developer · Ahmedabad</p>
+                <p className="text-[11px] text-slate-500 font-medium truncate mt-0.5">Senior WordPress &amp; Shopify Developer · Ahmedabad</p>
               </div>
             </a>
 
@@ -241,7 +241,7 @@ export default function HomePage() {
                 
                 <div className="inline-flex flex-wrap items-center gap-2">
                   <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-900 text-white text-xs font-semibold tracking-wide">
-                    <span>WordPress Expert · Shopify Specialist · React.js &amp; Next.js</span>
+                    <span>Senior WordPress Developer · Shopify Specialist · React.js &amp; Next.js</span>
                   </span>
                   <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-blue-50 text-blue-800 border border-blue-200 text-xs font-semibold">
                     <MapPin className="w-3.5 h-3.5" />
@@ -255,7 +255,7 @@ export default function HomePage() {
                     <span className="block text-slate-800 text-2xl sm:text-4xl xl:text-5xl mt-2 font-bold">Building High-Performance WordPress &amp; Shopify Stores.</span>
                   </h1>
                   <p className="text-sm sm:text-base md:text-lg text-slate-600 leading-relaxed max-w-3xl">
-                    WordPress &amp; Shopify Developer with <strong className="text-slate-900 font-bold underline decoration-blue-500/40 underline-offset-4">4 Years, 7 Months of professional experience</strong> based in Ahmedabad, Gujarat. I specialize in designing and engineering <strong className="text-slate-900 font-semibold">{totalCount}+ websites</strong>, including <strong className="text-slate-900 font-semibold">custom Shopify Liquid storefronts</strong>, <strong className="text-slate-900 font-semibold">WooCommerce e-commerce systems</strong>, <strong className="text-slate-900 font-semibold">bespoke WordPress solutions (Elementor Pro, ACF, Gutenberg)</strong>, and <strong className="text-slate-900 font-semibold">modern React.js &amp; Next.js web applications</strong> with 90+ PageSpeed scores.
+                    Senior WordPress &amp; Shopify Developer with <strong className="text-slate-900 font-bold underline decoration-blue-500/40 underline-offset-4">4 Years, 7 Months of professional experience</strong> based in Ahmedabad, Gujarat. I specialize in designing and engineering <strong className="text-slate-900 font-semibold">{totalCount}+ websites</strong>, including <strong className="text-slate-900 font-semibold">custom Shopify Liquid storefronts</strong>, <strong className="text-slate-900 font-semibold">WooCommerce e-commerce systems</strong>, <strong className="text-slate-900 font-semibold">bespoke WordPress solutions (Elementor Pro, ACF, Gutenberg)</strong>, and <strong className="text-slate-900 font-semibold">modern React.js &amp; Next.js web applications</strong> with 90+ PageSpeed scores.
                   </p>
                 </div>
 
@@ -364,7 +364,7 @@ export default function HomePage() {
                     <div className="relative aspect-4/5 w-full rounded-2xl overflow-hidden bg-slate-100 border border-slate-200">
                       <img 
                         src="/raman-kumar.jpg" 
-                        alt="Raman Kumar — WordPress &amp; Shopify Developer" 
+                        alt="Raman Kumar — Senior WordPress &amp; Shopify Developer" 
                         className="w-full h-full object-cover object-top hover:scale-103 transition duration-500"
                       />
                       
@@ -1201,7 +1201,7 @@ export default function HomePage() {
 
             {/* Footer Bottom Bar */}
             <div className="pt-8 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
-              <p suppressHydrationWarning>&copy; 2026 Raman Kumar. All rights reserved. WordPress &amp; Shopify Developer based in Ahmedabad, Gujarat.</p>
+              <p suppressHydrationWarning>&copy; 2026 Raman Kumar. All rights reserved. Senior WordPress &amp; Shopify Developer based in Ahmedabad, Gujarat.</p>
               <div className="flex items-center gap-4">
                 <a href="#top" className="hover:text-blue-600 transition flex items-center gap-1 font-semibold">
                   <span>Back to Top</span>
