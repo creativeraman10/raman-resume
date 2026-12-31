@@ -23,7 +23,7 @@ Built using the exact same technology stack as [rohit-sahu-seven.vercel.app](htt
 
 - **Professional Experience (4 Years, 7 Months)**:
   - **Lantern Digital** (Oct 2025 – Nov 2026, 1 Year, 2 Months, Joined 13 Oct 2025) — WordPress & Shopify Developer (Ahmedabad, Gujarat)
-  - **MarketinCrew** (Oct 2024 – Sep 2025, 1 Year) — WordPress Developer (Mumbai, Maharashtra · International Projects)
+  - **MarketinCrew** (Oct 2024 – Sep 2025, 1 Year) — WordPress Developer (Mumbai, Maharashtra · On-site & Remote · International Projects)
   - **Brand Chanakya** (Feb 2023 – Sep 2024, 1 Year, 8 Months) — WordPress Developer
   - **Lakebrains Technologies** (Oct 2022 – Feb 2023, 5 Months) — WordPress Developer
   - **Fusion Business Solutions Pvt. Ltd.** (May 2022 – Aug 2022, 4 Months) — Front-End Developer Associate

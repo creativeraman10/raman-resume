@@ -46,7 +46,7 @@ export const RESUME = {
       title: 'WordPress Developer',
       dates: 'Oct 2024 – Sep 2025',
       company: 'MarketinCrew (360° Digital Marketing Agency)',
-      location: 'Mumbai, Maharashtra (Remote)',
+      location: 'Mumbai, Maharashtra (On-site & Remote)',
       bullets: [
         'Managed international WordPress and Shopify projects, designing and optimizing high-performance web solutions.',
         'Set up page builders, marketing tracking and landing pages built for lead capture, with smooth client handoffs.',
