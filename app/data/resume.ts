@@ -5,7 +5,7 @@ export const SITES_DEVELOPED = 70;
 
 // Bump whenever public/Raman_Kumar_WordPress_Shopify_Developer_CV.pdf is regenerated,
 // so browsers fetch the new PDF instead of a cached copy.
-export const RESUME_PDF_URL = '/Raman_Kumar_WordPress_Shopify_Developer_CV.pdf?v=2026-12-31-1';
+export const RESUME_PDF_URL = '/Raman_Kumar_WordPress_Shopify_Developer_CV.pdf?v=2026-12-31-2';
 
 export const RESUME = {
   name: 'RAMAN KUMAR',
@@ -17,7 +17,7 @@ export const RESUME = {
   linkedin: { label: 'linkedin.com/in/ramankumarrr', url: 'https://www.linkedin.com/in/ramankumarrr/' },
 
   summary:
-    'Senior WordPress and Shopify developer with 4.5+ years of experience (since May 2022) building custom themes, e-commerce stores and web apps. Developed 70+ websites, including 40 WordPress sites and 10 Shopify D2C stores, for clients in India and abroad. Strong in WordPress (Elementor Pro, ACF, Custom Post Types, Gutenberg), WooCommerce, Shopify Liquid, PHP and JavaScript, with working experience in React.js and Next.js. Focused on fast, responsive, user-friendly builds with 90+ PageSpeed scores.',
+    'Senior WordPress and Shopify developer with 4.5+ years of experience (since May 2022) building custom themes, e-commerce stores and web apps. Developed 70+ websites, including 40 WordPress sites and 23 Shopify D2C stores, for clients in India and abroad. Strong in WordPress (Elementor Pro, ACF, Custom Post Types, Gutenberg), WooCommerce, Shopify Liquid, PHP and JavaScript, with working experience in React.js and Next.js. Focused on fast, responsive, user-friendly builds with 90+ PageSpeed scores.',
 
   skills: [
     { label: 'Platforms', value: 'WordPress, WooCommerce, Shopify (Online Store 2.0), Wix, Webflow' },
@@ -114,6 +114,19 @@ export const RESUME = {
     { name: 'House of Yarane', domain: 'houseofyarane.com', url: 'https://houseofyarane.com/pages/hoy' },
     { name: 'Vibha Amitt', domain: 'vibhamitt.com', url: 'https://vibhamitt.com' },
     { name: 'Embark Perfumes', domain: 'embarkperfumes.com', url: 'https://www.embarkperfumes.com' },
+    { name: 'Rosada Baby', domain: 'rosadababy.com', url: 'https://rosadababy.com' },
+    { name: 'SkinInspired', domain: 'skininspired.in', url: 'https://skininspired.in' },
+    { name: 'Auli Lifestyle', domain: 'aulilifestyle.com', url: 'https://aulilifestyle.com' },
+    { name: 'Mittal Teas', domain: 'mittalteas.com', url: 'https://mittalteas.com' },
+    { name: 'Varco Leg Care', domain: 'varcolegcare.com', url: 'https://varcolegcare.com' },
+    { name: 'Mysig & Co.', domain: 'mysig.in', url: 'https://mysig.in' },
+    { name: 'Nitzana Artisanal Bakery', domain: 'nitzana.in', url: 'https://nitzana.in' },
+    { name: 'The Pink Foundry', domain: 'thepinkfoundry.com', url: 'https://thepinkfoundry.com' },
+    { name: 'Diaidesigns', domain: 'diaidesigns.com', url: 'https://diaidesigns.com' },
+    { name: 'XTEP India', domain: 'xtepindia.com', url: 'https://xtepindia.com' },
+    { name: 'Sacred Grove', domain: 'sacredgrove.in', url: 'https://sacredgrove.in' },
+    { name: 'Naksh Jewels', domain: 'nakshforyou.com', url: 'https://www.nakshforyou.com' },
+    { name: 'Ivana Jewels', domain: 'ivanajewels.com', url: 'https://ivanajewels.com' },
   ],
 
   education: [
